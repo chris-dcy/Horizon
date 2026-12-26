@@ -21,15 +21,15 @@
     "default_profile": "tech-news",
     "profile_settings": {
       "tech-news": {
-        "threshold": 7.0,
-        "topic_dedup": true
+        "threshold": null,
+        "topic_dedup": false
       },
       "tech-blog": {
-        "threshold": 4.0,
+        "threshold": null,
         "topic_dedup": false
       },
       "finance-news": {
-        "threshold": 7.0,
+        "threshold": null,
         "topic_dedup": true
       }
     }
@@ -38,13 +38,14 @@
     "twitter": {
       "enabled": true,
       "users": ["karpathy", "ylecun", "AnthropicAI", "OpenAI"],
-      "keywords": ["LLM", "open source", "robotics"],
+      "keywords": [],
       "fetch_limit": 10,
       "category": "social",
       "fetch_reply_text": false,
       "max_replies_per_tweet": 3,
       "max_tweets_to_expand": 10,
-      "reply_min_likes": 5
+      "reply_min_likes": 5,
+      "profile": "tech-news"
     },
     "github": [
       {
