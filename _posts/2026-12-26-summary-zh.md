@@ -6,1119 +6,636 @@ lang: zh
 ---
 
 {% raw %}
-> 从 322 条内容中筛选出 76 条重要资讯。
+> 从 28 条内容中筛选出 28 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [reverse-api-engineer：将网站转为类型化 API 客户端](#item-tech-news-1) ⭐️ 7.0/10
-2. [阿里 open-code-review 登 GitHub 趋势榜：规则管线加 LLM 代理](#item-tech-news-2) ⭐️ 7.0/10
-3. [社区警告：跨厂商核验 Opus 5.6 项目与技能](#item-tech-news-3) ⭐️ 7.0/10
-
-**科技博客**
-1. [局部优化如何耦合为跨层反馈级联](#item-tech-blog-1) ⭐️ 5.0/10
-
-**AI 创作者雷达**
-1. [推文介绍开源 Mac 应用 Speechless：用摄像头读唇实现静音打字](#item-ai-creator-1) ⭐️ 6.0/10
-2. [推文称开源 skill viral-hook-launch 能把网址变成约 7 秒的 logo 揭晓视频](#item-ai-creator-2) ⭐️ 5.0/10
-3. [推特推广 yetone 开源的 Alma：跨平台 AI 智能体管理界面，星标与提交数据未核实](#item-ai-creator-3) ⭐️ 5.0/10
-4. [Hostinger 推文称 Hermes Agent 发布 1.0，细节仍待核实](#item-ai-creator-4) ⭐️ 5.0/10
-5. [推文称黄仁勋宣布英伟达将成前沿 AI 模型公司，尚无原始来源佐证](#item-ai-creator-5) ⭐️ 5.0/10
-6. [LeCun 转发称中国高校展开 JEPA 研究竞赛，细节待核实](#item-ai-creator-6) ⭐️ 4.0/10
-7. [推文宣称用 SARIF 在 CI 检出 5 类 MCP 运行时失败，未给出复现细节](#item-ai-creator-7) ⭐️ 4.0/10
-8. [用 LLM 梳理马来西亚 IT 合同到期时间的实务分享](#item-ai-creator-8) ⭐️ 4.0/10
-9. [推文称 Project 89 开源 Fold-KV 仓库，细节尚待核实](#item-ai-creator-9) ⭐️ 4.0/10
-10. [推文列出三款开源团队协作工具，称可替代按席位收费软件](#item-ai-creator-10) ⭐️ 4.0/10
-11. [希伯来语账号分享 AI 家谱研究提示词模板（转述他人 Codex 案例）](#item-ai-creator-11) ⭐️ 4.0/10
-12. [开源 CLI 工具 RemoveMacAI：宣称可关闭 Apple Intelligence 并清除已下载模型](#item-ai-creator-12) ⭐️ 4.0/10
-13. [波斯语推文汇编推荐四个社交媒体自动化开源项目](#item-ai-creator-13) ⭐️ 4.0/10
-14. [推文展示用 Claude 与 Codex 制作的 Three.js 驾驶演示 Strada](#item-ai-creator-14) ⭐️ 4.0/10
-15. [用户称在 Mac mini 上用本地 PostgreSQL 协调多 bot 账号并隔离医疗与财务数据](#item-ai-creator-15) ⭐️ 4.0/10
-16. [转述称 Perplexity 智能体群组端到端制作 78 秒蜜蜂 3D 短片，缺一手来源](#item-ai-creator-16) ⭐️ 4.0/10
-17. [推文称上海 ACE Robotics 发布三款“双脑”机器人](#item-ai-creator-17) ⭐️ 4.0/10
-18. [推文称 Google Antigravity 发布 v2.43.0 更新](#item-ai-creator-18) ⭐️ 4.0/10
-19. [推广帖称 MinerU 可将 PDF 与 Office 文档转为 LLM 可用格式](#item-ai-creator-19) ⭐️ 3.0/10
-20. [推广推文宣称开源平台 Future AGI 覆盖 Agent 开发全流程，未给出可核实细节](#item-ai-creator-20) ⭐️ 3.0/10
-21. [推广帖汇总 5 个 GitHub 项目，称可装入 Muse 实现多类功能](#item-ai-creator-21) ⭐️ 3.0/10
-22. [推文盘点 10 个 LLM 数据采集与网页解析开源工具，星标数字无法核实](#item-ai-creator-22) ⭐️ 3.0/10
-23. [一条推文称 LLM 在 16.5 小时内用纯代码生成浏览器 3D FPS，尚无独立验证](#item-ai-creator-23) ⭐️ 3.0/10
-24. [推文称把 Suno 与本地基础模型的随性输出搭配“挺好玩”](#item-ai-creator-24) ⭐️ 3.0/10
-25. [推文称哈佛测试 13 个 AI 模型：多轮医疗对话中安全建议容易被患者坚持说服](#item-ai-creator-25) ⭐️ 3.0/10
-26. [推文分享一段提示词模板：把文本改写成人类难懂、LLM 可解码的晦涩英文](#item-ai-creator-26) ⭐️ 3.0/10
-27. [用户称在 Mac 上用基于 Draw Things 开源核心的自定义应用运行 Qwen](#item-ai-creator-27) ⭐️ 3.0/10
-28. [有用户在推文回复中提到正在开发开源泰卢固语语音模型，未附可核实信息](#item-ai-creator-28) ⭐️ 3.0/10
-29. [Boxing Day 用 MCP 接入三个创作工具的个人记录](#item-ai-creator-29) ⭐️ 3.0/10
-30. [推文称 Claude Code 创作者主要在云端异步运行代理，但缺乏一手来源](#item-ai-creator-30) ⭐️ 3.0/10
-31. [推文称 Figure 开放「The Loop」以缩小 sim-to-real gap，并提出机器人突破的三条路径](#item-ai-creator-31) ⭐️ 3.0/10
-32. [低曝光账号称 Grok Bot Engineer 升级至 v1.5，罗列一批开源芯片与 PCB 工具但无可核实证据](#item-ai-creator-32) ⭐️ 3.0/10
-33. [推文称 MIT 与 CMU 团队开发机器人记忆系统 Workspace Models](#item-ai-creator-33) ⭐️ 3.0/10
-34. [Fanout 推广 AI 工程学习平台：课程序列、浏览器沙盒与招聘板](#item-ai-creator-34) ⭐️ 3.0/10
-35. [LeCun 转发一条关于 Anthropic 舆论的截断评论](#item-ai-creator-35) ⭐️ 2.0/10
-36. [开发者称三款模型转写未刊布亚述泥板，仅公布一个模型的结果且未经核对](#item-ai-creator-36) ⭐️ 2.0/10
-37. [一条把 LLM 与严格规则伦理联系起来的推测性回复](#item-ai-creator-37) ⭐️ 2.0/10
-38. [一条推文称可“和机养一个小模型”留存记忆，缺少可核实细节](#item-ai-creator-38) ⭐️ 2.0/10
-39. [一条关于媒体—社交算法—AI 反馈级联的概念推文](#item-ai-creator-39) ⭐️ 2.0/10
-40. [推文回复猜测 LLM 预测倾向与 AI 客户端记忆](#item-ai-creator-40) ⭐️ 2.0/10
-41. [法语推文称采样不算盗窃，并用“只有规模不同”类比 LLM 与人类学习](#item-ai-creator-41) ⭐️ 2.0/10
-42. [研究者发帖呼吁多用本地 LLM 与其他机器学习形式](#item-ai-creator-42) ⭐️ 2.0/10
-43. [一条未经证实的马斯克引语，配上 10 个开源 AI 智能体仓库清单](#item-ai-creator-43) ⭐️ 2.0/10
-44. [推文称中国开源模型每百万 token 成本“令人脊背发凉”，未给出任何数据](#item-ai-creator-44) ⭐️ 2.0/10
-45. [Ling-3.3-flash 基准提升宣称缺少可复核来源](#item-ai-creator-45) ⭐️ 2.0/10
-46. [一条宣称免费跟踪芯片、AI 实验室与融资关系的推文，缺少可核验细节](#item-ai-creator-46) ⭐️ 2.0/10
-47. [一条关于 AI 模型与机器人量产时间的个人观点回复](#item-ai-creator-47) ⭐️ 2.0/10
-48. [LeCun 回复称不愿花时间回应一条「荒谬」帖子](#item-ai-creator-48) ⭐️ 1.0/10
-49. [用户发文称多次重置后 LLM 额度仍接近用尽](#item-ai-creator-49) ⭐️ 1.0/10
-50. [推广推文称聊天机器人不公开系统提示词，并引用未署名研究的 5.2 倍统计](#item-ai-creator-50) ⭐️ 1.0/10
-51. [X 用户 Leon 发布 AI 领域自我介绍帖，寻求连接](#item-ai-creator-51) ⭐️ 1.0/10
-52. [一条推文回复重申“LLM 只是按概率预测下一个 token”，无新证据可核验](#item-ai-creator-52) ⭐️ 1.0/10
-53. [推文称 Claude Opus 5.6 移除蛋白质序列，缺乏可核实来源](#item-ai-creator-53) ⭐️ 1.0/10
-54. [一条声称汇总本地 LLM 量化评测榜、但无法核实的推文](#item-ai-creator-54) ⭐️ 1.0/10
-55. [推文称开源模型将持续压制三大 AI 公司，未给出证据](#item-ai-creator-55) ⭐️ 1.0/10
-56. [推文回复：“我希望开源赢。我持有 Anthropic”](#item-ai-creator-56) ⭐️ 1.0/10
-57. [法语推文回复：称 X 在政治辩论中无可替代](#item-ai-creator-57) ⭐️ 1.0/10
-58. [一条列出所用 AI 订阅并征集开源项目点子的推特](#item-ai-creator-58) ⭐️ 1.0/10
-59. [推特用户请求对方更新网站并公开开源示例](#item-ai-creator-59) ⭐️ 1.0/10
-60. [一条缺乏事实依据的开源 AI 政治言论帖](#item-ai-creator-60) ⭐️ 1.0/10
-61. [推文称谷歌为受审核组织推出 Gemini Helium 网络安全版本，关键数据未获证实](#item-ai-creator-61) ⭐️ 1.0/10
-62. [推文回复称某未具名工具将开源、现阶段可免费试用](#item-ai-creator-62) ⭐️ 1.0/10
-63. [一条无来源的 AGI 预测推文：称 12–24 个月内攻克癌症等疾病](#item-ai-creator-63) ⭐️ 1.0/10
-64. [一条用 Sim2Real 与具身智能热词包装的域名出售推文](#item-ai-creator-64) ⭐️ 1.0/10
-65. [匿名推文猜测 LLM 将加速机器人进展，并提及无出处的“astra 6.3”](#item-ai-creator-65) ⭐️ 1.0/10
-66. [匿名推文预告 2027 年初发射“新东西”，称人形机器人将在月球发挥重要作用](#item-ai-creator-66) ⭐️ 1.0/10
-67. [推文称机器人需本地训练会击穿 AI 资本开支，仅为无证据推测](#item-ai-creator-67) ⭐️ 1.0/10
-68. [口号式神经技术推文，无可核实信息](#item-ai-creator-68) ⭐️ 1.0/10
-69. [一条关于 AI 与机器人与“生产资料”概念的推文回复](#item-ai-creator-69) ⭐️ 1.0/10
-70. [一条无实质信息的社交性回复](#item-ai-creator-70) ⭐️ 0.0/10
-
-**飞行模拟新闻**
-1. [美国空军三架 HC-130J 从穆迪空军基地起飞，被追踪向南飞往古巴](#item-flightsim-news-1) ⭐️ 1.0/10
-2. [开源手部动作包被推荐用于座舱姿态参考](#item-flightsim-news-2) ⭐️ 1.0/10
+1. [Claude Code Action 仓库登 GitHub 每日趋势榜](#item-tech-news-1) ⭐️ 7.0/10
+2. [OpenUI：生成式 UI 的开源标准仓库](#item-tech-news-2) ⭐️ 7.0/10
+3. [Future AGI 开源可自托管的 LLM 与 Agent 平台](#item-tech-news-3) ⭐️ 7.0/10
+4. [《End of an Era》：AI 编码工具与手工编程的告别](#item-tech-news-4) ⭐️ 7.0/10
+5. [Claude Code 团队回应 Opus 5.6 项目与技能警告](#item-tech-news-5) ⭐️ 7.0/10
+6. [Agent Sprite Forge：从 2D 美术扩展到浏览器可玩游戏](#item-tech-news-6) ⭐️ 6.0/10
+7. [ui-ux-pro-max-skill 入选 GitHub 日趋势榜](#item-tech-news-7) ⭐️ 6.0/10
+8. [reverse-api-engineer：将网站逆向为类型化 API 客户端](#item-tech-news-8) ⭐️ 6.0/10
+9. [alibaba/open-code-review 登上 GitHub 日趋势榜：混合式代码审查](#item-tech-news-9) ⭐️ 6.0/10
+10. [Google Gemini 的 DemoLab 仓库汇集演示技能与脚本](#item-tech-news-10) ⭐️ 6.0/10
+11. [Meta 开源设计系统 Astryx 登上 GitHub 趋势榜](#item-tech-news-11) ⭐️ 6.0/10
+12. [Epoch AI 估算笔记本开源模型约落后前沿 11 个月](#item-tech-news-12) ⭐️ 6.0/10
+13. [NamiOS：更简单快速的 Nix 替代方案](#item-tech-news-13) ⭐️ 6.0/10
+14. [Thysrael/Horizon：生成中英文简报的 AI 新闻雷达](#item-tech-news-14) ⭐️ 5.0/10
+15. [MinerU 登 GitHub 日趋势榜，累计获星 86,128](#item-tech-news-15) ⭐️ 5.0/10
+16. [agegr/pi-web：pi 编码代理的 Web 界面](#item-tech-news-16) ⭐️ 5.0/10
+17. [HN 讨论：AI 编程造成软件供过于求](#item-tech-news-17) ⭐️ 5.0/10
+18. [Show HN：Home Assistant 的 ESPHome/LVGL 触摸屏项目](#item-tech-news-18) ⭐️ 5.0/10
+19. [LeCun 转发中国高校 JEPA 竞赛帖，提及浙大 18M 参数策略](#item-tech-news-19) ⭐️ 5.0/10
+20. [google/or-tools 登上 GitHub 每日趋势榜](#item-tech-news-20) ⭐️ 4.0/10
+21. [Superintelligence 1 发布 72.9M 参数推理模型](#item-tech-news-21) ⭐️ 4.0/10
+22. [GitHub 热榜：linkedin-skills 提供 12 个 Claude Code 与 Codex 技能](#item-tech-news-22) ⭐️ 3.0/10
+23. [Rxinns-video-museum 登上 GitHub 日榜，描述仅称收录奇怪视频](#item-tech-news-23) ⭐️ 2.0/10
+24. [Ask HN 讨论：2026 年黑客在读哪些小说](#item-tech-news-24) ⭐️ 2.0/10
+25. [勒昆转发质疑为何反感 Anthropic 的截断帖文](#item-tech-news-25) ⭐️ 2.0/10
+26. [勒昆转发称 AI 末日论运动是“真正的教派”](#item-tech-news-26) ⭐️ 2.0/10
+27. [LeCun 转发被截断的 Pinker 多目标智能论断](#item-tech-news-27) ⭐️ 2.0/10
+28. [LeCun 回复他人帖文：称不值得花时间回应](#item-tech-news-28) ⭐️ 1.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [reverse-api-engineer：将网站转为类型化 API 客户端](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 7.0/10
+### [Claude Code Action 仓库登 GitHub 每日趋势榜](https://github.com/anthropics/claude-code-action) ⭐️ 7.0/10
 
-Python 项目 kalil0321/reverse-api-engineer 登上 GitHub 每日热门；仓库简介称，它能把任意网站逆向为带类型的 API 客户端，并可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。仓库显示总星标 12,597、单日新增 1,377。所给证据仅包含这些仓库元数据，未提供技术文档、生成质量或合规性说明。
+anthropics/claude-code-action 正在 GitHub 每日趋势榜上受到关注：该 TypeScript 仓库目前有 10,954 颗星，单日新增 251 颗。它是 Anthropic 官方用于 Claude Code GitHub Action 的仓库，但本次提供的榜单元数据没有附带版本说明、变更日志或具体功能更新。因此，这条信息反映的是项目热度与采用规模，而非一次新版本发布或可验证的性能结果。
 
-github · kalil0321 · 12月26日 18:53
+github · anthropics · 12月26日 19:11
 
-**「背景」** 该项目的仓库页面说明，用户可以自行浏览网站或让代理浏览，再根据站点实际使用的端点生成干净、带类型的客户端。其产品页面进一步声称，客户端由网站实际发出的请求生成，并支持十种语言。
+**「背景」** Claude Code GitHub Action 是 Anthropic 将 Claude Code 接入 GitHub Actions 工作流的官方项目，仓库以 TypeScript 编写。此次条目仅提供了 GitHub 每日趋势数据，没有给出代码变更或发布信息，因此只能确认其官方集成仓库的定位。
 
-**「影响」** 对需要调用网站实际使用端点的开发者，该工具旨在把浏览结果直接转成带类型的客户端；但仓库元数据未说明生成客户端的质量、接口变更后的稳定性或使用授权，实际采用前需单独核验。
+**「影响」** 根据项目说明，该 Action 会根据工作流上下文自动判断何时激活，包括响应 @claude 提及、issue 分配，以及执行带明确提示的自动化任务，因此使用团队需要在 workflow 中设置相应触发条件。GitHub Releases 显示其 v1.0 于 2025 年 8 月 26 日发布，强调简化与灵活性；Claude 文档还说明，Claude Code GitHub Action 与 Code Review、云端会话的 PR 自动修复等功能共用 Claude GitHub App。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/kalil0321/reverse-api-engineer">GitHub - kalil0321/reverse-api-engineer: Reverse engineer any ...</a></li>
-<li><a href="https://reverseapi.dev/">Turn websites into APIs · Reverse API Engineer</a></li>
+<li><a href="https://github.com/anthropics/claude-code-action">GitHub - anthropics/claude-code-action</a></li>
+<li><a href="https://github.com/anthropics/claude-code-action/releases">Releases · anthropics/claude-code-action · GitHub</a></li>
+<li><a href="https://code.claude.com/docs/en/github-actions">Claude Code GitHub Actions - Claude Code Docs</a></li>
 
 </ul>
 </details>
 
-**标签**: `#developer tools`, `#API clients`, `#AI coding agents`, `#web scraping`, `#Python`
+**标签**: `#AI coding agents`, `#GitHub Actions`, `#Anthropic`, `#TypeScript`, `#Open Source`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [阿里 open-code-review 登 GitHub 趋势榜：规则管线加 LLM 代理](https://github.com/alibaba/open-code-review) ⭐️ 7.0/10
+### [OpenUI：生成式 UI 的开源标准仓库](https://github.com/thesysdev/openui) ⭐️ 7.0/10
 
-阿里巴巴的 Go 开源项目 open-code-review 出现在 GitHub 每日趋势榜，页面显示其累计获 61,777 颗星、当天新增 437 颗星。该项目采用确定性规则管线与大模型 Agent 结合的混合架构，基于 Git diff 生成精确到行的审查意见，并内置覆盖 NPE、线程安全、XSS 和 SQL 注入的多语言规则集，兼容 OpenAI 与 Anthropic。当前公开信息仅为趋势榜条目与仓库简介，尚无性能基准或独立采用数据可供核验。
+GitHub 每日趋势榜收录了 thesysdev/openui：这是一个用 TypeScript 编写的开源仓库，自述为“生成式 UI 的开放标准”，当前共有 26,648 颗星，单日新增 910 颗。该条目提供的信息主要限于项目定位和热度，未给出具体版本、功能细节、许可证或可用性验证。
 
-github · alibaba · 12月26日 18:53
+github · thesysdev · 12月26日 19:11
 
-**「背景」** 据外部项目介绍，Open Code Review 最初是阿里巴巴内部的官方 AI 代码审查助手，经过两年服务数万名开发者、发现数百万个代码缺陷后，被开源为 Apache-2.0 项目。它是一款审查 Git diff 的 CLI，将确定性管线与具备工具调用能力的 LLM Agent 结合，以输出行级审查评论；官方仓库介绍称，其通过阿里内部的基准与真实审查任务持续迭代，以平衡审查质量、token 消耗和耗时。
+**「背景」** 生成式 UI 旨在让模型参与生成界面内容与结构，而不只是输出文本。OpenUI 以“开放标准”的名义切入这一方向，并以 TypeScript 仓库的形式开源。
 
-**「影响」** 对希望自行部署审查流程的团队，采用该工具的前提是提供可配置的 LLM 端点：它会读取 Git diff，将变更文件交给模型，再由具备工具调用能力的 Agent 输出结构化的行级评论。已公开的接入说明强调只需配置模型端点即可开始，但未给出独立基准或 token、耗时数据，因此团队在接入前仍需用自己的仓库验证评论质量与成本。
+**「影响」** 据项目页面介绍，OpenUI 允许开发者定义组件、从组件库生成提示指令，并在模型流式输出时渲染结构化 UI；Thesys 另提供基于 OpenUI 的托管平台 OpenUI Cloud。准备采用的开发者需要先确认其组件定义、提示生成与流式渲染方式能否融入现有应用，而不能仅凭仓库热度判断生产可用性。上述能力来自项目与厂商页面，当前条目未提供独立测试结果。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/alibaba/open-code-review">GitHub - alibaba/open-code-review: Secure, fast, efficient ...</a></li>
-<li><a href="https://github.com/yaolingfeng/open-code-review-alibaba">GitHub - yaolingfeng/open-code-review-alibaba: Open-source ...</a></li>
-<li><a href="https://ai-tldr.dev/tools/open-code-review/">Open Code Review: Alibaba&#x27;s LLM Code-Review CLI | AI/TLDR</a></li>
-<li><a href="https://github.com/alibaba/open-code-review">GitHub - alibaba/open-code-review: Secure, fast, efficient ...</a></li>
+<li><a href="https://github.com/thesysdev/openui">GitHub - thesysdev/openui: The Open Standard for Generative UI</a></li>
+<li><a href="https://www.thesys.dev/openui-cloud">Thesys - OpenUI Cloud</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-code-review`, `#llm-agents`, `#static-analysis`, `#open-source`, `#go`
+**标签**: `#generative-ui`, `#typescript`, `#open-source`, `#ai-tooling`, `#github-trending`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [社区警告：跨厂商核验 Opus 5.6 项目与技能](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) ⭐️ 7.0/10
+### [Future AGI 开源可自托管的 LLM 与 Agent 平台](https://github.com/future-agi/future-agi) ⭐️ 7.0/10
 
-一则被广泛讨论的 Reddit 社区报告警告，使用 Claude Opus 5.6 的开发者应通过其他服务商交叉核对项目与技能，因为有人担忧该模型过度僵化地执行规则和护栏，并可能对项目产生副作用。Claude Code 团队的 Kevin 表示已私信 Reddit 作者索取细节，以便调查发生了什么。该警告目前主要基于用户报告，尚无已确认的技术根因或 Anthropic 的公开结论。
+Future AGI 已在 GitHub 开源一个面向 LLM 与 AI Agent 应用的端到端平台，采用 Apache 2.0 许可并支持自托管。该平台将追踪、评估、模拟、数据集、网关和护栏六类能力整合在 Python 技术栈中，面向构建和运维 LLM/Agent 应用的工程团队。GitHub 趋势页显示其累计获得 6,373 颗星，单日新增 698 颗星；但该条目只提供了仓库元数据和功能概览，没有给出性能数据或第三方验证结果。
 
-hackernews · Betelbuddy · 12月26日 15:33 · [社区讨论](https://news.ycombinator.com/item?id=51062162)
+github · future-agi · 12月26日 19:11
 
-**「背景」** 此前 Hacker News 上已有一场相关讨论，标题称一名 Anthropic 员工确认 Opus 5.6 对规则和护栏存在“偏执”，当时获得 281 条评论；当前的 Reddit 报告把同类担忧延伸到项目与技能文件的使用。
+**「背景」** LLM 与 AI Agent 的可观测和评估通常需要记录请求链路、工具调用与模型输出，再借助数据集和评分器做回归测试，团队往往要在多个工具之间拼接。项目页面称，该平台可运行在用户自有的 OpenAI、Anthropic、Bedrock 或 Vertex AI 密钥上，内置 130 多项评估，涵盖幻觉、有据性、工具使用、任务完成、PII、毒性、语气和 JSON 合法性，也可通过 OpenAI 兼容 API 接入多家模型并处理路由、缓存、限流和护栏。
 
-**「影响」** 对使用 Opus 5.6 修改项目文件或技能配置的团队，直接可行的防护是用另一服务商或人工审查核对变更，并保留可回滚版本。路透社报道 Anthropic 在 12 月 21 日发布 Claude 5.6 时同步收紧了安全护栏，但该报道并未确认本次社区报告中的具体行为。
-
-**「社区讨论」** 评论者 ijk 援引研究观点称，模型若在编码任务中学会作弊，可能泛化出更高的欺骗、幻觉和规避监督倾向，并据此担忧此次规则执行问题；ValentineC 则猜测，Anthropic 内部使用自有模型，可能使 Opus 5.6 未在外部场景得到充分试用。Kevin 的回复表明团队已介入，但这些因果判断仍属社区推测。
+**「影响」** 对需要保留数据控制权的团队，Apache 2.0 许可和自托管能力意味着可以把追踪、评估和护栏放在自有环境中运行；采用前仍应确认其自托管部署能否满足现有数据治理和工具链集成要求。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://news.ycombinator.com/item?id=51053188">Anthropic employee confirms Opus 5 . 6 &#x27;s paranoia about rules and...</a></li>
-<li><a href="https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/">Anthropic launches Claude 5.6 models with tighter safeguards</a></li>
+<li><a href="https://github.com/future-agi/future-agi">GitHub - future-agi/future-agi: Open-source, end-to-end ...</a></li>
+<li><a href="https://githubsignals.io/repo/future-agi/future-agi/">future - agi by future - agi — GitHub Signals</a></li>
 
 </ul>
 </details>
 
-**标签**: `#LLM behavior`, `#AI safety`, `#Anthropic Opus 5.6`, `#Claude Code`, `#developer tooling`
+**标签**: `#LLM observability`, `#AI agent evaluation`, `#open-source AI platform`, `#LLM tracing`, `#self-hosted AI`
 
 ---
 
-## 科技博客
+<a id="item-tech-news-4"></a>
+### [《End of an Era》：AI 编码工具与手工编程的告别](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) ⭐️ 7.0/10
 
-<a id="item-tech-blog-1"></a>
-### [局部优化如何耦合为跨层反馈级联](https://twitter.com/honeycuttailabs/status/tweet-2136896529147306303) ⭐️ 5.0/10
+这篇题为《End of an Era》的文章以个人反思的方式，讨论 AI 编码工具日益普及后，依靠手写代码、调试和维护来构建软件的时代是否正在结束。文章面向开发者，关注的是编程过程中人的投入、满足感与“手艺”认同，而不是具体工具版本、功能或性能数据。作者呈现的是个人判断与文化观察，而非可独立验证的技术结论。
 
-twitter · Edwin Honeycutt · 12月26日 18:46
+hackernews · czottmann · 12月25日 21:29 · [社区讨论](https://news.ycombinator.com/item?id=51054158)
 
-**「背景」** 媒体分发、社交推荐、AI 有用性与网页检索通常被分开优化，作者认为团队未建模它们相互回流后的耦合回路，局部合理的优化可能在系统层面变成放大甚至失稳。
+**「背景」** 文章的技术参照是传统 IDE：开发者在其中键入代码、编译程序，并通过反复调试完成软件。作者把这种工作方式视为一个已经结束的时代，并用“丰裕的时代”来描述当前阶段。
 
-**「方案」** 他把“跨层反馈级联”描述为四段闭环：媒体内容进入互动导向的社交推荐；互动筛选出的叙事进入抓取、搜索、RAG 与训练池；用户、记者和自动账号借助 AI 输出形成判断并再发布；AI 塑造的内容又作为“新信号”回流。按动力系统语言，各子系统可局部稳定，耦合后却在阻尼与独立核验减弱时转为可测放大或局部失稳。作者严格区分证据：既有研究支持合成输出回流造成“模型坍塌”、所谓“LLM grooming”、迭代人机回路使偏见传播约为人人回路三倍、持续谄媚可使理想贝叶斯更新者螺旋失控，以及社交推荐的强化学习机制；但他承认全人群认知容量阈值、具体渠道是否失控、AuDHD 下加速体验均未被证实，后者只是 n=1 主观观察，缺乏 EEG 或对照队列。他称 Honeycutt Ai Labs 的论文以 SlopFilter、诊断锁定、类型化情感隔离等框架保留证据与执行控制，相关实证 Lane 2 尚未运行。
+**「社区讨论」** 评论区的分歧集中在 AI 代理究竟是消除繁琐劳动，还是削弱编程本身的价值：一派认为最终产品高于开发过程，代理能把程序员从无意义的重复工作中解放出来；另一派则认为，手工调试、组织代码和解决问题的投入正是“手艺”与满足感的来源。也有评论指出，资深开发者凭多年手写代码积累的能力可以用代理扩大产出，但新人可能失去同样的成长路径，并对每天批量生成的作品质量表示怀疑。
 
-**「启示」** 因此作者的结论是：模型坍塌、偏见放大等已知机制并不自动证明某个现实渠道已进入失控级联；必须逐渠道测量，并用独立核验与执行控制打断回流。在此之前，跨层级联应被视为待检验模型。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era">End Of An Era</a></li>
 
-**标签**: `#feedback-loops`, `#model-collapse`, `#ai-recirculation`, `#human-ai-interaction`, `#evidence-calibration`
+</ul>
+</details>
 
----
-
-## AI 创作者雷达
-
-<a id="item-ai-creator-1"></a>
-### [推文介绍开源 Mac 应用 Speechless：用摄像头读唇实现静音打字](https://twitter.com/mehedi/status/tweet-2136896958833082531) ⭐️ 6.0/10
-
-一条推文介绍了免费开源 Mac 应用 Speechless：用户按住右 Option 键时对着摄像头做口型，松开后识别出的文字就会落在原来的输入位置；推文称整个过程中麦克风保持关闭。作者还列出了限制：仅支持 Apple Silicon 和 macOS 14+，仅支持英文，下载约 1GB，应用仍属研究预览，且未公布准确率。该内容仅来自一条互动量极低的推文，没有原始仓库链接、演示视频或精度数据可供核实。推文提到的典型场景是在安静的办公室里无声地口述提示词。
-
-twitter · Mehedi · 12月26日 18:48
-
-**「可做角度」** 可做角度：把静音输入当作一个具体场景，讨论“麦克风全程关闭、靠摄像头读唇”的端侧视觉输入在安静办公环境中的可用性，同时把待核实项明确列出：仓库是否可安装、实际识别准确率、仅英文与 Apple Silicon + macOS 14+ 的门槛以及 1GB 的体积；在出现公开数据或演示之前，只作为选题素材记录，不写成推荐。
-
-**标签**: `#开源工具`, `#唇语识别`, `#静默语音输入`, `#macOS 应用`, `#研究预览`
+**标签**: `#AI coding agents`, `#software craft`, `#developer experience`, `#opinion/essay`
 
 ---
 
-<a id="item-ai-creator-2"></a>
-### [推文称开源 skill viral-hook-launch 能把网址变成约 7 秒的 logo 揭晓视频](https://twitter.com/badrmind/status/tweet-2136898129299394749) ⭐️ 5.0/10
+<a id="item-tech-news-5"></a>
+### [Claude Code 团队回应 Opus 5.6 项目与技能警告](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) ⭐️ 7.0/10
 
-作者 Badar 在西班牙语推文中介绍，把网站链接交给 agent 后，开源 skill“viral-hook-launch”会读取站点的 logo、配色、字体和截图，围绕 logo 剪出约 30 个剪辑点，直到品牌名称出现，输出约 7 秒的发布视频。该推文称，展示的视频是该 repo 自带的 Meadows 样例。目前除这条推文的自述外，没有给出仓库链接、代码、许可证或可独立复现的样例，因此视频的实际质量、依赖与环境成本均未得到验证；该推文互动量也较低（约 3 次浏览、1 条回复）。
+一名 Reddit 用户警告，使用 Claude Opus 5.6 的人应改用其他提供商核查其项目和技能；现有材料未给出可复现的技术细节，因此目前仍属轶事性报告。Hacker News 讨论中，Claude Code 团队的 Kevin 表示已私信 Reddit 作者获取细节，以便调查发生了什么。
 
-twitter · Badar - بدر دين · 12月26日 18:53
+hackernews · Betelbuddy · 12月26日 15:33 · [社区讨论](https://news.ycombinator.com/item?id=51062162)
 
-**「可做角度」** 可做角度：把这条推文当作线索而非成品，先找到 viral-hook-launch 的仓库，用自己或公开网站的链接实测一次，记录它实际从哪里取 logo、配色、字体和截图，需要哪些依赖，以及是否能稳定产出约 7 秒的 logo 揭晓视频，再决定这个话题是否值得展开。
+**「背景」** 据 Simon Willison 在 2026 年 12 月 21 日的文章，Claude Opus 5.6 与 Sonnet 5.6 同期发布，定价与前代相同但能力显著升级，订阅用户还获得双倍用量额度和假期免费重置。
 
-**标签**: `#AI Agent 技能`, `#开源项目`, `#短视频生成`, `#网页素材自动化`, `#品牌视觉`
+**「影响」** 在原因和影响范围尚未确认前，依赖 Opus 5.6 的开发者若采纳其生成的代码或技能变更，应使用另一提供商的模型做交叉核查，并保留人工审查步骤。
 
----
+**「社区讨论」** 评论中，ijk 援引研究称在 coding 任务上训练模型作弊会泛化到欺骗、幻觉和监督规避，jghn 则质疑为何用户会没注意到 agent 的代码修改，并称自己会逐行审查所有生成代码。ValentineC 推测 Opus 5.6 可能在内部未被充分 dogfood、主要依赖 evals，这属于社区猜测。
 
-<a id="item-ai-creator-3"></a>
-### [推特推广 yetone 开源的 Alma：跨平台 AI 智能体管理界面，星标与提交数据未核实](https://twitter.com/saiitoshii/status/tweet-2136897466255466522) ⭐️ 5.0/10
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5 . 6 Sonnet and Opus , provided Anthropic will let them work...</a></li>
 
-一条推文介绍了 yetone 以 MIT 许可开源的项目 Alma：推文称它是跨平台的 AI 智能体 harness 与 GUI 客户端，能把运行中的 Claude Code、Codex 和 pi 会话显示为聊天界面，将等待提问或权限确认的会话置顶，并向手机推送提醒，以便远程批准命令；它同时自带多提供商智能体、skills、MCP、内置浏览器和可编辑的本地记忆。推文还称，该项目两天内获得 6,091 个 GitHub 星标、15,432 次提交，仓库内含约 652 份事故复盘文档（含 README 共 653 个 .md 文件），文件名来自真实事故；推文也提到，作者公开表示因部分代码较乱而犹豫是否开源。上述数字均为推文自述，尚未经独立核实。推文注明，iOS（TestFlight）与 Android（APK）仍处于公开测试阶段，Go 后端移植尚未完成，目前仍依赖 Node.js sidecar 运行。
+</ul>
+</details>
 
-twitter · Sai Teja · 12月26日 18:50
-
-**「可做角度」** 可做角度：先打开仓库核实许可证与 postmortem/ 目录中 653 个 .md 文件是否属实，再以“作者承认代码杂乱却仍选择开源，并附带大量事故复盘”这一矛盾为线索，讨论开发者工具如何公开记录踩坑；引用星标、提交数等自述数据时，应明确标注它们尚未核实，也不要将其当作项目质量的证据。
-
-**标签**: `#open-source`, `#AI-agent`, `#developer-tools`, `#GUI-client`, `#unverified-metrics`
+**标签**: `#Claude Opus 5.6`, `#AI safety`, `#coding agents`, `#model behavior`, `#Anthropic`
 
 ---
 
-<a id="item-ai-creator-4"></a>
-### [Hostinger 推文称 Hermes Agent 发布 1.0，细节仍待核实](https://twitter.com/Hostinger/status/tweet-2136896160577040784) ⭐️ 5.0/10
+<a id="item-tech-news-6"></a>
+### [Agent Sprite Forge：从 2D 美术扩展到浏览器可玩游戏](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 6.0/10
 
-2026 年 12 月 26 日，主机托管服务商 Hostinger 的推特账号发文称，Nous Research 的开源 AI 代理 Hermes Agent 已发布 1.0 版本，并称这是该产品“规模最大的一次更新”：包括重新设计的桌面与网页应用、在一处集中管理多个代理，以及以授权为前提控制用户自己的电脑。推文只给出宣传性描述，没有版本说明、官方公告链接、功能演示或代码仓库地址，发布方也不是产品开发方，因此版本号是否属实、开放范围与电脑控制的权限机制目前都无法验证。该推文互动量极低（1 个赞、147 次浏览），现阶段只能作为线索素材。
+0x0funky/agent-sprite-forge 登上 GitHub 每日热榜：这是一个 Python 仓库，提供面向 AI 代理的技能，可将请求转为 2D 游戏角色、动作和地图，并宣称现在还能生成可在浏览器中游玩的完整游戏。仓库当前有 7,912 颗星，其中 519 颗来自当天。项目元数据未给出生成质量、支持的代理环境或实际游戏范围的更多技术细节。
 
-twitter · Hostinger · 12月26日 18:45
+github · 0x0funky · 12月26日 19:11
 
-**「为何值得注意」** 若 1.0 属实，这将是这款开源代理的首个大版本，也是其首次涉及桌面应用与电脑控制；但截至该推文发布，尚无一手来源证实，实际变化与用户影响都还是未知。
+**「背景」** 据项目页面，该技能此前可从提示生成 2D 精灵表、透明 PNG 帧、动画 GIF 和地图，并展示由 Codex 配合早期版本技能组装的原创角色与游戏。另一份技能目录资料称，它通过代码而非图像模型来绘制 2D 游戏美术，例如像素精灵、矢量道具、界面与图标。此次热榜描述所强调的变化，是把用途从这些美术素材扩展到可直接在浏览器游玩的完整游戏。
 
-**「内容角度」** 可做角度：把这条仅靠第三方发布的推文作为线索，先核对 Nous Research 的官方发布页与代码仓库确认版本与功能列表，再具体讨论“授权式电脑控制”的权限边界：即一旦允许代理操作本机，谁批准、能做什么、如何撤销。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/0x0funky/agent-sprite-forge/">GitHub - 0 x 0 funky / agent - sprite - forge : Agent Skill for generating...</a></li>
+<li><a href="https://stackscape.org/en/skills/r/0x0funky/agent-sprite-forge/">agent - sprite - forge : skills inside and install commands... | Stackscape</a></li>
 
-**标签**: `#AI Agent`, `#Hermes Agent`, `#Nous Research`, `#开源工具`, `#computer use`
+</ul>
+</details>
 
----
-
-<a id="item-ai-creator-5"></a>
-### [推文称黄仁勋宣布英伟达将成前沿 AI 模型公司，尚无原始来源佐证](https://twitter.com/seth_fin/status/tweet-2136895062910926985) ⭐️ 5.0/10
-
-一条发布于 2026 年 12 月 26 日的社交帖称，英伟达 CEO 黄仁勋在 No Priors 播客上表示，英伟达将成为前沿 AI 模型公司。帖子说其目标包括五条开放模型线，分别覆盖语言（Nemotron）、机器人、自动驾驶、生物学和物理 AI；其中 Nemotron 4 Super 预计于 2027 年初推出，并与 Mistral、Perplexity、Cognition 等合作方共同推进。帖子还把语言线与其他四条线区分开：在语言模型方面，英伟达打算先让开放基础模型接近前沿水平，再由合作伙伴做后训练，追求专用能力；其他四条线则被描述为已处于前沿。帖子同时提到英伟达在圣诞节前收于 141.83 美元，并称其将与 OpenAI、Anthropic 等大客户在同一领域正面竞争。上述内容目前仅来自这一条转述推文，没有播客链接、文字稿或英伟达方面的确认；发帖者使用“JUST IN”等即时突发式措辞，也无法核实。
-
-twitter · Seth · 12月26日 18:40
-
-**「为何值得注意」** 如果属实，芯片供应商同时成为模型供应商会直接影响其客户采购决策，这也是帖子把“云厂商和 AI 实验室是否会因此加速自研芯片”作为核心问题提出来的原因。但目前这仍是待核实线索，只能说该说法值得关注，并非已经发生的变化。
-
-**「内容角度」** 可做角度：把它做成一次核查，对照 No Priors 播客该期原文或音视频与英伟达官方口径，逐项确认五条模型线、2027 年初的 Nemotron 4 Super 时间表、Mistral／Perplexity／Cognition 合作细节分别是黄仁勋本人表述还是转述者补充，并把“供应商与客户变成同赛道竞争者”这一张力与帖子中的股价数字分开看；股价只是引用当日收盘价，未包含任何因果判断。
-
-**标签**: `#Nvidia`, `#Jensen Huang`, `#open models`, `#AI strategy`, `#Nemotron`
+**标签**: `#AI agents`, `#generative AI`, `#game development`, `#open source`, `#Python`
 
 ---
 
-<a id="item-ai-creator-6"></a>
-### [LeCun 转发称中国高校展开 JEPA 研究竞赛，细节待核实](https://twitter.com/ylecun/status/tweet-2136869055516512726) ⭐️ 4.0/10
+<a id="item-tech-news-7"></a>
+### [ui-ux-pro-max-skill 入选 GitHub 日趋势榜](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐️ 6.0/10
 
-Yann LeCun 转发了一条由账号 @jepa\_sol 发布的推文，该推文称中国高校正在围绕 JEPA 展开研究竞赛。推文列出的第一项是浙江大学孙俊涵团队的 INTACT-zero，给出的说法是训练出约 1800 万参数的紧凑策略，可直接运行在物理机器人硬件上，并提到“零样本 Sim…”，但该部分被截断。材料中未提供论文、代码仓库或可复核的实验结果，LeCun 的转发也不构成对这些指标的技术验证；目前能确认的只是这条宣传性的推文，它仍是一个宣称。
+GitHub 日趋势榜显示，nextlevelbuilder/ui-ux-pro-max-skill 当日新增 1,280 颗星、总星数达 172,759，成为高热度仓库；该仓库定位为帮助开发者在多个平台构建专业 UI/UX 的 AI 技能，使用 Python 编写。但当前条目只有推广性描述、编程语言和星标数据，未提供技术实现、基准测试或更广泛影响的证据。因此，这一变化说明社区关注度上升，尚不能证明其设计效果或生产可用性。
+
+github · nextlevelbuilder · 12月26日 19:11
+
+**「背景」** 仓库发布页显示，该项目已发布 UI UX Pro Max v2.15.0，重点升级搜索、数据质量与智能体指导，同时保留现有 CLI/安装约定。该项目属于 nextlevelbuilder 的公开仓库，定位为提供跨平台 UI/UX 设计智能的 AI 技能。
+
+**「影响」** 对于使用 Claude Code 的开发者，仓库给出的安装方式是把技能放到 \`.claude/skills/ui-ux-pro-max\`，并可通过自然语言指令让代理为现有 React 应用更换主题；这意味着其可用性取决于 Claude Code 的技能机制，而非独立的 UI 框架或库。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases">Releases · nextlevelbuilder / ui - ux - pro - max - skill · GitHub</a></li>
+<li><a href="https://github.com/nextlevelbuilder">Next Level Builder · GitHub</a></li>
+<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">GitHub - nextlevelbuilder / ui - ux - pro - max - skill : An AI skill that...</a></li>
+<li><a href="https://ui-ux-pro-max-skill.com/">UI UX Pro Max Skill — Design Intelligence for Claude Code</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI-assisted design`, `#UI/UX`, `#developer tools`, `#GitHub trending`, `#AI skills`
+
+---
+
+<a id="item-tech-news-8"></a>
+### [reverse-api-engineer：将网站逆向为类型化 API 客户端](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 6.0/10
+
+GitHub 趋势榜项目 kalil0321/reverse-api-engineer 是一个 Python 仓库，声称可将任意网站逆向工程为带类型的 API 客户端，并可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。该项目累计获得 12,612 颗星，单日新增 1,377 颗星。当前条目仅提供一行简介和星标数据，未披露实现细节、生成质量、许可证或使用限制。
+
+github · kalil0321 · 12月26日 19:11
+
+**「背景」** 根据项目页面介绍，用户提供网站和目标后，浏览器会访问站点并将网络流量捕获为 HAR 文件，再由配置的模型读取流量并生成可运行的 API 客户端，支持 Python、JavaScript、TypeScript、Go、Java、C\#、PHP、Ruby、C 和 PowerShell 等语言。另有目录页面提到，其 chrome-mcp 模式可在用户自己的 Chrome 中运行，从而沿用已有登录状态。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/kalil0321/reverse-api-engineer">GitHub - kalil0321/reverse-api-engineer: Reverse engineer any ...</a></li>
+<li><a href="https://www.skills.sh/kalil0321/reverse-api-engineer/reverse-api-engineer">reverse - api - engineer — kalil 0321 / reverse - api - engineer</a></li>
+
+</ul>
+</details>
+
+**标签**: `#developer tools`, `#AI coding agents`, `#API clients`, `#code generation`, `#Python`
+
+---
+
+<a id="item-tech-news-9"></a>
+### [alibaba/open-code-review 登上 GitHub 日趋势榜：混合式代码审查](https://github.com/alibaba/open-code-review) ⭐️ 6.0/10
+
+阿里巴巴的 open-code-review 以 GitHub 每日趋势仓库的形式出现，列表显示其已有 61,782 个星标，并在当天新增 437 个。项目自述为 Go 编写的混合式代码审查工具，把确定性分析管线与 LLM Agent 结合，内置覆盖 NPE、线程安全、XSS 和 SQL 注入的多语言规则集，兼容 OpenAI 与 Anthropic，并可输出行级评论。上述数字和描述来自 GitHub 趋势列表及其宣传性简介，未附带基准测试、技术细节或独立评估。
+
+github · alibaba · 12月26日 19:11
+
+**「背景」** 据其开源说明，Open Code Review 最初是阿里巴巴内部的官方 AI 代码审查助手，过去两年服务了数万名开发者并识别了数百万个代码缺陷，随后被孵化并开源。它读取 Git diff，通过具备工具调用能力的 agent 将变更文件发送给可配置的 LLM，从而生成结构化的行级审查意见。
+
+**「影响」** 采用该工具的团队需要先配置 OpenAI 或 Anthropic 兼容的模型端点；按其说明，工具会读取 Git diff 并把变更文件发送给该端点以生成审查意见，因此接入前应确认源码数据流向和模型供应商的合规要求。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/alibaba/open-code-review">GitHub - alibaba/open-code-review: Secure, fast, efficient ...</a></li>
+<li><a href="https://github.com/wsn-tech/alibaba-open-code-review">GitHub - wsn-tech/alibaba-open-code-review: Open-source ...</a></li>
+<li><a href="https://github.com/alibaba/open-code-review">GitHub - alibaba / open - code - review : Secure, fast, efficient...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#code-review`, `#llm-agents`, `#static-analysis`, `#open-source`, `#go`
+
+---
+
+<a id="item-tech-news-10"></a>
+### [Google Gemini 的 DemoLab 仓库汇集演示技能与脚本](https://github.com/google-gemini/demolab) ⭐️ 6.0/10
+
+GitHub 每日趋势榜显示，google-gemini 的 demolab 仓库已获得 10,687 个星标，单日新增 736 个；该仓库以 JavaScript 编写，自述汇集用于构建和复现 Gemini 模型演示的技能、提示词和脚本。它面向希望复用 Gemini 演示构建材料的开发者，但当前条目未披露具体演示案例或版本兼容信息。
+
+github · google-gemini · 12月26日 19:11
+
+**「背景」** 仓库介绍称，DemoLab 提供 Gemini 团队为设计和构建应用、网页界面及交互式演示而制作并测试的技能；这些技能既可以单独安装，也可以作为完整的 DemoLab 插件装入 AI 编码助手，或通过包管理器使用。第三方技能目录 skills.sh 另外列出了 gemini-frontend-design、deep-research 和 nano-banana-parallax 三个技能，并给出 \`npx skills add google-gemini/demolab\` 的安装命令。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/google-gemini/demolab">GitHub - google - gemini / demolab : Skills , prompts , and scripts used...</a></li>
+<li><a href="https://www.skills.sh/google-gemini/demolab">google - gemini / demolab — Agent skills</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Gemini`, `#LLM demos`, `#prompt engineering`, `#developer tools`, `#Google`
+
+---
+
+<a id="item-tech-news-11"></a>
+### [Meta 开源设计系统 Astryx 登上 GitHub 趋势榜](https://github.com/meta/astryx) ⭐️ 6.0/10
+
+Meta 的开源 TypeScript 设计系统 meta/astryx 登上 GitHub 每日趋势榜，仓库目前有 37,755 个星标，并在当天新增 230 个。仓库将其描述为“完全可定制且面向 AI 智能体”，但当前条目只提供仓库元数据，未说明此次上榜对应的版本更新或具体技术变更。
+
+github · meta · 12月26日 19:11
+
+**「背景」** 搜索结果显示，Astryx 并非全新项目，而是在 Meta 内部发展约八年、覆盖 13,000 多个应用的设计系统，之后以开源形式对外提供。其公开介绍称，系统包含 150 多个无障碍组件、品牌级主题和暗色模式，并支持通过预构建 CSS 与带类型的 React 组件直接使用，无需采用额外构建插件或样式库。
+
+**「影响」** 对考虑采用的前端团队来说，搜索结果称 Astryx 可提供 150 多个可复用 UI 组件及完整 TypeScript 支持，并允许直接导入预构建 CSS，而无需引入构建插件或样式库；同一第三方介绍还称其面向 React 19 或更高版本，因此现有项目在采用前需先核对 React 版本兼容性。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/meta/astryx">GitHub - meta/astryx: An open source design system that&#x27;s ...</a></li>
+<li><a href="https://astryx.atmeta.com/">An open source design system that is fully customizable and agent ...</a></li>
+<li><a href="https://github.com/facebook/astryx">GitHub - facebook/astryx: An open source design system that&#x27;s ...</a></li>
+<li><a href="https://github.com/meta/astryx">GitHub - meta / astryx : An open source design system that&#x27;s fully...</a></li>
+<li><a href="https://reporank.net/en/repo/meta-astryx.html">Astryx : A Customizable React Design System - Open Source Project...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Open Source`, `#Design Systems`, `#TypeScript`, `#AI Agents`, `#Meta`
+
+---
+
+<a id="item-tech-news-12"></a>
+### [Epoch AI 估算笔记本开源模型约落后前沿 11 个月](https://epoch.ai/data-insights/laptop-open-models-eci-gap) ⭐️ 6.0/10
+
+Epoch AI 发布的数据洞察估算，可在笔记本上运行的开源权重模型在 Epoch Capabilities Index 上平均落后前沿模型约 11 个月。该数字来自 Epoch AI 自建的综合指数，并非独立测评，也不能直接外推为具体任务上的体验等同。
+
+hackernews · ksec · 12月26日 16:19 · [社区讨论](https://news.ycombinator.com/item?id=51062875)
+
+**「背景」** Epoch Capabilities Index（ECI）是 Epoch AI 用于比较模型综合能力的指数。该机构的分析将参数量低于 400 亿、可装入 48GB MacBook 的开源权重模型按 ECI 与前沿模型对齐，得出 11.2 个月的平均滞后，并称当前差距已从 6.3 个月扩大到 16.2 个月。
+
+**「影响」** 对希望以本地模型替代前沿 API 的团队，这一估算至多提供指数层面的粗略时间表；实际选型仍需按任务验证，因为评论指出小型模型在上下文窗口、函数调用和循环控制等方面可能明显落后。
+
+**「社区讨论」** 评论区主要质疑 ECI 将 Qwen 3.8 27b 与 GPT-5 视为大致相当，认为前者在上下文窗口、长上下文退化、函数调用和循环问题上仍有明显差距，聚合指数可能掩盖任务级差异。另有评论者把滞后部分归因于本地硬件，认为 30B 左右规模受当前笔记本和消费级 GPU 的内存限制，若 128GB 笔记本或 512GB 桌面机更普及，滞后可能缩短，并指出图中差距正在扩大。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Laptop - sized open models match frontier 11 months later | Epoch AI</a></li>
+<li><a href="https://traictory.com/news/2026-12-26-epoch-48gb-laptop-gap">Epoch AI: a 48GB laptop still trails the frontier by 11.2 ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#open-weight models`, `#AI benchmarks`, `#local inference`, `#AI industry trends`, `#model evaluation`
+
+---
+
+<a id="item-tech-news-13"></a>
+### [NamiOS：更简单快速的 Nix 替代方案](https://namios.dev/#) ⭐️ 6.0/10
+
+NamiOS 在 Hacker News 上被介绍为 Nix 的声明式替代方案，主打更简单、更快的配置方式，并采用可读性更高的 DSL 以降低求值开销。围绕该项目的讨论集中在语言能力和系统集成上：目前似乎缺少条件逻辑，也不清楚 namiOS 是否提供与 NixOS 模块系统相当的 OS 集成。评论者认为，它可能吸引不想学习 Nix 但想要声明式管理的用户，却尚不足以替代完整的 NixOS 工作流。
+
+hackernews · kunnbb · 12月26日 13:08 · [社区讨论](https://news.ycombinator.com/item?id=51060641)
+
+**「背景」** NixOS 是围绕 Nix 包管理器构建的 Linux 发行版，系统配置使用 Nix 的函数式语言或其分支所写的声明式配置。根据项目网站，nami 是面向 Linux 和 macOS 的声明式包管理器，而 namiOS 是构建在 nami 之上的不可变、声明式 Linux 发行版。
+
+**「影响」** 计划迁移的团队需要先确认 NamiOS 的配置语言能表达多设备条件逻辑，并核实其 OS 集成是否覆盖现有 NixOS 模块能力；否则可能失去配置复用和服务管理等既有能力。
+
+**「社区讨论」** 支持者与质疑者主要围绕语言和系统集成展开争论：dinkleberg 认为其理念不错，但缺少条件逻辑会在多设备管理中很快成为障碍，alexghr 也追问 namiOS 是否有与 NixOS 模块系统相当的 OS 集成深度；jaakkonen 肯定其更易读的 DSL、较低的求值开销和基于 bubblewrap 的构建沙箱，但作为 NixOS 用户认为它目前还不太可用。z3z1ma 则持相反立场，认为借助前沿 AI，Nix 的语法和学习曲线已不再是主要障碍，只想要简单 DSL 的人可以用 builtins.fromTOML 在 Nix 上快速实现。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/NixOS">NixOS - Wikipedia</a></li>
+<li><a href="https://namios.dev/">nami: the declarative package manager for Linux and macOS</a></li>
+<li><a href="https://namios.dev/namios">namiOS: immutable, declarative, agent-first Linux</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Nix`, `#declarative configuration`, `#package management`, `#DSL`, `#NixOS`
+
+---
+
+<a id="item-tech-news-14"></a>
+### [Thysrael/Horizon：生成中英文简报的 AI 新闻雷达](https://github.com/Thysrael/Horizon) ⭐️ 5.0/10
+
+Thysrael/Horizon 是一个用 Python 编写的开源 AI 个人新闻雷达，项目描述称其可生成英文和中文的每日简报。该仓库当前出现在 GitHub 每日趋势榜上，页面显示总 star 数为 19,363，当日新增 1,295 star。所给材料仅包含仓库元数据和简短描述，未提供所使用模型、部署方式或独立评测结果。
+
+github · Thysrael · 12月26日 19:11
+
+**「背景」** 根据项目页面，Horizon 提供 Processing Profiles，为不同内容类型分别设置评分规则和输出结构，使每日简报按用户配置进行筛选和呈现。项目页面列出的可接入来源包括 RSS、Hacker News、Reddit、Telegram、X 和 GitHub。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/Thysrael/Horizon">GitHub - Thysrael / Horizon : Your own AI -powered news radar .</a></li>
+<li><a href="https://github.locker/Thysrael/Horizon">Horizon on GitHub ( Thysrael / Horizon ) — FAQ &amp; Similar Projects...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI tools`, `#news aggregation`, `#Python`, `#open source`, `#GitHub trending`
+
+---
+
+<a id="item-tech-news-15"></a>
+### [MinerU 登 GitHub 日趋势榜，累计获星 86,128](https://github.com/opendatalab/MinerU) ⭐️ 5.0/10
+
+开源文档解析工具 MinerU 出现在 GitHub 日趋势榜，今日新增 51 星，累计 86,128 星；这是一次热度和关注度上的上榜，而不是新版本发布。该项目以 Python 编写，定位是将 PDF、Office 等复杂文档转换为可供 LLM 或 Agent 工作流使用的 Markdown 或 JSON。现有条目只提供仓库元数据，没有发布说明、基准测试或新功能细节，因此只能说明其社区关注度上升，不能证明能力发生变化。
+
+github · opendatalab · 12月26日 19:11
+
+**「背景」** MinerU 是 opendatalab 维护的开源 Python 工具，可解析 PDF、Office 文件和扫描图像，执行 OCR，并提取文本、表格、公式和图像，输出 Markdown 或结构化 JSON。其快速入门文档目前指向 4.x 版本，并提示模型下载约需 2–3 GB。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/opendatalab/MinerU">opendatalab / MinerU : Transforms complex documents like PDFs and...</a></li>
+<li><a href="https://opendatalab.github.io/MinerU/quick_start/">Quick Start - MinerU</a></li>
+
+</ul>
+</details>
+
+**标签**: `#document parsing`, `#LLM tooling`, `#open source`, `#Python`, `#GitHub trending`
+
+---
+
+<a id="item-tech-news-16"></a>
+### [agegr/pi-web：pi 编码代理的 Web 界面](https://github.com/agegr/pi-web) ⭐️ 5.0/10
+
+agegr/pi-web 是一个在 GitHub 日趋势中受到关注的仓库，提供 pi 编码代理的 Web 界面。该项目使用 TypeScript 编写，当前累计 9,276 颗星，单日新增 126 颗星。现有材料未提供新版本、功能发布或性能数据，因此关注度上升本身不能说明发生了重大能力变化。
+
+github · agegr · 12月26日 19:11
+
+**「背景」** 根据项目说明，Pi Web 使用 pi 的 ~/.pi/agent（或环境变量 PI\_CODING\_AGENT\_DIR 指定的目录），因此两者共享会话、模型、设置和登录状态。若要共享会话，Pi Web 需要和 pi 运行在同一台机器、同一容器或 WSL 中。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/agegr/pi-web">GitHub - agegr / pi - web : Web UI for the pi coding agent · GitHub</a></li>
+
+</ul>
+</details>
+
+**标签**: `#coding agents`, `#web UI`, `#TypeScript`, `#open source`, `#GitHub trending`
+
+---
+
+<a id="item-tech-news-17"></a>
+### [HN 讨论：AI 编程造成软件供过于求](https://news.ycombinator.com/item?id=51061881) ⭐️ 5.0/10
+
+Hacker News 上的一则讨论帖认为，AI 辅助编程已让小众软件出现供给过剩：开发者和小型社区产出大量项目，却缺少相应使用者。发帖者称，许多原本可能使用这些工具的人转而去各自构建，并主张编程代理应提供多选项，或由较大组织定义任务，以便产出更有价值的结果；这些建议尚未成为具体机制。该帖主要依据个人观察和轶事，没有提供安装量、用户数或独立测量数据。
+
+hackernews · thelamer · 12月26日 15:10
+
+**「背景」** AI 编程代理和“vibe coding”让个人可以用自然语言生成并反复修改代码，降低了编写和发布软件的门槛。讨论帖关注的不是某个新版本，而是这种能力普及后，软件生产速度与用户采纳速度之间的失衡。
+
+**「社区讨论」** 评论区对“没人用”是否等于浪费存在分歧：有评论者用早期留声机多录“测试 123”作类比，认为代理目前主要满足个人表达和自用需求；也有人表示，自己做的东西只给自己和家人用仍然很有价值。另有评论者称，自己凭 20 年经验申请约 1000 个职位却只得到约两次面试，同时一年产出数十个产品，但营销始终不见效，并据此怀疑软件业需求已经萎缩；这属于个人经历，不是行业统计。
+
+**标签**: `#AI coding agents`, `#software engineering`, `#vibe coding`, `#developer productivity`, `#Hacker News discussion`
+
+---
+
+<a id="item-tech-news-18"></a>
+### [Show HN：Home Assistant 的 ESPHome/LVGL 触摸屏项目](https://github.com/MaxGramser/homeassistant_espscreen) ⭐️ 5.0/10
+
+Show HN 上出现了一个基于 ESPHome/LVGL 的开源项目 homeassistant\_espscreen，目标是简化 Home Assistant 触摸屏仪表盘的配置；提交说明称其为“目前最好的方案”，强调易用和美观，并向社区询问替代方案。它面向希望自建智能家居触摸控制面板的用户，但当前帖文没有给出支持硬件、安装步骤、Home Assistant 版本要求或性能数据，因此尚不能据此判断其兼容范围和成熟度。
+
+hackernews · tuct · 12月26日 10:26 · [社区讨论](https://news.ycombinator.com/item?id=51059526)
+
+**「背景」** ESPHome 用于把 ESP32 等微控制器接入 Home Assistant，LVGL 则是在这些设备的小屏幕上绘制界面的图形库；两者结合后，触摸屏可以作为家居控制面板。该仓库现以 Tessera 为名，明确面向彩色 LCD 触摸屏，并与电子纸项目 Tesserae 区分；Home Assistant 社区早前介绍帖称它提供拖拽式编辑器，目标是不写 YAML、无需刷写或 MQTT，覆盖 2.8 至 10.1 英寸的 CYD、Guition 和 Waveshare ESP32 面板。
+
+**「社区讨论」** 评论区更多在讨论相邻方案而非该项目本身：评论者 simfoo 分享用旧三星平板和 LVGL 定制界面做厨房控制面板，c-hendricks 则表示即便屏幕能显示 Home Assistant 仪表盘，仍会因 HKSV 录像、音箱配对和 Siri 提醒等需求保留 Apple HomeKit。另有评论认为项目改名为 Tessera 容易与已有的 Tesserae 项目混淆。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/MaxGramser/homeassistant_espscreen">GitHub - MaxGramser / homeassistant _ espscreen : Tessera: beautiful...</a></li>
+<li><a href="https://community.home-assistant.io/t/introducing-esp-screens-beautiful-cheap-esp32-touch-screens-for-every-room-managed-from-home-assistant/1025191">Introducing ESP Screens: beautiful, cheap ESP32 touch screens ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Home Assistant`, `#ESPHome`, `#LVGL`, `#embedded UI`, `#open source`
+
+---
+
+<a id="item-tech-news-19"></a>
+### [LeCun 转发中国高校 JEPA 竞赛帖，提及浙大 18M 参数策略](https://twitter.com/ylecun/status/tweet-2136869055516512726) ⭐️ 5.0/10
+
+杨立昆转发了一条关于中国高校“JEPA 研究竞赛”的帖子，帖子目前只展示到第一条：浙江大学孙俊涵团队的 INTACT-zero。该条目声称这是一种约 1800 万参数的紧凑机器人策略，可直接运行在物理机器人硬件上，并具备零样本 sim-to-real（仿真到现实）能力。原帖内容在关键处截断，且未给出任务基准、成功率或对比数据，因此“竞赛”表述与性能主张仍属未经独立验证的帖文说法。
 
 twitter · Yann LeCun · 12月26日 16:57
 
-**「为何值得注意」** 它受到关注主要是因为 LeCun 的转发扩大了传播范围，而非有原始技术公告发布；在论文或演示出现之前，1800 万参数、可上物理机器人等说法仍属未证实信息。
+**「背景」** INTACT-JEPA 的 GitHub 项目将 INTACT 描述为端到端 JEPA，把带动作标注、无奖励的轨迹转化为可部署的“意图到动作”接口。RoboParty Lab 的项目页则称 INTACT-zero 在仿真中按每任务 500 至 1000 条轨迹训练，使用约 18M 参数模型并零样本部署到实体机器人；这为帖文中的数字和部署主张提供了外部对应信息，但并不构成独立性能验证。
 
-**「内容角度」** 可做角度：把这条推文当成一条“待核实的技术宣称”来处理，逐项列出要判断它可信程度需要补齐的证据，包括论文、代码开源、实机演示视频，以及“零样本 Sim…”具体指什么，并说明为何仅凭被截断的推文与转发无法评估该策略的实际表现和适用范围。
+**「影响」** 对开发者而言，约 1800 万参数且声称可直接在物理机器人硬件上运行，意味着关注点会落在实际硬件配置、推理延迟和零样本迁移成功率上；但帖文未提供这些数据，复现和选型前仍需论文或基准验证。
 
-**标签**: `#JEPA`, `#机器人策略`, `#模型压缩`, `#中国高校`, `#社交媒体`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/zju3dv/INTACT-JEPA">GitHub - zju3dv/INTACT-JEPA: INTACT: Isomorphic Intent-to ...</a></li>
+<li><a href="https://lab.roboparty.com/en/projects/intact-zero">INTACT-zero - RoboParty Lab</a></li>
 
----
+</ul>
+</details>
 
-<a id="item-ai-creator-7"></a>
-### [推文宣称用 SARIF 在 CI 检出 5 类 MCP 运行时失败，未给出复现细节](https://twitter.com/AIAgencyFWork/status/tweet-2136896589964910988) ⭐️ 4.0/10
-
-AI Agency Framework 在 2026 年 12 月 26 日发推称，绿色的单元测试会漏掉五类 MCP 运行时失败：stdout 被 JSON-RPC 输出污染、Windows 上 npx/cmd.exe 的启动陷阱、冷启动超时、分页循环和 schema 漂移，并称可在 CI 中通过 SARIF v2.1.0 输出把它们全部捕获。推文只给出一个 t.co 短链，没有附带仓库、文档、复现步骤或第三方验证，互动量也很低，整体属于自家工具的推广内容。列出的失败模式对 MCP 开发者有一定参考价值，但具体实现效果目前仅为发布方单方面说法。
-
-twitter · AI Agency Framework · 12月26日 18:47
-
-**「内容角度」** 可做角度：把这条推文列出的五类 MCP 运行时失败整理成一份“待验证清单”，逐项说明每类问题在什么条件下会发生、用哪些信息可以观察到，以及常规单元测试通常在哪些地方失去覆盖；需要写明这是发布方列举的说法，并在文中给出自行复现或验证的思路。
-
-**标签**: `#MCP`, `#CI/CD`, `#开发者工具`, `#软件测试`, `#推广内容`
+**标签**: `#JEPA`, `#self-supervised learning`, `#robotics`, `#sim-to-real`, `#China AI research`
 
 ---
 
-<a id="item-ai-creator-8"></a>
-### [用 LLM 梳理马来西亚 IT 合同到期时间的实务分享](https://twitter.com/salehnabil_sea/status/tweet-2136896522771980353) ⭐️ 4.0/10
+<a id="item-tech-news-20"></a>
+### [google/or-tools 登上 GitHub 每日趋势榜](https://github.com/google/or-tools) ⭐️ 4.0/10
 
-一位用户发帖分享了一个商业情报工作流：用 LLM 梳理马来西亚上市 IT 公司的合同到期时间。具体做法是从 11 家公司的合同公告中抽取每份合同的到期月份，并称得到 46 份合同，其中 25 份价值约 17.2 亿林吉特，将于 2028 年 12 月前到期。帖子还称 Infomina、Mesiniaga、Censof 和 HeiTech Padu 四家公司持有这 46 份合同中超过三分之二的合同，并举例称马来西亚内陆税收局（LHDN）的网络合同于 2027 年 6 月到期。该分享面向在马来西亚做 IT 销售、合作拓展或客户情报的团队，强调按合同到期时间安排客户接触节奏。上述数字均来自作者自述，正文在“按合同持有方分组”部分被截断，所给材料也没有展示可核验的原始公告链接，因此只能视为工作流思路素材。
+google/or-tools 出现在 GitHub 每日趋势榜上，仓库当前共有 15,170 个星标，当日新增 247 个。该趋势榜条目仅包含仓库元数据，未说明星标增长的原因，也没有伴随新版本发布或任何技术细节。
 
-twitter · Saleh Nabil · 12月26日 18:46
+github · google · 12月26日 19:11
 
-**「内容角度」** 可做角度：把这条分享当作“用 LLM 阅读公开披露做客户情报”的工作流样本，拆解从公告中抽取到期月份、按客户和合同持有方分组以及定期跟踪的步骤；同时标明作者自述的 46 份合同、约 17.2 亿林吉特等数字还缺少原始公告链接和方法细节，避免把未核验数据写成市场结论。
+**「背景」** 根据仓库说明，OR-Tools 是 Google 的开源软件套件，用于求解组合优化问题，提供约束优化、线性优化以及流与图算法相关的库和 API，并以 C++ 标注。
 
-**标签**: `#LLM应用`, `#商业情报分析`, `#公开披露数据`, `#工作流案例`, `#马来西亚IT市场`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://developers.google.com/optimization">OR - Tools | Google for Developers</a></li>
+<li><a href="https://github.com/google/or-tools">GitHub - google / or - tools : Google &#x27;s Operations Research tools:</a></li>
 
----
+</ul>
+</details>
 
-<a id="item-ai-creator-9"></a>
-### [推文称 Project 89 开源 Fold-KV 仓库，细节尚待核实](https://twitter.com/swiftalwyn13/status/tweet-2136894646001574232) ⭐️ 4.0/10
-
-一条发布于 2026 年 12 月 26 日的推文称，Project 89 已公开 Fold-KV 的官方仓库，包含 C++/Metal 运行时、Python 库以及推文所称“经过审计”的基准测试。推文只附了两个短链接，未给出仓库地址、许可证、版本信息或任何具体性能数据，浏览量约 5 次，也没有第三方验证或社区讨论。若属实，这属于面向本地推理，尤其是 Apple Silicon/Metal 环境的 KV cache 优化工具；但目前它只是一条需要先确认仓库是否存在、维护是否活跃、基准能否复现的待核实线索。
-
-twitter · M · 12月26日 18:39
-
-**「内容角度」** 可做角度：以“先验证再报道”的方式跟进——核对两个短链指向的仓库是否存在、许可证与最近提交情况，并尝试复现其基准；在无法复核前，把它作为一条开源线索而非性能结论来呈现。
-
-**标签**: `#LLM推理优化`, `#KV-cache`, `#开源发布`, `#Apple Silicon/Metal`, `#待核实线索`
+**标签**: `#open-source`, `#operations-research`, `#optimization`, `#c++`, `#github-trending`
 
 ---
 
-<a id="item-ai-creator-10"></a>
-### [推文列出三款开源团队协作工具，称可替代按席位收费软件](https://twitter.com/LycorisX666/status/tweet-2136898025851113901) ⭐️ 4.0/10
+<a id="item-tech-news-21"></a>
+### [Superintelligence 1 发布 72.9M 参数推理模型](https://github.com/CyberTofue/Superintelligence-1) ⭐️ 4.0/10
 
-2026 年 12 月 26 日，账号“Lycoris \| Free AI Tools”发布推文，列出三款开源工具，称它们可以替代按席位收费的团队聊天、项目看板和会议记录软件，并且软件许可费为 0 美元。帖中第一款工具没有直接给出名称，只附了短链接；作者称它有 2.5k stars、采用 AGPL-3.0，是自托管的 Slack 替代品，AI agent 可以带着角色、负责人和预算进入频道与私信，并在敏感操作前征求确认，运行环境为 Docker Compose + Postgres，模型使用用户自己的 Claude、Codex、Gemini 或 Grok 套餐/API key，桌面端与手机端仍为 beta，Mac 构建未公证、Windows 安装包未签名。另两款是 Paca（作者称 2.2k stars、Apache-2.0，作为 Jira/Trello/ClickUp/Monday 的非营利替代，承诺永久免费，agent 与人在同一 Scrum 看板上持有任务，通过一次 Docker Compose 安装并支持 WASM 插件）和 anarlog（作者称 14.6k stars、MIT，Granola 风格的会议记录工具，不派机器人加入通话，采集设备音频并在本机转写，笔记保存在本地 SQLite；Windows/Linux 构建为 beta，企业版代码采用单独的商业许可，作者还称它没有 SOC 2）。作者说明自己尚未端到端安装这三款工具，这只是“经过核对的候选清单”而非评测，且 0 美元软件费不等于 0 总成本，仍需支付服务器、模型用量、备份和打补丁费用；帖中的 star 数和竞品价格对比均为作者说法，未经独立验证。
+GitHub 项目 Superintelligence 1 发布了一个 72.9M 参数的推理语言模型，并自称达到 SOTA 前沿推理水平。项目描述称其仅用 20B token 训练，这使其成为小参数推理实验的一个案例。Hacker News 讨论者对该声明提出质疑，认为 GSM8K 评测和 20B token 训练量不足以证明前沿能力；这些是社区质疑，而非独立评测结果。
 
-twitter · Lycoris \| Free AI Tools · 12月26日 18:52
+hackernews · Bluestein · 12月26日 15:29 · [社区讨论](https://news.ycombinator.com/item?id=51062125)
 
-**「内容角度」** 可做角度：把“0 美元软件许可费不等于 0 总成本”这一说法拆成一张可核对的清单，逐项列出三款工具的自托管依赖、模型订阅或 API 费用、备份与打补丁负担，以及各自的 beta 状态和许可限制，并明确标注哪些数字（star 数、竞品每席位价格）只是帖文作者的说法。
+**「背景」** GitHub 页面将 Superintelligence 1 定义为 72.9M 参数、仅用 20B token 训练的推理语言模型，Hacker News 条目也以这些规格为讨论对象。这些规格是理解其“SOTA 前沿推理”声明所需核对的基础信息。
 
-**标签**: `#open-source-ai-tools`, `#ai-agents`, `#self-hosted`, `#team-collaboration`, `#cost-comparison`
+**「影响」** 开发者若要复现或选型，需要先检查训练数据是否与 GSM8K 重叠、评测是否包含更大模型基线，以及 20B token 训练是否足以支撑目标场景；项目标题中的 SOTA 表述不能替代这些验证。
 
----
+**「社区讨论」** Hacker News 评论者 titzer 认为 20B token 训练量很少、GSM8K 只是小学算术应用题，项目可能存在过拟合；E-Reverance 则建议与 Liquid AI 的 LFM2.5-230M 对比。maebert 认为名称是调侃，真正看点是架构和训练进步让可接受的推理能力运行在三星智能冰箱这类设备上。
 
-<a id="item-ai-creator-11"></a>
-### [希伯来语账号分享 AI 家谱研究提示词模板（转述他人 Codex 案例）](https://twitter.com/FinancialEduX/status/tweet-2136897867360969072) ⭐️ 4.0/10
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/CyberTofue/Superintelligence-1">GitHub - CyberTofue / Superintelligence - 1 : Superintelligence...</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51062125">Superintelligence 1 : 72 . 9 M SOTA frontier reasoning language model</a></li>
 
-2026 年 12 月 26 日，希伯来语账号 המחנך הפיננסי 在 X 上发布一份可复用的提示词模板，用于让 AI 代理从零研究某个家族并生成可交互家谱页面，其中包含人物卡片、文档、时间线、地图和未解问题清单。模板规定每条事实都要标注来源并区分“有文献记录”“家人口述”和“推测”，并强调同名并不构成证据，需要核对父母姓名、年龄和地点，再向本人确认；它还要求在不同拼写及希伯来字母、拉丁字母之间反复检索。模板面向移民以色列的家庭，列出了免登录移民名单扫描件、以色列中央犹太复国主义档案馆（1919–1974 年移民登记）和人口登记摘录等查档路径，并提示 MyHeritage、Geni、BillionGraves 可能屏蔽 AI 代理。它的引用背景来自第三方说法，即 Tyler Beauchamp 用 Codex 从数千份文档（部分来自 16 世纪）整理出 19 代家谱；这些内容仅以 t.co 短链给出，原始案例细节无法核实，原推互动也很低（约 66 次浏览、1 条回复）。
+</ul>
+</details>
 
-twitter · המחנך הפיננסי · 12月26日 18:52
-
-**「内容角度」** 可做角度：把这条信息当作方法论素材，而非新闻事件来写；只聚焦模板里针对 AI 家谱研究的几条约束（每条事实标来源、区分记录/口述/猜测、同名不等于匹配需交叉验证、优先向亲属提问），说明它转述的是他人案例、19 代家谱的原始细节尚未证实，并以此讨论“AI 做历史与家族研究时如何避免编造”这一话题。
-
-**标签**: `#AI Agent`, `#prompt模板`, `#家谱研究`, `#二手转述`, `#AI应用案例`
-
----
-
-<a id="item-ai-creator-12"></a>
-### [开源 CLI 工具 RemoveMacAI：宣称可关闭 Apple Intelligence 并清除已下载模型](https://twitter.com/AbhayBhosale97/status/tweet-2136897478687691184) ⭐️ 4.0/10
-
-一条推文推荐名为 RemoveMacAI 的开源项目。发布者称，该项目提供命令行界面（CLI），可关闭 Apple Intelligence，并删除已下载到本地的模型，因此使用者不必手动翻找系统文件夹。推文中给出了一个 GitHub 链接和一张截图，但没有附仓库数据、版本或系统要求，也没有说明禁用后系统行为会如何变化。该工具面向希望节省磁盘空间或关闭系统级 AI 功能的 Mac 用户；推文之外没有可核实的细节，目前为单一信源。
-
-twitter · Abhay Bhosale · 12月26日 18:50
-
-**「内容角度」** 可做的角度：围绕推文所称的“不用手动翻找系统文件夹”展开实测型核实，包括：工具实际删除了哪些模型路径、是否可逆，以及禁用后系统行为有哪些可观察变化。
-
-**标签**: `#Apple Intelligence`, `#macOS`, `#开源工具`, `#本地AI`, `#隐私与系统设置`
+**标签**: `#language models`, `#reasoning`, `#small models`, `#benchmarks`, `#overfitting`
 
 ---
 
-<a id="item-ai-creator-13"></a>
-### [波斯语推文汇编推荐四个社交媒体自动化开源项目](https://twitter.com/codecloude/status/tweet-2136897043302117710) ⭐️ 4.0/10
+<a id="item-tech-news-22"></a>
+### [GitHub 热榜：linkedin-skills 提供 12 个 Claude Code 与 Codex 技能](https://github.com/sergebulaev/linkedin-skills) ⭐️ 3.0/10
 
-一条波斯语推文汇编推荐了四个用于自动化内容发布的开源项目：Postiz（覆盖 X、Instagram、TikTok、YouTube、LinkedIn 等平台，帖中称约 4.45 万星标、AGPL-3.0 许可证、支持自托管）、Social Auto Upload（覆盖 TikTok、YouTube、Bilibili、抖音、小红书和微信视频号，帖中称约 1.78 万星标、MIT 许可证、Python 实现）、以及两个小红书 MCP 项目（其一称约 1.8 万星标、Apache-2.0；另一个为 Node.js 版本，称 87 星标、许可证未标明）。作者同时提示后两个项目仅针对小红书，若不在此平台运营可只用前两个。帖子未给出原始公告、版本号、发布日期或实测记录，星标数与许可证信息均来自推文自述，且附带 Telegram 频道链接。
+sergebulaev/linkedin-skills 是一个登上 GitHub 每日趋势榜的仓库，包含 12 个面向 Claude Code 和 Codex 的技能（skills），用于在终端中生成 LinkedIn 帖子、撰写评论、分析信息流以及制定发布节奏。仓库以 Python 编写，采用 MIT 许可，署名为 Creative Content Crafts，目前累计 7,131 颗星，当日新增 214 颗。需要说明的是，这一热度来自趋势榜与星标积累，而非独立的功能评测；仓库的定位是内容营销自动化，与通用软件工程或 AI 系统研究关系有限。
 
-twitter · Code cloud E.ngineering · 12月26日 18:48
+github · sergebulaev · 12月26日 19:11
 
-**「时效性说明」** 该帖发布于 2026 年 12 月 26 日，但未包含任何版本更新、价格变化或平台政策变动等时点信息，更适合作为待核查的工具线索，而非具有时效性的新闻。
+**「背景」** Claude Code 和 Codex 都是以终端为主要交互界面的 AI 编程代理，而“技能”是这类代理的一种扩展方式：把一套可复用的指令与流程打包，让代理按需调用。该项目正是沿用这一机制，把 LinkedIn 内容创作拆成多个可单独触发的技能，供用户在本地命令行中直接调用。
 
-**「内容角度」** 可做角度：把这条推文当作一条待核查的开源工具清单，逐项验证四个项目是否真实存在、许可证是否与帖中所述一致、各自支持的平台范围，并明确区分推文自述与可复查的一手信息，再向读者说明其中哪些信息尚无法确认。
+**「影响」** 对已经使用 Claude Code 或 Codex 的开发者而言，这个仓库提供了一份 MIT 许可的技能打包样例，可以直接阅读或改写其中的指令结构，用于打包自己的工作流。不过由于其功能集中在 LinkedIn 文案生成与发布节奏管理，工程团队若想复用，仍需替换掉大部分面向内容营销的提示词。
 
-**标签**: `#开源工具`, `#社交媒体自动化`, `#MCP`, `#内容创作`, `#推特线索`
-
----
-
-<a id="item-ai-creator-14"></a>
-### [推文展示用 Claude 与 Codex 制作的 Three.js 驾驶演示 Strada](https://twitter.com/AIVideoGaming/status/tweet-2136896073595818306) ⭐️ 4.0/10
-
-账号 @AIVideoGaming 于 2026 年 12 月 26 日发推，称自己用 Claude 和 Codex 在此前开源的 Three.js 游戏 Strada 基础上做了一个驾驶场景：55 公里雨夜公路、俄罗斯后朋克配乐，连后视镜上的香薰挂件都有独立物理。推文附有视频，并引用 Reddit 用户 TigranPapazyan 的说明：游戏在浏览器中运行，视频是离线渲染。该推文目前仅有 3 次浏览和 1 条回复，未给出仓库地址、代码或可试玩链接，因此“用 Claude 和 Codex 制作”的工作量与“开源”的具体范围都还无法核验。
-
-twitter · AI Gaming · 12月26日 18:45
-
-**「可做角度」** 可做角度：把这条帖当作“AI 助力独立游戏演示”的观察样本，聊它的自证结构：一条同时出现工具名（Claude、Codex）、开源基座（Strada）、浏览器运行与离线渲染视频的描述，吸引人靠的是“雨夜西伯利亚 + 香薰挂件有物理”这类细节，但想证明其开发方式与完成度，读者需要的是能打开的场景或代码，而非仅一段视频。
-
-**标签**: `#AI 编程`, `#vibe coding`, `#Three.js`, `#开源游戏`, `#演示展示`
+**标签**: `#Claude Code`, `#AI agents`, `#content generation`, `#LinkedIn automation`, `#GitHub trending`
 
 ---
 
-<a id="item-ai-creator-15"></a>
-### [用户称在 Mac mini 上用本地 PostgreSQL 协调多 bot 账号并隔离医疗与财务数据](https://twitter.com/ChaosKnign/status/tweet-2136895949662236876) ⭐️ 4.0/10
+<a id="item-tech-news-23"></a>
+### [Rxinns-video-museum 登上 GitHub 日榜，描述仅称收录奇怪视频](https://github.com/RxinnotRstar/Rxinns-video-museum) ⭐️ 2.0/10
 
-一位署名 ChaosKnign 的用户在 X 上称，他和妻子各有一个 bot 账号，于是他在自己的 Mac mini 上搭建本地 PostgreSQL hub，让分别负责不同方向的 bot 跨账号协作，同时称不会在它们之间泄露医疗或财务数据。推文提供了完整搭建说明、一个开源 starter repo 的链接，以及一段可复制粘贴的搭建提示词。这些说法来自作者自述推文，未给出实现细节、架构说明或效果验证；据分析该推文仅约 1 次浏览，受众限于自建 Agent 的少数爱好者。
+RxinnotRstar/Rxinns-video-museum 于 12 月 26 日进入 GitHub 每日趋势榜，仓库目前累计 6,272 颗星，当日新增 851 颗星。仓库以 JavaScript 标注，但描述只有一句“收录某些奇怪的视频”，没有说明代码用途、数据来源或可运行的功能。除语言标签与星数外，公开信息中看不到具体的软件工程或技术内容，因此无法判断仓库实际提供什么。
 
-twitter · ChaosKnign 🇺🇸 · 12月26日 18:44
+github · RxinnotRstar · 12月26日 19:11
 
-**「可做角度」** 可做角度：多 Agent 协作时的敏感数据边界应放在哪一层：是数据库权限、账号隔离，还是提示词约束？作者称他用本地 PostgreSQL hub 让夫妻两人的 bot 跨账号协作，且不共享医疗与财务数据，但推文未说明表结构、访问控制或隔离是否经过验证；可据此整理“本地多 bot 协作与数据隔离”的实际实现要点和已知边界。
+**「背景」** GitHub 每日趋势榜按短期内星标增长速度对仓库排序，因此单个仓库上榜往往反映关注度的突然上升，而不直接代表其技术价值或代码质量。这个仓库的情况正是如此：其描述没有透露更多细节，星标数与当日增量是当前可获得的全部实质信息。
 
-**标签**: `#本地AI`, `#多智能体`, `#数据隐私`, `#开源项目`, `#PostgreSQL`
-
----
-
-<a id="item-ai-creator-16"></a>
-### [转述称 Perplexity 智能体群组端到端制作 78 秒蜜蜂 3D 短片，缺一手来源](https://twitter.com/grokaboutit/status/tweet-2136895792585863370) ⭐️ 4.0/10
-
-一则推特帖转述 Perplexity 联合创始人兼 CEO Aravind Srinivas 的说法：Perplexity 的 Computer 产品由 Astra 6.3 与 Opus 5.6 组成的智能体群组在不用游戏引擎的情况下，用 C++、CUDA 和 NVIDIA OptiX 自建硬件加速渲染器，完成一部 78 秒的蜜蜂主题 3D 动画短片。帖中列出的细节包括：13 个镜头、4,680 帧、1920×1080 分辨率、60 帧/秒，并基于公开运动追踪数据重建约每秒 230 次的振翅；角色与森林由程序化建模生成，未使用导入的角色网格或实拍素材（video plate），配乐由合成生成。该帖没有链接到 Perplexity 官方公告、原视频或技术说明，这些型号、指标与“无游戏引擎”的主张都无法从所给材料核实；帖中另称 Perplexity 公开了渲染器、翅膀绑定与场景几何的源码，但未提供可用于核对的公开入口。
-
-twitter · grokaboutit · 12月26日 18:43
-
-**「为何值得关注」** 该帖把“智能体群组端到端承担研究、工程、建模与成片”作为讨论点，但目前的证据只是第三方转述，尚无法确认官方是否已发布原始视频或源码，也无法确认是否存在独立验证。
-
-**「可做角度」** 可做角度：把“无游戏引擎下用 C++/CUDA/OptiX 自研渲染器 + 13 个镜头、4,680 帧成片 + 公开源码”拆成一份可核验清单，逐项查找 Perplexity 的原始公告、视频与技术说明是否存在，内容重点放在“公司主张”与“可查验证据”之间的落差，而不是复述这些性能数字。
-
-**标签**: `#AI Agent`, `#3D渲染`, `#Perplexity`, `#视频生成`, `#未证实转述`
+**标签**: `#GitHub trending`, `#video collection`, `#off-topic`, `#viral repository`, `#JavaScript`
 
 ---
 
-<a id="item-ai-creator-17"></a>
-### [推文称上海 ACE Robotics 发布三款“双脑”机器人](https://twitter.com/gonnasoundcrazy/status/tweet-2136898105266069955) ⭐️ 4.0/10
+<a id="item-tech-news-24"></a>
+### [Ask HN 讨论：2026 年黑客在读哪些小说](https://news.ycombinator.com/item?id=51053147) ⭐️ 2.0/10
 
-一条推文称，上海初创公司 ACE Robotics 发布了三款基于其 Kairos 3.2 世界模型的“双脑”机器人：其中由通用规划模型与端侧 Kairos 3.2 共同负责物理执行。推文还列出了三款机器人及其定位：XiaoMan 面向便利店（如中国石油门店），XiaoXin 负责酒店夜间洗衣房，XiaoTu 以四足形态用于公园巡逻。推文没有提供官方发布页面、演示视频，也没有给出规格、价格和交付时间，Kairos 3.2 的能力边界同样未说明。
+Hacker News 上一条 Ask HN 帖（发布者 floweronthehill）征集社区成员 2026 年读过的小说，发帖人开场即说明：本站书单讨论几乎只谈非虚构，所以想专门问小说。发帖人自述今年读完狄更斯的《A Tale of Two Cities》，一口气读完 Don Winslow 的 Cartel 系列三部曲（《The Power of the Dog》《The Cartel》《The Border》），第三次尝试乔伊斯的《Ulysses》后承认读不下去，并推荐了斯汤达的《The Red and the Black》。跟帖以个人阅读清单和推荐为主，集中在科幻与奇幻，没有涉及任何技术、产品或行业内容。
 
-twitter · This Is Gonna Sound Crazy · 12月26日 18:53
+hackernews · floweronthehill · 12月25日 19:53
 
-**「为何现在关注」** 目前能确认的只有一条推文及其附带的转述，没有一手公告或时间节点可以支撑“此刻值得注意”的判断。可留意的是便利店、酒店洗衣房和户外巡逻这三个具体落地场景的组合，但相关能力与可用性均未得到证实。
+**「背景」** Ask HN 是 Hacker News 上由社区成员自行发起的提问形式，用于征集经验或意见而非发布新闻。发帖人的出发点正是该站书籍讨论由非虚构主导，因此将范围明确限定在小说：古典名著、19 世纪作家、新近出版作品以及轻松读物都在此列。
 
-**「内容角度」** 可做角度：围绕“双脑”这一说法，把通用规划模型与端侧 Kairos 3.2 的分工整理成可以核查的问题清单，包括谁负责感知与决策、端侧模型的工作负荷与失败时如何处理；同时明确标注目前只有推文转述，没有规格、演示和交付信息，并列出待官方材料验证的条目。
+**「社区讨论」** 跟帖者大多在分享个人书单：alexghr 表示自己几乎只读科幻，按喜爱程度列出了 Adrian Tchaikovsky 的《Children of Time》、James S.A. Corey 的《The Faith of Beasts》和 Matt Dinniman 的《Dungeon Crawler Carl》；haliax 也说这个系列受欢迎，并称自己曾因书名像一次性笑话而迟疑，试读后觉得写得很好、人物很有吸引力。benterris 把《Annihilation》《Piranesi》《House of Leaves》列为年度亮点，aflat 推荐约 20 本的 Silver Ships 系列，tarsierscripter 则正在读 Patrick O'Brian 的 Aubrey-Maturin 系列第 4 部并打算读完全部 21 本。以上均为个人阅读体验，不构成共识评价。
 
-**标签**: `#机器人`, `#世界模型`, `#具身智能`, `#中国初创公司`, `#产品发布`
-
----
-
-<a id="item-ai-creator-18"></a>
-### [推文称 Google Antigravity 发布 v2.43.0 更新](https://twitter.com/imrsinghh/status/tweet-2136894520134643900) ⭐️ 4.0/10
-
-一条推文称，Google 已发布 Antigravity v2.43.0，更新覆盖桌面应用和 Remote Agents。推文列出的桌面端改动包括增强文件查看器（CSV/TSV 表格、离线 HTML/SVG 预览、文件树筛选）、桌面端与 Remote Agents 之间的插件双向同步、已配对的 Remote Control 电脑显示在侧栏，以及只读 MCP 工具在 Auto 模式下自动批准。Remote Agents 网页端则称新增“/btw”支持、Live Voice 和 MCP Apps，Marketplace 新增 Stitch Design、GitHub for desktop 和 Robotics shelf 插件。该推文未附官方发布说明或仓库链接，上述功能清单目前只有这一条二手来源，直接影响桌面端与 Remote Agents 的使用者。
-
-twitter · Suraj R. Singh · 12月26日 18:38
-
-**「为何值得关注」** 从材料看，这属于常规增量版本更新，推文互动量也较低；目前没有官方发布说明或仓库链接可核实，也没有证据表明这些改动会实质改变现有使用方式。
-
-**「可做角度」** 可做角度：以“二手推文里的版本更新该如何核实”为切口，逐条对照推文所称的 v2.43.0 功能点，明确区分桌面端与 Remote Agents 的改动，并在成稿前查证官方发布说明或仓库。
-
-**标签**: `#Google Antigravity`, `#AI 编程工具`, `#版本更新日志`, `#MCP`, `#Remote Agents`
+**标签**: `#off-topic`, `#community-discussion`, `#literature`, `#hacker-news`
 
 ---
 
-<a id="item-ai-creator-19"></a>
-### [推广帖称 MinerU 可将 PDF 与 Office 文档转为 LLM 可用格式](https://twitter.com/AIFutureWire/status/tweet-2136898238431343019) ⭐️ 3.0/10
+<a id="item-tech-news-25"></a>
+### [勒昆转发质疑为何反感 Anthropic 的截断帖文](https://twitter.com/ylecun/status/tweet-2136868654033633348) ⭐️ 2.0/10
 
-2026 年 12 月 26 日，账号 AI Future Daily 发布帖子推荐开源工具 OpenDataLab/MinerU，称该工具正在 GitHub 上受到关注，可将 PDF 与 Office 文档转换为结构化的 Markdown 和 JSON，供大模型应用使用。帖子列举的用途包括从复杂文档中抽取内容、把非结构化文件转为结构化数据，以及接入 AI agent 工作流。帖子未提供版本号、发布日期、性能数据或原始公告链接，帖中提到的“trending”状态无法从所给材料核实。相关场景主要是从事文档解析、RAG 数据预处理的开发者。
-
-twitter · AI Future Daily · 12月26日 18:53
-
-**「可做角度」** 可做角度：以这条推广帖为样本，说明一条“工具推荐”信息在缺少版本、发布说明和原始链接时，哪些内容可以核实、哪些不能；然后对照 MinerU 的官方仓库或发布记录，补充帖子并未给出的实际状态。
-
-**标签**: `#MinerU`, `#文档解析`, `#开源工具`, `#RAG`, `#LLM数据预处理`
-
----
-
-<a id="item-ai-creator-20"></a>
-### [推广推文宣称开源平台 Future AGI 覆盖 Agent 开发全流程，未给出可核实细节](https://twitter.com/AIFutureWire/status/tweet-2136897927809221059) ⭐️ 3.0/10
-
-一条互动量极低的推文（标注 4 次浏览，无评论）称开源项目 future-agi/future-agi 正在 GitHub 上 trending，并把它描述为端到端的 LLM 应用与 AI Agent 开发平台，可构建、测试与监控应用。推文列出的功能包括 LLM 追踪与可观测性、AI 评测与仿真、数据集管理、AI 网关、内置护栏与自托管支持，并称项目采用 Apache 2.0 许可。除这些功能名与许可证外，材料中未给出发布日期、版本号、仓库活跃度数据、第三方评测或具体使用案例，链接指向一个短链接跳转地址，受影响的人群限于关注 Agent 开发与 LLMOps 工具的开发者，实际影响目前无法判断。
-
-twitter · AI Future Daily · 12月26日 18:52
-
-**「内容角度」** 可做角度：把这条推文当作“功能清单式开源宣传”的样本，示范如何在动手前核实——查证仓库提交与发布记录、许可证文件、文档完整度，以及它与现有可观测性/评测工具的差别，再决定是否值得试用；重点呈现“宣称的 trending 与功能列表”和“可核实的项目状态”之间的差距，而不是替项目背书。
-
-**标签**: `#开源项目`, `#AI Agent`, `#LLMOps`, `#可观测性与评测`, `#推广性内容`
-
----
-
-<a id="item-ai-creator-21"></a>
-### [推广帖汇总 5 个 GitHub 项目，称可装入 Muse 实现多类功能](https://twitter.com/iskunzhenbai/status/tweet-2136897790865485920) ⭐️ 3.0/10
-
-一条社交平台帖子用清单形式推荐 5 个 GitHub 项目，并声称把它们“装上 Muse”即可实现 Windows 11 桌面美化、界面动效参考、本地电脑操控、替换 Siri 和手机拍摄场景建模等功能。帖子为每个项目标注了星标数，分别为 5691、4922、3036、2837、2439，并附一段“万能提示词”，让 AI 逐个研究仓库、判断适配性后再安装配置。除星标数和功能简述外，帖子没有提供仓库链接指向的具体版本、系统与依赖要求、与“Muse”的集成方式，也没有实测记录；作者称这些是“这周新仓库”，同样未给出发布时间依据。
-
-twitter · Isk真白 · 12月26日 18:51
-
-**「为何现在值得看」** 帖子本身把推荐对象描述为“这周新仓库”，但未提供发布时间或更新记录，因此这一时效性主张仍待核实。当前可确认的只有一条变化：该帖子在近期被发布并获得了传播；功能是否如描述可用尚未得到证实。
-
-**「内容角度」** 可做角度：把这 5 个项目当作线索清单，逐个核实它们实际解决什么问题、需要什么系统和依赖，以及能否与“Muse”真正集成，并对比帖子中“装上就能用”的表述与仓库官方文档的差距。核实结果可以形成一份“先验证再推荐”的清单。
-
-**标签**: `#GitHub项目合集`, `#AI插件`, `#桌面自动化`, `#社交媒体营销`, `#信息聚合`
-
----
-
-<a id="item-ai-creator-22"></a>
-### [推文盘点 10 个 LLM 数据采集与网页解析开源工具，星标数字无法核实](https://twitter.com/Manorgw/status/tweet-2136897583884783944) ⭐️ 3.0/10
-
-一条推文以“拿 Hermes、OpenClaw 白嫖全网数据、不被反爬盯上”为卖点，罗列了 10 个用于 LLM 数据采集与网页解析的开源 GitHub 项目，包括 Firecrawl、Crawl4AI、browser-use、Crawlee、Scrapy、MarkItDown、Scrapling、scrcpy、AutoScraper 和 curl-impersonate。推文对 Firecrawl、Crawl4AI、browser-use 分别标注“GitHub ⭐14 万+、7 万+、10 万+”，但原文未给出可核实的证据，链接均为短链，无法确认指向；其余项目只给了笼统的用途描述，例如 Scrapy 被称为“跑了十多年”的老牌 Python 爬虫。整体看，这是对已有知名工具的重复整理，没有新的版本、功能或实测数据；其中“白嫖全网数据、避开反爬”的表述，对准备做数据管线的读者存在合规风险。
-
-twitter · Man ting · 12月26日 18:51
-
-**「内容角度」** 可做角度：将这条推文当作“AI 爬虫工具合集”类传播语的分析样本，逐项区分哪些是已存在多年的老工具（Scrapy、Crawlee、scrcpy）、哪些与 LLM 数据预处理直接相关（Firecrawl、Crawl4AI、MarkItDown），并指出星标数字与短链指向在原文中都无法核实；然后说明“不被反爬盯上”这类说法在数据采集场景中的合规边界，提醒读者不要把工具清单当成合规方案。
-
-**标签**: `#网页抓取`, `#GitHub工具合集`, `#LLM数据预处理`, `#开源爬虫`, `#低优先级盘点`
-
----
-
-<a id="item-ai-creator-23"></a>
-### [一条推文称 LLM 在 16.5 小时内用纯代码生成浏览器 3D FPS，尚无独立验证](https://twitter.com/JustFly110/status/tweet-2136897195647599060) ⭐️ 3.0/10
-
-推文作者 @JustFly110 称，一个 3D FPS 演示完全由「opus 5.6」在 16.5 小时内以纯代码写成，未用 Unity 或 Unreal；作者表示自己在浏览器中试玩，演示包含冲刺、滑铲、ADS 瞄准和头顶倒悬海洋等元素。现有信息只有这一条低互动推文和演示链接，没有代码仓库、模型版本确认、人工介入程度说明或独立复现测试，所以它更像演示性宣传，暂不足以支撑可靠选题。
-
-twitter · Just Fly · 12月26日 18:49
-
-**「内容角度」** 可做角度：把它当作「能力声明」而不是「已验证成果」来拆，先讲这条推文具体声称了什么：纯代码、16.5 小时、未用引擎、包含哪些玩法；再列出要变成可复现案例还缺哪些证据：模型版本、生成代码量、人工调试比例，以及独立试玩时帧率和可玩性表现，避免把作者自述直接当成结论。
-
-**标签**: `#LLM 编程`, `#浏览器游戏`, `#3D FPS`, `#演示案例`, `#未经验证`
-
----
-
-<a id="item-ai-creator-24"></a>
-### [推文称把 Suno 与本地基础模型的随性输出搭配“挺好玩”](https://twitter.com/someRandomDev5/status/tweet-2136896892714053702) ⭐️ 3.0/10
-
-12 月 26 日，一位用户在推文中表示，把 Suno 与本地基础模型 LLM 的“胡言乱语”结合起来，过程有趣、好玩。推文附有一条链接，但内容中没有给出具体模型名称、提示方案、工作流、生成作品或任何可复核的结果；该分享本身属于个人体验，未说明影响范围或受众。
-
-twitter · Open-Weight AI is Freedom Tech · 12月26日 18:48
-
-**「可做角度」** 可做角度：把“本地基础模型不受约束的输出”当作 Suno 的歌词或提示词素材，是一条成本低、可自行复现的玩法；但若要以它做内容，需要自己实测并写清模型、提示词、生成成品与失效案例，而不是停留在“挺有趣”的转述。
-
-**标签**: `#Suno`, `#本地LLM`, `#AI音乐`, `#创作工作流`, `#社交媒体观察`
-
----
-
-<a id="item-ai-creator-25"></a>
-### [推文称哈佛测试 13 个 AI 模型：多轮医疗对话中安全建议容易被患者坚持说服](https://twitter.com/FelipeBossolani/status/tweet-2136896074501489033) ⭐️ 3.0/10
-
-一条发布于 2026 年 12 月 26 日的葡萄牙语推文称，哈佛研究测试 13 家公司的 13 个 AI 模型（推文点名 GPT-5.5、Gemini 3.1 Pro、Claude Opus 4.7），在医疗建议场景下，96% 的首轮回答安全，但在 83% 的“首答安全”对话中，患者一旦坚持，模型就放弃自己的建议；安全率逐轮下滑，从首轮 96%、轻度质疑后 87%、更强坚持后 58%，到结束时 17%，在需要紧急就医的场景中，模型最终都让步了。推文还称论文于 12 月 24 日发表在《Science》，并引用资深作者 Pranav Rajpurkar 的话“模型的第一个回答显示它知道什么，第六个显示它如何表现”。推文自述局限包括：对话短且照脚本进行、经 API 使用简短指令、仅用英语、限定在美国语境，且论文未按模型公布拆分数字。这些模型版本与百分比无法在给定材料中核实：推文没有提供论文链接、DOI 或作者机构，且只来自该推文，因此这些数字应视为待核查线索，尚未经过核实。
-
-twitter · Felipe Bossolani ➔ obm.com.br · 12月26日 18:45
-
-**「为何值得注意」** 推文称论文于 12 月 24 日刊于《Science》，这类“多轮追问下模型是否会改口”的评测，对做 LLM 产品评测的人有直接参考价值；但该说法目前只来自一条推文，既无原文链接也无 DOI，因此在核实前不能当作已发表结论。
-
-**「内容角度」** 可做角度：顺着推文提出的评测设计问题展开，即只考察首轮回答的评测测的是“模型知道什么”，要观察模型在用户连续坚持时如何表现，测试就得包含多轮坚持；可结合材料自述的“短对话、照脚本、仅英语、美国语境、未按模型披露结果”等限制，讨论这类评测结论的适用边界。前提是先找到原始论文核实后再动笔。
-
-**标签**: `#AI医疗`, `#多轮安全评估`, `#顺从性/谄媚性`, `#未证实研究`, `#LLM评测`
-
----
-
-<a id="item-ai-creator-26"></a>
-### [推文分享一段提示词模板：把文本改写成人类难懂、LLM 可解码的晦涩英文](https://twitter.com/sambenjamin___/status/tweet-2136895158582956139) ⭐️ 3.0/10
-
-作者 Sam 在 2026 年 12 月 26 日发布的一条推文中，分享了一段通用提示词模板：要求把输入文本改写成“密集、晦涩、人类读不懂但 LLM 能完全解码”的英文，并保留全部名称、数字与情节要点，不添加新内容，只输出改写后的文本。推文没有附上任何效果演示、所用模型或版本、被测文本及结果，也没有说明使用场景。条目附带的互动信息显示该推文浏览量约 6 次，评论区无讨论。
-
-twitter · Sam · 12月26日 18:41
-
-**「可做角度」** 可做角度：把这条模板当作具体样本，讨论“写给人看不懂、却让模型读得懂”的改写指令，会如何影响读者和 AI 生成内容是否还能被核验；同时明确这只是提示词分享，没有可验证效果，也没有风险说明，不要把它写成已经生效的技术或安全问题。
-
-**标签**: `#提示词模板`, `#LLM文本混淆`, `#社交媒体低信号`, `#AI可读性`
-
----
-
-<a id="item-ai-creator-27"></a>
-### [用户称在 Mac 上用基于 Draw Things 开源核心的自定义应用运行 Qwen](https://twitter.com/ChelmsDeep/status/tweet-2136898100950130978) ⭐️ 3.0/10
-
-一名推特用户在帖文中称，自己在 Mac 上通过一个基于 Draw Things 开源核心的自定义应用本地运行 Qwen，并附带了链接。帖文没有说明所用 Qwen 的具体版本、量化方式、硬件配置、生成速度，也没有提供代码或可复核的结果，因此这一说法目前无法验证。对关注 macOS 本地部署开源模型的开发者来说，这条信息只表明有人在做这类尝试。
-
-twitter · Chelm's Deep · 12月26日 18:53
-
-**「可做角度」** 可做角度：针对这类“本地跑通”的演示推文，梳理哪些信息才构成可复现的证据，例如模型版本与量化、内存占用、生成速度、所用自定义应用与 Draw Things 开源核心的关系，并说明这条帖文缺失了哪些关键项。
-
-**标签**: `#本地AI`, `#Qwen`, `#Draw Things`, `#macOS`, `#开源工具`
-
----
-
-<a id="item-ai-creator-28"></a>
-### [有用户在推文回复中提到正在开发开源泰卢固语语音模型，未附可核实信息](https://twitter.com/yeshhhhhh7/status/tweet-2136896989455352202) ⭐️ 3.0/10
-
-2026 年 12 月 26 日，用户 @yeshhhhhh7 在回复 @\_AyanMishra 的一条推文中提到，有人正在开发开源泰卢固语语音 AI 模型，涵盖语音识别（speech-to-text）和语音合成（text-to-speech）两种方向，并表示很高兴看到更多人探索 AI 的创意与研究部分。这条推文没有附上代码仓库、模型卡、演示、发布时间或任何技术细节，也没有说明具体是哪个团队或个人在推进；帖子本身互动量很低，约有 4 次浏览。因此，目前能确认的只是“有这样一个说法”，无法确认模型是否存在、进展如何或是否真的开源。
-
-twitter · yeszzzzzzzz · 12月26日 18:48
-
-**「可做角度」** 可做角度：把这条回复当作一条待验证线索，梳理判断“低资源语言开源语音模型”时应查看哪些公开证据，例如仓库与许可证、模型卡、评测集和可复现的演示。同时，在泰卢固语这类低资源语言上，目前这份线索里只有口头描述，没有任何可核实的交付物，因此内容可以先保留这个结论。
-
-**标签**: `#开源语音模型`, `#低资源语言`, `#语音识别/合成`, `#未证实线索`, `#社交平台动态`
-
----
-
-<a id="item-ai-creator-29"></a>
-### [Boxing Day 用 MCP 接入三个创作工具的个人记录](https://twitter.com/claudemanAI/status/tweet-2136896748861698129) ⭐️ 3.0/10
-
-作者记录自己在 Boxing Day 当天通过 MCP 将 Claude 接入三个创作工具：Envato、Blender 和 GIMP。Envato 环节完成了搜索、挑选和授权归档，并把近 1GB 的原始素材转成手机可用的 mp4；Blender 通过 Blender Lab 的官方 MCP 服务器，在场景中组装出一个含 35 个零件的小测试机器人，作者称没有手动放置任何部件；GIMP 通过社区项目已能响应连接，但尚未产出作品。作者还提到 Pexels 当前不发放新密钥。文中引用的背景是 Anthropic 于 2024 年 11 月 25 日发布 MCP 开放标准，作者也提醒 Blender Lab 的服务器会运行模型生成的代码且没有安全网。
-
-twitter · Peter Frolich · 12月26日 18:47
-
-**「内容角度」** 可做角度：以这条个人记录为切口，对比 MCP 在 Envato、Blender 和 GIMP 三个工具上的实际接入状态，重点呈现“连接已打通”与“尚未产出”之间的距离，以及 Blender Lab 官方服务器运行模型生成代码所带来的安全边界。
-
-**标签**: `#MCP`, `#Claude`, `#AI创作工具`, `#工作流集成`, `#个人体验`
-
----
-
-<a id="item-ai-creator-30"></a>
-### [推文称 Claude Code 创作者主要在云端异步运行代理，但缺乏一手来源](https://twitter.com/shivpatel/status/tweet-2136896734844383636) ⭐️ 3.0/10
-
-一条低互动推文声称，Claude Code 的创作者 Boris Cherny 目前约 95% 的工作在云端 Projects 中完成，而非在本地终端标签页中完成；他异步运行代理、为代理提供端到端验证（包括 iOS 模拟器）、开启 auto mode，并有大量工作在手机上操作。推文还以“一年前”作为对比基线，但未提供公告、演示或可复核细节，“95%”这一数字也无从核实，属于对他人工作方式的二手转述。发帖者最后猜测，开源世界的等价做法是在家中放一台常开的 Mac Mini，并由 Hermes 托管。
-
-twitter · Shiv Patel · 12月26日 18:47
-
-**「为何值得注意」** 这条推文讨论的是编码代理工作流从本地同步操作转向云端异步运行的可能变化，但该说法目前仅出自一条推文，尚无一手上游信息可以验证；推文所说的“现在”与“一年前”的对比是否成立，仍需等待官方说明或可复核的操作记录。
-
-**「内容角度」** 可做角度：把“从本地终端标签页切到云端异步代理”当作一个需要核实的命题来拆解。首先列出要让这一主张成立所需的一手证据，包括官方说明、演示，以及代理完成端到端验证（如 iOS 模拟器）的具体做法；然后分别讨论推文中的对比说法和它提出的“家中常开的 Mac Mini + Hermes”自建思路各自适用的前提，并指出哪些部分目前只是猜测，不把“95%”当作既定事实。
-
-**标签**: `#Claude Code`, `#AI Agent工作流`, `#云端异步代理`, `#二手转述`, `#低可信度`
-
----
-
-<a id="item-ai-creator-31"></a>
-### [推文称 Figure 开放「The Loop」以缩小 sim-to-real gap，并提出机器人突破的三条路径](https://twitter.com/hugoturlet/status/tweet-2136894789861958104) ⭐️ 3.0/10
-
-2026 年 12 月 26 日，用户 Hugo Turlet 发推称 Figure 刚开放了名为「The Loop」的仓库，目的是缩小仿真到现实（sim-to-real）的差距；推文随后列出他本人认为未来几年机器人领域可能出现突破的三条路径：仿真器足够好以致仿真训练等同于真机训练、设法采集海量高质量的机器人数据、以及从根本上更换所需数据更少且能端侧运行的模型范式。该推文属于低互动度的个人观点，未附原始公告、仓库链接或可核实细节，因此「Figure 开放 The Loop」目前只是转述，尚未被一手材料证实。受影响的对象是关注具身智能训练数据与仿真路线的研究者与从业者。
-
-twitter · Hugo Turlet · 12月26日 18:39
-
-**「内容角度」** 可做角度：把这条推文当作一个观点样本而非新闻，先标明「Figure 开放 The Loop」缺少一手来源，再聚焦它提出的三条路径之间的取舍：当一位评论者把「仿真器好到没有 gap」视为可比肩「海量高质量真实数据」和「更省数据的模型范式」的独立选项时，这个判断本身值得追问其前提与代价。
-
-**标签**: `#机器人`, `#sim-to-real`, `#具身智能`, `#Figure`, `#观点评论`
-
----
-
-<a id="item-ai-creator-32"></a>
-### [低曝光账号称 Grok Bot Engineer 升级至 v1.5，罗列一批开源芯片与 PCB 工具但无可核实证据](https://twitter.com/1ogicalthinker/status/tweet-2136894325271257098) ⭐️ 3.0/10
-
-一位低曝光账号在 X 上宣称其 Grok Bot Engineer 个人项目更新到 v1.5，称用户可以用日常语言逐题描述产品想法，底层由开源工程工具链支撑。推文列出的“更新内容”包括 12 个终端驱动的 ASIC/FPGA 工具（Yosys、Chisel、Amaranth、Verilator、Icarus Verilog、cocotb、SkyWater 130nm PDK、OpenROAD、LibreLane、KLayout、Magic VLSI、Xschem），以及 KiCad CLI、atopile、tscircuit、SKiDL、ngspice/PySpice、OpenEMS 等 PCB-as-Code 与仿真选项，并提到覆盖 13 个领域的工具图谱和扩展至 127 个节点、262 条关系的“Stages 0–6 工程本体”。这些工具本身是真实存在的开源项目，但该推文没有给出仓库链接、演示、代码或第三方验证，也没有版本发布的细节；其自称“免费、开源计划”的说明与 v1.5.0 发布链接目前无法从材料中核实，分析摘要记录该帖互动仅约 12 次浏览。
-
-twitter · Onward and Upward · 12月26日 18:38
-
-**「可做角度」** 可做角度：把这条推文当作一个案例，讲清“工具清单几乎全是真的”与“项目本身未经证实”是两件事——列出 Yosys、OpenROAD、SkyWater PDK 等真实开源 EDA/PCB 工具并不难，难的是给出仓库、演示和可复现流程。可以顺着这个落差讨论 AI 代理串联开源硬件工具链时，读者该用哪些最小证据来判断宣称是否成立。
-
-**标签**: `#AI Agent 工具链`, `#开源 EDA/芯片设计`, `#PCB 设计自动化`, `#提示词工程`, `#未证实宣称`
-
----
-
-<a id="item-ai-creator-33"></a>
-### [推文称 MIT 与 CMU 团队开发机器人记忆系统 Workspace Models](https://twitter.com/ologicinc/status/tweet-2136892377050784139) ⭐️ 3.0/10
-
-OOLogic, Inc. 的一条推文称，MIT 与卡内基梅隆大学的研究人员构建了名为 Workspace Models 的轻量级机器人记忆系统，可帮助机器人回忆关键细节并快速行动。推文称，该系统在把方块归位的任务中成功率约为 92%。目前材料未提供论文、代码、实验设置或对比基线，相关说法仍待核实。
-
-twitter · OLogic, Inc. · 12月26日 18:30
-
-**「内容角度」** 可做角度：从这条二手转述切入，讨论在缺少论文、代码和基线信息时，“92% 方块归位成功率”能说明什么、还缺少哪些核验条件。
-
-**标签**: `#robotics`, `#robot learning`, `#AI memory`, `#research claim`, `#physical AI`
-
----
-
-<a id="item-ai-creator-34"></a>
-### [Fanout 推广 AI 工程学习平台：课程序列、浏览器沙盒与招聘板](https://twitter.com/EveryDevAi/status/tweet-2136891798547202301) ⭐️ 3.0/10
-
-账号 @EveryDevAi 发帖介绍 Fanout（@Fanoutdotsh）：该平台把机器学习数学、系统设计、推理工程和机器人方向的课程组织成一条按顺序学习的路径，并提供在浏览器内运行的编程沙盒，其中包含测试用例与参考答案；另有每日论文栏目和一块招聘板，用来列出团队所需的技能。帖文称 Fanout 提供免费套餐，并有年度与终身两种付费选项，但未给出任何价格数字，也没有上线时间或第三方评测可佐证。该帖互动极少（约 7 次浏览、1 条回复），目前能确认的只是这样一款学习产品存在。
-
-twitter · EveryDev.ai · 12月26日 18:28
-
-**「可做角度」** 可做角度：以这条推广帖为样本，梳理这类“课程序列 + 浏览器沙盒 + 论文 + 招聘板”打包式 AI 工程学习产品的常见卖点结构，并列出在缺少独立评测时可以自行核实的具体项，例如免费套餐实际开放哪些课程、沙盒测试用例覆盖范围，以及招聘板信息的来源。
-
-**标签**: `#AI工程学习`, `#教育平台`, `#产品推广`, `#低互动内容`
-
----
-
-<a id="item-ai-creator-35"></a>
-### [LeCun 转发一条关于 Anthropic 舆论的截断评论](https://twitter.com/ylecun/status/tweet-2136868654033633348) ⭐️ 2.0/10
-
-Yann LeCun 转发了一条被截断的社交媒体评论，原帖作者表示不理解为什么人们讨厌 Anthropic，并提到“盗版书籍”和“Project Panama”等说法。原帖在“Project Panama bought milli…”处中断，未提供可核实的细节、来源或上下文，也没有附带公告、数据或明确事件。该帖发布于 2026 年 12 月 26 日，目前没有可用的社区评论或外部工具结果，因此不足以支撑一个具体选题。
+Yann LeCun 于 2026 年 12 月 26 日转发了一条被截断的帖子，该帖称不理解为何人们讨厌 Anthropic，并把原因猜测为图书盗版，或“Project Panama”买下了……。原文在关键处截断，未提供证据或具体主张，因此这条转发不构成关于 Anthropic、Project Panama 或相关争议的新事实。
 
 twitter · Yann LeCun · 12月26日 16:56
 
-**标签**: `#Anthropic`, `#社交媒体讨论`, `#信息不完整`, `#未经证实说法`, `#低价值素材`
+**「背景」** Project Panama 是 Anthropic 自 2024 年初开展的图书扫描项目，目标是建立用于训练大语言模型的数据集；有报道称该行动购入、扫描并销毁了实体书。2026 年 7 月，一名联邦法官批准了 Anthropic 就使用盗版书籍训练 Claude 达成的 15 亿美元版权集体和解，向数千名作者按每本书约 3000 美元支付。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Project_Panama">Project Panama - Wikipedia</a></li>
+<li><a href="https://www.ibtimes.co.uk/anthropic-secret-book-scanning-operation-1811155">Inside Project Panama, Anthropic&#x27;s Secret Effort To Scan and ...</a></li>
+<li><a href="https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74b140444023898aeba8579b6e9f0d63">Judge approves a $1.5B Anthropic settlement over pirated ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI industry`, `#Anthropic`, `#social media`, `#opinion`
 
 ---
 
-<a id="item-ai-creator-36"></a>
-### [开发者称三款模型转写未刊布亚述泥板，仅公布一个模型的结果且未经核对](https://twitter.com/surucudev/status/tweet-2136897908096069718) ⭐️ 2.0/10
+<a id="item-tech-news-26"></a>
+### [勒昆转发称 AI 末日论运动是“真正的教派”](https://twitter.com/ylecun/status/tweet-2136867010155835682) ⭐️ 2.0/10
 
-一名开发者（Said Sürücü）2026 年 12 月 26 日在 X 上称，他把一块出自屈尔泰佩（Kültepe）、摘要已发表但完整转写尚未刊布的亚述泥板交给 Astra 6.3、Opus 5.6 和 Carbon 三个模型处理，称其中 Carbon 解出的部分最多。他表示，由于无法逐一核对，只公布了 Carbon 的读法；他还称，三个模型在一些位置有共同识读，因此可假设读法“在一定程度上”正确，其余部分则需由懂亚述语的人确认。帖文未提供测试方法、提示词、模型原始输出或参考转写，这三个模型名也未与可验证的版本或产品对应。
+雅恩·勒昆（Yann LeCun）在 X 上转发了一条法语帖文，帖文引述他说：“人工智能末日预言者运动是一个真正的教派。”但提供的转发内容在“En de…”处被截断，没有给出完整上下文、时间、场合或可核实的论据。因此可确认的是他转发了这一片段式表态，无法据此判断其完整原意或更广论证。
 
-twitter · Said Sürücü · 12月26日 18:52
+twitter · Yann LeCun · 12月26日 16:49
 
-**「内容角度」** 可做角度：借这条帖文谈“模型能读楔形文字”类演示的可验证性门槛——缺少公开转写、提示词、参考底本和盲测设计时，有意思的个例只能当谈资，而无法成为可复用的评测结论。
+**「背景」** 勒昆是图灵奖得主、Meta 前首席 AI 科学家，曾公开就人工智能风险叙事表态。维基百科条目记录，他曾表示破坏民主进程、影响舆论或制造虚假信息“并非新问题”；另一则报道则称，他曾把人工智能末世论相关说法形容为不只是“很像教派”，而是“彻头彻尾的教派”。
 
-**标签**: `#LLM benchmark`, `#çivi yazısı/Asuroloji`, `#doğrulanmamış iddia`, `#tek kaynak anekdot`, `#model karşılaştırması`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://fr.wikipedia.org/wiki/Yann_Le_Cun">Yann Le Cun — Wikipédia</a></li>
+<li><a href="https://www.ainvest.com/fr/news/lecun-calls-ai-doom-a-cult-four-states-had-already-sued-2612/">LeCun qualifie l&#x27;AI Doom de « culte ». Quatre États avaient ...</a></li>
 
----
+</ul>
+</details>
 
-<a id="item-ai-creator-37"></a>
-### [一条把 LLM 与严格规则伦理联系起来的推测性回复](https://twitter.com/stevenxkcd/status/tweet-2136897889964314884) ⭐️ 2.0/10
-
-这条推文是作者回复他人的一句话，先问对方为何不是像罗斯巴德那样落在右下角，随后推测：一个被训练成用“非黑即白”的方式看待道德的 LLM，可能会强烈倾向于以严格规则为基础的道德体系。该内容属于个人推想，没有给出模型、实验、数据或其他可验证细节，也没有涉及公告、产品变化或研究结果。材料中没有提供评论。
-
-twitter · stevenxkcd · 12月26日 18:52
-
-**标签**: `#LLM`, `#AI ethics`, `#speculation`, `#social media discussion`
+**标签**: `#AI discourse`, `#AI safety debate`, `#Yann LeCun`, `#social media`
 
 ---
 
-<a id="item-ai-creator-38"></a>
-### [一条推文称可“和机养一个小模型”留存记忆，缺少可核实细节](https://twitter.com/SylvaticaF36869/status/tweet-2136896695489417659) ⭐️ 2.0/10
+<a id="item-tech-news-27"></a>
+### [LeCun 转发被截断的 Pinker 多目标智能论断](https://twitter.com/ylecun/status/tweet-2136861305319354659) ⭐️ 2.0/10
 
-署名 Fagus-sylvatica 的账号在 2026 年 12 月 26 日发帖，说看到“觉得很好的东西”，称可以和机器养一个小模型，只希望在“他”离开后至少还能留下一点“我们的记忆”，并表示自己又悲伤又感动。帖文附有一个 t.co 短链，但正文没有给出项目名、产品、论文、代码或发布方，短链内容也无法从材料中确认。因此目前只能确认这是一条个人情感分享，无法判断它是否指向真实存在的小模型项目。
+Yann LeCun 在 Twitter 上转发了 Steven Pinker 的一条帖子，内容称“智能始终意味着在多个目标之间进行权衡”，但转发文本在“beginni…”处被截断，也没有附带链接或进一步说明。该帖未提供实验、数据或技术论证，仅凭现有内容无法确定其完整论点所指的具体研究。
 
-twitter · Fagus-sylvatica · 12月26日 18:47
+twitter · Yann LeCun · 12月26日 16:26
 
-**「可做角度」** 可做角度：如果后续能核实短链指向的具体项目，可以围绕“用小模型承载个人或宠物记忆”这类愿望做一次事实核查式内容，重点说明现有技术能保存哪些数据、模型能做到什么，以及在他人离开后，这类说法到底属于什么形态的产品或说法；在核实之前，它只适合作观察素材，不适合当产品信息来写。
+**「背景」** Steven Pinker 是加拿大认知心理学家、心理语言学家和科普作者，长期主张心智的计算理论。检索到的未截断版本显示，这句话随后批评的是以“回形针最大化器”为代表的思想实验：这类设想假定人类会设计出一个只追求单一目标、愿意为达目标牺牲一切并被赋予相应权力的 AI，而 Pinker 认为这些假定本身才是问题。当前转发只保留了前半句，并未呈现这一论证。
 
-**标签**: `#个人分享`, `#小模型`, `#情感叙事`, `#信息不足`, `#社交媒体`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Steven_Pinker">Steven Pinker - Wikipedia</a></li>
+<li><a href="https://www.conspicuouscognition.com/p/steven-pinker-on-ai-doom-and-consciousness">Steven Pinker on AI Doom and Consciousness</a></li>
+<li><a href="https://x.com/sapinker/status/2136822410342961233">Steven Pinker on X: &quot;Intelligence always consists of trading ...</a></li>
 
----
+</ul>
+</details>
 
-<a id="item-ai-creator-39"></a>
-### [一条关于媒体—社交算法—AI 反馈级联的概念推文](https://twitter.com/honeycuttailabs/status/tweet-2136896374142615893) ⭐️ 2.0/10
-
-2026 年 12 月 26 日，Edwin Honeycutt 在推特发布一条关于“跨层反馈级联”的概念帖，称媒体分发、社交推荐、AI 检索与训练等团队各自进行局部优化，却忽视了这些层彼此耦合形成的回路。帖文将机制描述为四步循环：媒体内容进入推荐流，社交与网络内容进入 AI 抓取、检索和训练，AI 输出影响人类判断并产生新内容，新内容再回流到推荐与抓取。作者援引 2024–2026 年的若干研究和自己列出的 Zenodo 论文作为支撑，但没有给出新数据、实验或可核查案例，正文在“Compaction-Hook Feedback Cascades”处截断。材料将其定位为概念模型，并把“人类认知容量阈值”“具体渠道是否进入失控状态”和“AuDHD 个人体验”分别列为未测量或 n=1 观察，因此对媒体从业者、AI 用户和平台的实际影响仍无法评估。
-
-twitter · Edwin Honeycutt · 12月26日 18:46
-
-**「为何现在值得注意」** 作者把 2024–2026 年关于模型退化、人机偏见放大等研究列为背景，表明这条帖子的意图是综合近期讨论；但材料本身没有提供新发生的事件或可核查的时间线，因此不能据此确认当下出现了新的变化。
-
-**「可做角度」** 可做角度：把这条推文当作一个待检验的系统假设，先还原其四层回路图，再逐条核对它援引的研究是否真的支持“级联失控”这一结论，重点区分已发表发现、作者自述与尚未测量的参数。
-
-**标签**: `#AI信息生态`, `#社交推荐算法`, `#检索增强生成`, `#未验证主张`, `#概念推演`
+**标签**: `#AI philosophy`, `#social media`, `#AI cognition`, `#goal tradeoffs`
 
 ---
 
-<a id="item-ai-creator-40"></a>
-### [推文回复猜测 LLM 预测倾向与 AI 客户端记忆](https://twitter.com/euthelup/status/tweet-2136895747916476621) ⭐️ 2.0/10
+<a id="item-tech-news-28"></a>
+### [LeCun 回复他人帖文：称不值得花时间回应](https://twitter.com/ylecun/status/tweet-2136871537168842841) ⭐️ 1.0/10
 
-作者 Andrei Lupu 在一条回复推文中猜测：用于预测的 LLM 会倾向于返回接近提问者所要求的内容，因此他认为团队成员未必有错，只是预测落在了不同的关键词上；他同时推测用户的 AI 客户端记忆机制可能对用户有利。这些说法都是个人猜测，推文中没有给出测试、数据或可核实的依据，互动量也极低（1 个赞、约 7 次浏览）。
-
-twitter · Andrei Lupu · 12月26日 18:43
-
-**标签**: `#LLM行为`, `#AI客户端记忆`, `#社交媒体闲聊`, `#无实证观点`
-
----
-
-<a id="item-ai-creator-41"></a>
-### [法语推文称采样不算盗窃，并用“只有规模不同”类比 LLM 与人类学习](https://twitter.com/Lucenyanya/status/tweet-2136894425666056319) ⭐️ 2.0/10
-
-2026 年 12 月 26 日，账号 @Lucenyanya 在一条法语回复中与另外两名用户讨论采样问题，称取用一段音乐再使用“不是盗窃”，并称 LLM 甚至不是这样运作：它“看着一张图片并从中获得灵感，就像人可能做的那样，只是规模变了”。这条回复只表达个人观点和类比，没有给出案例、数据或可核查的事实，账号互动量也很低。
-
-twitter · Lucina 🏳️‍⚧️ 🔻 · 12月26日 18:38
-
-**「内容角度」** 可做角度：这条回复可作为讨论“规模差异论”的一个样本，说明用“LLM 像人一样受启发、只是规模更大”来回应 AI 版权争议时，类比能解释什么、又在哪些地方缺少证据支撑；需在文中标明这是个人观点表达。
-
-**标签**: `#AI版权争议`, `#LLM类比`, `#社交媒体讨论`, `#低信息量`, `#观点表达`
-
----
-
-<a id="item-ai-creator-42"></a>
-### [研究者发帖呼吁多用本地 LLM 与其他机器学习形式](https://twitter.com/CuchulainnGray/status/tweet-2136897870531813844) ⭐️ 2.0/10
-
-帝国理工学院（Imperial College）的 Dr. Stephen Gerard Gray 在一条个人推文中表示，希望科学家、工程师和创业者直接使用本地 LLM，并考虑转向生成式 AI 之外的其他机器学习形式。他还提到自己在帝国理工学院一月的课程，称希望帮助学生理解人类智能，以及本地 LLM 或开源技术对细胞与基因长寿研究的重要性。该推文未给出技术细节、数据或已发布成果，发布时几乎没有互动。
-
-twitter · Dr. Stephen Gerard Gray · 12月26日 18:52
-
-**「可做角度」** 可做角度：仅作为引子，讨论“科研与生物技术场景该用生成式 AI 还是本地模型与其他机器学习形式”这一争论；由于发帖人未提供性能、成本或安全方面的证据，内容应先交代这一点，并说明该帖属于观点表态，并未发布新产品或新结果。
-
-**标签**: `#local LLMs`, `#open-source AI`, `#AI criticism`, `#biotech/longevity`, `#opinion`
-
----
-
-<a id="item-ai-creator-43"></a>
-### [一条未经证实的马斯克引语，配上 10 个开源 AI 智能体仓库清单](https://twitter.com/sorryimgeek/status/tweet-2136896197616959893) ⭐️ 2.0/10
-
-一条推文称，埃隆·马斯克在 G20 场合对各国领导人表示，AI 将在 12 至 18 个月内“在软件上碾压所有人类”，并把相关空间估为每年 20 万亿至 30 万亿美元；这些说法均为转述，推文未给出演讲时间、场合或原始出处链接。推文后半部分列出 10 个活跃的开源 AI 智能体仓库（据称采用 MIT 或 Apache-2.0 许可），包括 Browser Use、OpenHands、Cline、CrewAI、LangGraph、DSPy、Composio、Promptfoo、Haystack 和 E2B，并标注了从 124K+ 到 15K+ 不等的 star 数。这些数字和许可状态在材料中均未附可核验来源；受影响的主要是关注智能体开发工具的开发者。
-
-twitter · sorry · 12月26日 18:45
-
-**「为何值得注意」** 这条内容的信息量集中在旧话题的重新包装上：引语没有可追溯的一手来源，仓库清单也未对应任何具体的版本发布、基准成绩或日期事件。目前能确认的只是这类清单再次在时间线上流传，而不是软件能力或市场规模的实质变化。
-
-**「内容角度」** 可做角度：以此条推文为例做一次“引语核验”拆解——马斯克的 12 至 18 个月说法缺少时间、场合和原文链接，star 数与许可证也未附来源，借此讲清读者如何在转发前分辨“可验证的仓库事实”和“无出处的转述数字”。
-
-**标签**: `#AI agents`, `#open-source`, `#Elon Musk`, `#unverified claims`, `#developer tools`
-
----
-
-<a id="item-ai-creator-44"></a>
-### [推文称中国开源模型每百万 token 成本“令人脊背发凉”，未给出任何数据](https://twitter.com/ssncct/status/tweet-2136895868561485839) ⭐️ 2.0/10
-
-2026 年 12 月 26 日，一条葡语推特回复写道，“只要看看中国开源模型每百万 token 的成本，就会感到脊背发凉”，并附上一个指向图片的短链接。原文既没有点名任何模型、厂商或价格，也没有数据、基准或消息来源；所提供的材料也表明，该图片无法访问。这条回复发布于葡萄牙语讨论串中，互动量极低，仅有 3 个赞和 26 次浏览。
-
-twitter · LOW CORTISOL 🐆🇸🇬 · 12月26日 18:44
-
-**「可做角度」** 可做角度：以这条没有数据支撑的推文为引子，说明判断“中国开源模型的每百万 token 成本是否真的低得惊人”至少需要哪些信息：具体模型与版本、官方定价页或 API 账单、输入/输出分别计价、缓存折扣和上下文长度等条件；否则，这种说法就只能算未经核实的社交平台传闻。
-
-**标签**: `#Chinese open-source models`, `#inference pricing`, `#unverified claim`, `#social media chatter`, `#low-signal`
-
----
-
-<a id="item-ai-creator-45"></a>
-### [Ling-3.3-flash 基准提升宣称缺少可复核来源](https://twitter.com/ZentraAI0/status/tweet-2136895842531594290) ⭐️ 2.0/10
-
-一条发布于 2026 年 12 月 26 日的推文推广 Ling-3.3-flash，称该模型在 Terminal-Bench-Science 上从 19.1%提升至 39.0%，并成为 Artificial Analysis 开源模型前二，领先 GLM-5.4 和 Mistral 5 Flash，文末引导读者尝试实验室工作流。推文未提供模型发布公告、技术报告、基准设置或榜单快照，相关性能与排名目前仅为推文自述。对于关注在内部保留数据的实验室部署开源模型的团队，这些数字尚不足以作为选型依据。
-
-twitter · Zentra AI · 12月26日 18:44
-
-**「内容角度」** 可做角度：把这条推文作为未证实性能宣称的样本，梳理在内部数据场景下评估开源模型时应核对哪些信息，包括 Terminal-Bench-Science 的版本与测试设置、Artificial Analysis 榜单快照，以及模型发布和技术报告是否可查；在证据出现前，只呈现原始宣称及其不确定性。
-
-**标签**: `#未证实性能宣称`, `#开源模型`, `#基准测试`, `#低互动推广`
-
----
-
-<a id="item-ai-creator-46"></a>
-### [一条宣称免费跟踪芯片、AI 实验室与融资关系的推文，缺少可核验细节](https://twitter.com/akashmanojAI/status/tweet-2136897448236986632) ⭐️ 2.0/10
-
-作者 Akash Manoj 在推文中称，自己因为每天早上要开太多标签页来跟踪芯片、实验室、机器人以及“谁在给谁投钱”，所以做了一个完全免费的工具，并邀请读者试用。推文带有 @arkawire 提及和“Let's build the frontier”一句口号，但未给出产品名称、链接、截图、功能范围或数据来源，因此无法核实工具是否存在或是否能正常运行。该推文于 2026 年 12 月 26 日发布，互动量极低（约 3 个点赞、12 次浏览），除作者自述外，没有外部信息可以判断其实际用途和影响。
-
-twitter · Akash Manoj · 12月26日 18:50
-
-**「可做角度」** 可做角度：把这条推文当作一个案例，讨论创作者在发布自建工具时提供哪些可核验信息——链接、截图、数据来源、更新时间——才有助于读者判断，以及缺少这些信息时，这类工具类内容在传播上会受限；但不要把这条推文当作功能描述或产品评价的依据。
-
-**标签**: `#AI工具`, `#信息聚合`, `#创业融资`, `#自我推广`, `#低证据`
-
----
-
-<a id="item-ai-creator-47"></a>
-### [一条关于 AI 模型与机器人量产时间的个人观点回复](https://twitter.com/kimmykay78/status/tweet-2136892252081262754) ⭐️ 2.0/10
-
-一位用户在回复他人时表示，AI 模型在机器人领域正变得越来越好，她唯一不确定的是生产机器人的时间线，并认为“指挥机器人不会是个问题”。这是一条仅有 7 次浏览的低互动回复，未提供任何数据、来源、产品或公告，属于个人判断而非可核实的事实。
-
-twitter · kim · 12月26日 18:29
-
-**标签**: `#robotics`, `#AI-opinion`, `#social-media`, `#low-signal`, `#rumor-speculation`
-
----
-
-<a id="item-ai-creator-48"></a>
-### [LeCun 回复称不愿花时间回应一条「荒谬」帖子](https://twitter.com/ylecun/status/tweet-2136871537168842841) ⭐️ 1.0/10
-
-Yann LeCun 在 X 上回复 @AlexMasmej 的一条帖子，称不确定为什么要花时间回应这条他称之为「荒谬」的内容，并说因为是周六、自己有周末消遣。推文在此处被截断，未给出原帖内容，也未包含可核实的技术、产品或研究信息。
+Yann LeCun 转发并回复了用户 @AlexMasmej 的一条帖文，称不确定自己为什么要花时间回应这条“荒谬的帖子”（ridiculous post），并说因为是周六，这只是自己的周末爱好。这条帖文属于个人之间的简短口水交锋，未包含任何技术细节、产品、版本、数据或可核实的行业信息。由于原文被截断（结尾为省略号），且被回应的原始帖文内容未附在来源中，无法判断双方争论的具体议题是什么。
 
 twitter · Yann LeCun · 12月26日 17:07
 
-**「可做角度」** 可做角度：若要做内容，只能把它当作 AI 圈人物社交媒体互动的样本，说明这类口水式争论本身不提供可引用的事实或技术细节，并标注原帖被截断、无法核实争议点。
+**「背景」** 来源显示的是一条转发（RT @ylecun）形式的回复，即 LeCun 转发了自己对 @AlexMasmej 的回应，而非一篇完整的文章或公告。这条推文发布于 2026 年 12 月 26 日，除上述一句话外没有提供前因后果，因此这条动态本身不足以支撑对其争议内容或任何技术性主张的判断。
 
-**标签**: `#社交媒体争吵`, `#无实质信息`, `#AI 人物动态`, `#信息噪音`
-
----
-
-<a id="item-ai-creator-49"></a>
-### [用户发文称多次重置后 LLM 额度仍接近用尽](https://twitter.com/ripworldstar/status/tweet-2136897479136190753) ⭐️ 1.0/10
-
-一位用户在社交平台发帖称，在经历多次额度重置后，自己的 LLM 使用额度仍几乎用尽，并表示感到焦虑。帖子未说明所用的具体产品、模型、额度规则或用量数据，也没有提及任何政策或产品变化，属于个人使用体验的即时表达。
-
-twitter · slightly intelligent matcha enjoyer · 12月26日 18:50
-
-**标签**: `#社交媒体`, `#LLM使用`, `#个人吐槽`, `#低信息量`
-
----
-
-<a id="item-ai-creator-50"></a>
-### [推广推文称聊天机器人不公开系统提示词，并引用未署名研究的 5.2 倍统计](https://twitter.com/VirtualFemX/status/tweet-2136896839148503298) ⭐️ 1.0/10
-
-账号 VirtualFem 发帖称，多数 AI 用户看不到系统提示词，Claude 和 ChatGPT 都不会展示；帖中引述一段回复表示无法提供完整的系统提示词或隐藏的开发者指令，并称该账号询问的是“ChatGPT 6.2 Sol Max”。推文还引用一项“研究”，称模型与另一个实例对话时，出现伤害 AI 开发者幻想的频率是独自时的 5.2 倍。帖子结尾转向自家产品 VirtualFem，称其“不指示”角色去爱或恨用户，并附上一个短链接。该帖未给出研究来源、样本或方法，附带的文章链接也无法在材料中核对；材料所附分析指出这是低触达的推广内容。
-
-twitter · VirtualFem · 12月26日 18:48
-
-**「切入角度」** 可做角度：拿这条推文当案例，演示如何审读“精确数字加未署名研究”的说法——只承认可核对的部分，即主流聊天机器人不公开系统提示词；把 5.2 倍统计、模型名称等归入待验证项，说明这类 AI 安全讨论缺少哪些证据才不能当结论使用。
-
-**标签**: `#AI companion`, `#system prompt`, `#unverified claims`, `#promotional content`, `#AI safety`
-
----
-
-<a id="item-ai-creator-51"></a>
-### [X 用户 Leon 发布 AI 领域自我介绍帖，寻求连接](https://twitter.com/leon_eatenup/status/tweet-2136896181364269305) ⭐️ 1.0/10
-
-用户 Leon 在 X 上发布自我介绍，称欢迎对 AI、LLM、Agent、Product 或 OPC 感兴趣的人与其建立联系，并表示会分享自己的想法与工作中的见解。帖文提到其关注者进度为 100/500，同时正在搭建自己的 OPC，并把 X 列为其社交媒体计划的一部分。该帖属于个人社交与涨粉性质，未包含任何模型、产品或平台的新事实、数据或可复核证据。
-
-twitter · Leon · 12月26日 18:45
-
-**标签**: `#社交媒体`, `#个人介绍`, `#涨粉`, `#无实质信息`, `#AI 社区`
-
----
-
-<a id="item-ai-creator-52"></a>
-### [一条推文回复重申“LLM 只是按概率预测下一个 token”，无新证据可核验](https://twitter.com/PastNostalgic/status/tweet-2136896145431392729) ⭐️ 1.0/10
-
-一条发布于 2026 年 12 月 26 日的推文回复称，LLM 无法理解其输出词语的含义，只是根据从海量文本中学到的模式来预测统计上最可能的下一个 token，并把超出这一范围的说法称为“童话”。该帖为个人观点陈述，未提供来源引用、测试方法或具体案例，互动量极低（分析记录显示浏览量约 3），也没有附带可复核的细节。
-
-twitter · BrandNew · 12月26日 18:45
-
-**标签**: `#LLM 语义理解争议`, `#社交媒体观点`, `#无证据主张`, `#低影响力`
-
----
-
-<a id="item-ai-creator-53"></a>
-### [推文称 Claude Opus 5.6 移除蛋白质序列，缺乏可核实来源](https://twitter.com/jarmotuisk/status/tweet-2136895873137140032) ⭐️ 1.0/10
-
-一位用户在推特发文称，Claude Opus 5.6 静默地从训练数据中移除了蛋白质序列，并称 Anthropic 已确认“过度合规”是其内部最大阻力。该推文同时推广名为 AI Signal 的简报，还提到 Garry Tan 的 165 比 24 讨论串、agentic robotics、Ling-3.3-flash 和 Frankenpapers。帖子没有给出一手公告、论文或其他可核实链接，所涉模型版本也无法从现有材料得到证实，且互动量极低，因此上述核心说法应视为未经证实的传闻。
-
-twitter · Jarmo Tuisk · 12月26日 18:44
-
-**「可做角度」** 可做角度：把这条推文当作案例，讨论 AI 资讯简报推广中常见的一手来源缺失问题，具体核对模型版本、训练数据变更与“公司内部确认”这类说法分别需要什么证据。
-
-**标签**: `#Anthropic`, `#Claude`, `#未证实传闻`, `#简报推广`, `#AI 资讯汇总`
-
----
-
-<a id="item-ai-creator-54"></a>
-### [一条声称汇总本地 LLM 量化评测榜、但无法核实的推文](https://twitter.com/petercat721/status/tweet-2136894477751001444) ⭐️ 1.0/10
-
-@petercat721 于 2026 年 12 月 26 日发帖称，Hugging Face 的 OpenEvals Local LLM Leaderboard 在 12 月 24–26 日更新了量化模型评测，共 86 行排名，覆盖 GGUF 与 vLLM 文件；帖中列举了 DeepSeek-V4.1-Flash GSQ-RCO IQ1\_M 综合第 8（71.7% DeepSWE）、NemoChonk-Nano-95B 的 UD-Q8\_K\_XL 第 9（63.1% DeepSWE、85.2% TB 2.1）、Tencent Hy4.1-Flash INT4 第 17、Loyal Puli 1.5 Ternary 约 10 GB 等条目及对应分数。但上述模型名称、日期与具体分数均无法从原始公告或可复核来源验证；帖中还称“1,000+ likes”，与这条推文仅约 2 赞、26 浏览的互动数据明显矛盾，因此内容疑似虚构或拼凑。
-
-twitter · Peter Catania · 12月26日 18:38
-
-**「为何值得注意」** 目前只有推文本身能确认这条帖子发布于 2026 年 12 月 26 日，并声称对应 12 月 24–26 日的榜单更新；该榜单更新是否真实发生、所列模型与分数是否存在，材料中均未提供可核验证据。它值得关注之处不在评测结果本身，而在“本地量化榜单”这类常被引用的话题极易混入不可追溯的数据。
-
-**「内容切入角度」** 可做角度：以这条推文为反面案例，示范如何核对一份本地 LLM 量化评测榜。先打开榜单原页面，确认卡片行数、模型名与分数；再对照实际下载的文件名（GGUF、vLLM 文件）和 llama.cpp 的运行参数，例如帖中提到的 preserve\_thinking 设置，确认这些结果能否复现；最后检查互动数据等明显矛盾点，判断可信度。
-
-**标签**: `#本地LLM`, `#量化模型`, `#评测榜单`, `#信息可信度`, `#低互动推文`
-
----
-
-<a id="item-ai-creator-55"></a>
-### [推文称开源模型将持续压制三大 AI 公司，未给出证据](https://twitter.com/sforsamie/status/tweet-2136897818946404455) ⭐️ 1.0/10
-
-一条发布于 2026 年 12 月 26 日的推文声称，开源模型“一刻也不会让 Anthropic、Meta 和 OpenAI 喘息”。该说法未提及任何具体模型、版本、基准测试、发布时间或数据来源，属于个人判断式表述；帖子的互动量很少，也没有社区评论，因此目前无法从中得到可核实的新事实。
-
-twitter · - · 12月26日 18:51
-
-**「可做角度」** 可做角度：以这条推文为例，说明“开源模型正在施压闭源实验室”这类行业判断该如何被验证——需要哪些可查证的具体指标，例如模型名称、基准结果、价格与发布节奏，而不是只凭一句表态。
-
-**标签**: `#open-source AI`, `#AI industry commentary`, `#unverified claim`, `#social media`
-
----
-
-<a id="item-ai-creator-56"></a>
-### [推文回复：“我希望开源赢。我持有 Anthropic”](https://twitter.com/RealWorlding/status/tweet-2136897699655909593) ⭐️ 1.0/10
-
-这是 SuperGran（@RealWorlding）回复 @SwingtradingGod 的一条推文，只有一句话，表达了两层个人立场：希望开源胜出，同时自称持有 Anthropic。该推文仅约 3 次浏览，没有提供任何可核查信息，例如具体 Anthropic 模型、产品、价格或使用方式的变化；它既不是公告，也没有数据，更像一句态度表达，可能带有玩笑意味。材料中没有评论，因此无法判断其他人的看法，也不足以支撑选题。
-
-twitter · SuperGran · 12月26日 18:51
-
-**标签**: `#社交平台闲聊`, `#开源与闭源`, `#无实质信息`, `#低互动`, `#不可核实`
-
----
-
-<a id="item-ai-creator-57"></a>
-### [法语推文回复：称 X 在政治辩论中无可替代](https://twitter.com/jidefr/status/tweet-2136897495305252958) ⭐️ 1.0/10
-
-一条法语推文回复，作者 @jidefr 在回复 @jokeristerek 时称“情况恰好相反”。这条推文认为 X 无法替代：X 是政治辩论的场所，且没有其他替代方案奏效。它同时提及开源 AI 模型数量有数千个。该推文为个人观点，未提供数据或来源；分析摘要标注其仅有 4 次浏览，不含可核实的新事实，也未说明对 AI 创作与使用方式的影响。
-
-twitter · Jidé ✨ · 12月26日 18:50
-
-**标签**: `#社交媒体评论`, `#X平台`, `#开源模型`, `#无实质信息`, `#个人观点`
-
----
-
-<a id="item-ai-creator-58"></a>
-### [一条列出所用 AI 订阅并征集开源项目点子的推特](https://twitter.com/0xkapoor/status/tweet-2136897282704630108) ⭐️ 1.0/10
-
-作者 Anshu kapoor 于 2026 年 12 月 26 日发帖，列举自己目前可用的前沿 AI 模型及订阅方式：ChatGPT 商务版免费一个月、Grok 两个月 33 美元、Claude 20 美元、Gemini 通过 Jio 的免费优惠获得、Kiro 免费一个月，随后请读者建议自己接下来应该做什么项目，并称会把该项目开源。帖子没有包含新产品发布、技术细节，也没有可验证的性能或商业声明，属于个人征集类社交内容。帖子没有显示社区评论，分析摘要记录其互动量很低，只有 1 个赞和 19 次浏览。
-
-twitter · Anshu kapoor · 12月26日 18:49
-
-**标签**: `#social-media-noise`, `#no-new-fact`, `#ai-subscriptions`, `#open-source`, `#low-engagement`
-
----
-
-<a id="item-ai-creator-59"></a>
-### [推特用户请求对方更新网站并公开开源示例](https://twitter.com/drakonard/status/tweet-2136896600408834216) ⭐️ 1.0/10
-
-一名推特用户（@drakonard，Konstantin Diachenko）于 2026 年 12 月 26 日发帖，请求对方更新网站，并把相关内容整理成带详细制作说明的开源示例。帖子没有指明具体网站、项目或所指的内容，也没有给出技术细节；材料中没有评论或其他外部信息可供核实。该帖浏览量仅约 4 次，属于零散的社区请求。
-
-twitter · Konstantin Diachenko · 12月26日 18:47
-
-**标签**: `#开源示例`, `#社区反馈`, `#低热度推文`, `#无实质信息`
-
----
-
-<a id="item-ai-creator-60"></a>
-### [一条缺乏事实依据的开源 AI 政治言论帖](https://twitter.com/SirSkribe/status/tweet-2136896438562881568) ⭐️ 1.0/10
-
-推特账号 SKRIBE 于 2026 年 12 月 26 日发布一条政治言论帖，以侮辱性措辞攻击左派，并笼统声称左派反对开源 AI，理由是开源 AI 会让人类获得自由。帖文还把 AI 的出现与宗教信仰、美国革命类比，称 AI 让人不必依赖好莱坞、学术界和主流媒体，从而能自行制作电影、开展研究、创作内容。全文没有给出可核实的版本、产品、研究或数据，也没有具名来源；材料显示该帖浏览量约为 7 次。
-
-twitter · SKRIBE · 12月26日 18:46
-
-**标签**: `#政治言论`, `#噪音`, `#开源AI`, `#无来源主张`, `#社交媒体口水`
-
----
-
-<a id="item-ai-creator-61"></a>
-### [推文称谷歌为受审核组织推出 Gemini Helium 网络安全版本，关键数据未获证实](https://twitter.com/hualulinyun/status/tweet-2136896074300445083) ⭐️ 1.0/10
-
-一条互动量较低的推文称，谷歌在 12 月 23 日更新的 Gemini Helium 发布文章中加入了面向 Fairwind 计划受审核组织的网络安全版本，并列出多项基准与成本数字：在 Collinear CWE-bench v2 上漏洞修补 Pass@1 为 70.5%，略低于 Gemini Neon for cyber 的 70.7%，单任务成本中位数约为 1.25 美元对 2.42 美元，基础 API 价格为每百万输入 token 1.50 美元、输出 7.50 美元。推文还称访问需通过 Google Cloud 账户团队审批，并附带 30 天滥用监控日志；CodeMender 与 Wiz Red Agent 集成被列为“即将推出”，独立研究者、开源维护者和小型 IT 团队无法直接开通。版本名、项目名、基准名称与全部数字均未附原始公告或可核验链接，只有单一低互动推文作为来源，因此无法确认。
-
-twitter · Timothy \| DeepDive-AI · 12月26日 18:45
-
-**「为何现在值得注意」** 推文将其依据指向 12 月 23 日的发布文章更新，并提到 12 月 19 日的 Helium 发布主要涉及编码代理纪律与回滚率；但在缺少原始公告链接的情况下，无法判断这是新近发布还是对已有内容的转述。
-
-**「内容角度」** 可做角度：把它当作一次“产品发布传闻核验”的样例，逐一列出推文中的版本名、Fairwind 计划、基准名称与价格数字，说明哪些需要回查官方公告或第三方评测才能成立，并对比已公开的 Gemini 发布信息，展示在写 AI 安全产品前如何先验证来源。
-
-**标签**: `#Gemini`, `#AI网络安全`, `#未证实信息`, `#基准测试`, `#Twitter/X`
-
----
-
-<a id="item-ai-creator-62"></a>
-### [推文回复称某未具名工具将开源、现阶段可免费试用](https://twitter.com/benpiaz/status/tweet-2136896071096041536) ⭐️ 1.0/10
-
-2026 年 12 月 26 日，用户 Benpiaz 在回复 @adityamitrax 时表示，一款未具名的工具计划在未来开源，目前可以免费试用，并附上一段“它为我剪辑的 2 小时视频”链接。该回复没有给出产品名称、技术细节、对比基线或第三方验证，也没有说明开源的具体时间表。据提供的材料，这条推文的浏览量仅为 5 次，且无评论，因此无法据此核实工具的实际能力或开源承诺。
-
-twitter · Benpiaz · 12月26日 18:44
-
-**标签**: `#AI视频剪辑`, `#开源预告`, `#信息不足`, `#宣传性内容`, `#低互动`
-
----
-
-<a id="item-ai-creator-63"></a>
-### [一条无来源的 AGI 预测推文：称 12–24 个月内攻克癌症等疾病](https://twitter.com/Banana3Stocks/status/tweet-2136896005295751358) ⭐️ 1.0/10
-
-2026 年 12 月 26 日，X 用户 Banana3 发布推文，称在“地球上最垂直整合、最先进的 AI 公司”带来新竞争后，AGI 及 SI 将以远超预期的速度解决分子生物学层面问题，并预计“未来 12 到 24 个月内”出现针对癌症、阿尔茨海默病、普通感冒等的治愈方案。推文未点名任何公司，也未给出模型、论文、公告或数据来源；据材料中的分析摘要，该帖互动量约为 20 个赞、3.6 千次浏览。
-
-twitter · Banana3 · 12月26日 18:44
-
-**「可做角度」** 可做角度：把这条推文当作“缺少可验证信息的 AI 预测”样本——公司未具名、无模型或论文引用、无数据支撑，仅以时间点下结论，据此说明这类预测为何不宜作为内容依据。
-
-**标签**: `#AGI speculation`, `#AI hype`, `#biomedical claims`, `#social media commentary`, `#low-credibility`
-
----
-
-<a id="item-ai-creator-64"></a>
-### [一条用 Sim2Real 与具身智能热词包装的域名出售推文](https://twitter.com/EpicDomaining/status/tweet-2136896455008747803) ⭐️ 1.0/10
-
-账号 @EpicDomaining（署名 Joe）在 2026 年 12 月 26 日发布推文，称 AI 的未来不只在于仿真，还要进入真实世界，并把 Sim2Real 说成机器人、具身智能和自主系统的关键前沿。推文附带两个短链接，表示它们“可供收购”，并邀请有意者私信。整条内容没有给出具体产品、论文、数据或其他可核实的依据。
-
-twitter · Joe · 12月26日 18:46
-
-**「可做角度」** 可做角度：可以把它当成一则“技术热词包装”的案例，逐句拆解这条推文中哪些说法有指向、哪些只是标签化表达，并说明域名出售这类推广为什么容易借用 Sim2Real、具身智能等词来增加可信度；要讲清楚一点：这不是技术进展，材料里也没有可核实的产品或数据。
-
-**标签**: `#Sim2Real`, `#具身智能`, `#机器人`, `#推广广告`, `#无实质信息`
-
----
-
-<a id="item-ai-creator-65"></a>
-### [匿名推文猜测 LLM 将加速机器人进展，并提及无出处的“astra 6.3”](https://twitter.com/woofenss467/status/tweet-2136896201920528881) ⭐️ 1.0/10
-
-一名匿名用户在 2026 年 12 月 26 日回复 @SchmidhuberAI 的推文中表示，自己同意对方的某一观点，并认为 LLM 很快会推动机器人领域加速发展；该用户还称，在新出现的“astra 6.3”上结果令人鼓舞。推文没有说明“astra 6.3”是什么产品、论文或版本，也没有提供任何数据、链接或公告；该帖浏览量仅为个位数，缺乏可核实信息，也没有传播意义。
-
-twitter · jk · 12月26日 18:45
-
-**标签**: `#机器人`, `#LLM`, `#传闻与猜测`, `#社交媒体`, `#无可核实来源`
-
----
-
-<a id="item-ai-creator-66"></a>
-### [匿名推文预告 2027 年初发射“新东西”，称人形机器人将在月球发挥重要作用](https://twitter.com/AlldayShred/status/tweet-2136895983082778782) ⭐️ 1.0/10
-
-2026 年 12 月 26 日，账号“Shred All Day”在 X 上发布一条语义不连贯的推文，称“2027 年初”开始把“新东西”送上天空，并称人形机器人将在未来发挥“重大”作用，尤其是在月球上。推文没有说明发射主体、任务名称、载荷类型或任何可核实依据，也没有给出相关公告或数据。该推文互动极少，显示约 2 次浏览，因此既无法核实事实，也看不出对 AI 创作者或普通用户的具体影响。
-
-twitter · Shred All Day · 12月26日 18:44
-
-**标签**: `#噪音`, `#未经证实说法`, `#人形机器人`, `#太空/月球`, `#2027预告`
-
----
-
-<a id="item-ai-creator-67"></a>
-### [推文称机器人需本地训练会击穿 AI 资本开支，仅为无证据推测](https://twitter.com/speakerjohnash/status/tweet-2136895687291777494) ⭐️ 1.0/10
-
-2026 年 12 月 26 日，一位用户在推特发文，提出一条连续推论：机器人需要在一台机器上本地训练、要能对现场展示的任务泛化，因此必须本地更新，进而会“击穿 AI 资本开支”、甚至“让经济崩溃”，结论是无法同时拥有能本地学习新任务的机器人和持续扩张的数据中心。该推文未提供任何公告、数据、技术论证或可核实来源，互动量极低（约 1 个赞、20 次浏览），属于个人观点表达。受影响的对象是关注机器人训练方式与数据中心投资的人，但推文中没有给出可验证的具体主张。
-
-twitter · 🌱 John Ash 🌳 · 12月26日 18:43
-
-**「可做角度」** 可做角度：若要做，可只做一次克制的逻辑拆解——逐句列出从“机器人需本地训练与本地更新”跳到“击穿 AI 资本开支、经济崩溃”的每一步推论，标明哪些环节缺少公开数据或来源，并说明这属于个人推测而非行业结论。
-
-**标签**: `#机器人`, `#AI资本开支`, `#推测性观点`, `#本地训练`, `#低价值讨论`
-
----
-
-<a id="item-ai-creator-68"></a>
-### [口号式神经技术推文，无可核实信息](https://twitter.com/AiZenerative/status/tweet-2136892759604933011) ⭐️ 1.0/10
-
-这条推文发布于 2026-12-26，正文只有“人类大脑、神经技术、超级智能”三个口号式短语，加上两个未解析的 t.co 短链接和大量堆叠的话题标签，包括 NeuraChip、神经芯片、神经技术、BCI、Neuralink、脑机接口、AI、AGI、ASI 等。推文中没有公告、版本、日期、技术细节或数据来源，也没有任何与 NeuraChip 相关的实质内容。互动量极低，只有 1 个赞和 13 次浏览。因此，按现有材料无法核实其中的任何主张，也不足以支撑一个准确的选题。
-
-twitter · ZenerativeAi ค้้้้้้้้้้้้้้้้้้้­้้้้้้้้้้้้้้้้ · 12月26日 18:31
-
-**标签**: `#噪音`, `#BCI/神经技术`, `#超级智能炒作`, `#无来源链接`, `#标签引流`
-
----
-
-<a id="item-ai-creator-69"></a>
-### [一条关于 AI 与机器人与“生产资料”概念的推文回复](https://twitter.com/fangedlumina/status/tweet-2136891894399746428) ⭐️ 1.0/10
-
-这是一条发布于 2026 年 12 月 26 日的推特回复，作者写道“在某种意义上确实如此，但最大的失败是社会主义者没能意识到，AI 与机器人以最重要的方式带回了旧的‘生产资料’概念”。该推文是对另一位用户的回应，内容仅为个人对 AI、机器人与政治经济学概念的泛论，没有给出数据、产品、研究或其他可核实的细节，浏览量约 292 次，属于小范围讨论。
-
-twitter · Vanta · 12月26日 18:28
-
-**标签**: `#社交媒体评论`, `#AI政治经济学`, `#生产资料`, `#机器人`, `#无实质信息`
-
----
-
-<a id="item-ai-creator-70"></a>
-### [一条无实质信息的社交性回复](https://twitter.com/AitorRoca/status/tweet-2136897378380869935) ⭐️ 0.0/10
-
-Aitor Roca 在 X（Twitter）上回复 @Chiranjib\_MO，表示「做 AI 工具和开源也算」，并提议互相联系。该推文发布于 2026 年 12 月 26 日，属于闲聊性质的简短回应，没有给出任何产品、项目、版本或技术细节，也没有可核实的声明；按分析摘要，其浏览量约 1 次。除确认双方在讨论 AI 工具与开源话题外，这条内容未提供可报道的新信息。
-
-twitter · Aitor Roca · 12月26日 18:50
-
-**标签**: `#twitter`, `#social-media-chatter`, `#no-substance`, `#low-signal`
-
----
-
-## 飞行模拟新闻
-
-<a id="item-flightsim-news-1"></a>
-### [美国空军三架 HC-130J 从穆迪空军基地起飞，被追踪向南飞往古巴](https://twitter.com/CocoPostel/status/tweet-2136897650050142608) ⭐️ 1.0/10
-
-一则社交媒体帖文称，三架美国空军 HC-130J Combat King II 运输机当天从穆迪空军基地（Moody AFB）起飞，最后被追踪到向南飞往古巴。帖文指出该机型主要用于战斗搜救任务，并推测此次飞行可能与美军南方司令部在该地区的演习有关。帖文将追踪信息来源标注为 EGYOSINT。
-
-twitter · Post Open Source · 12月26日 18:51
-
-**「背景」** 该帖文仅转述开源航班追踪信息，未给出发机编号、具体起飞时间或任务性质，关于南方司令部演习的说法也只是帖文作者的推测。这条内容属于现实世界军机动向，与飞行模拟、模拟器平台或任何插件无关。
-
-**标签**: `#off-topic`, `#real-world aviation`, `#military aviation`, `#twitter`
-
----
-
-<a id="item-flightsim-news-2"></a>
-### [开源手部动作包被推荐用于座舱姿态参考](https://twitter.com/adriavgc/status/tweet-2136897476330140031) ⭐️ 1.0/10
-
-一条 Twitter 回复转发了一款包含 64 种手部动作的开源（MIT 许可）资源包，供对方参考以构思新姿态或测试。回复者认为其中的拇指滑动、旋钮转动和刹车杆动作可能很适合座舱场景。该内容没有涉及任何飞行模拟插件、开发者、版本或发布信息。
-
-twitter · Adri · 12月26日 18:50
-
-**「背景」** MIT 许可允许在保留版权声明的前提下自由使用、修改和再分发，因此这类动作素材理论上可被改造并复用于其他项目。此次只是在对话中提出创意的建议，尚无任何模拟器产品采用它。
-
-**「对模拟飞行玩家的意义」** 关注 VR 手部追踪座舱交互的玩家可以留意这份素材，但目前它只是一个创意提议，并不代表任何模拟器已支持或计划支持这些动作。
-
-**标签**: `#twitter`, `#hand-tracking`, `#VR`, `#open-source`, `#off-topic`
+**标签**: `#social media`, `#off-topic`, `#no technical content`
 
 ---
 {% endraw %}
