@@ -6,194 +6,150 @@ lang: zh
 ---
 
 {% raw %}
-> 从 41 条内容中筛选出 8 条重要资讯。
+> 从 45 条内容中筛选出 6 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [阿里巴巴 Open Code Review 登上 GitHub 日榜](#item-tech-news-1) ⭐️ 7.0/10
-2. [Freenet 发布 1.0 版](#item-tech-news-2) ⭐️ 7.0/10
-3. [调查称朝鲜黑客借助美国 AI，窃取逾 1400 名受害者的文件](#item-tech-news-3) ⭐️ 7.0/10
-4. [蚂蚁百灵开放 Ling-3.3-flash 权重，支持百万 Token 上下文](#item-tech-news-4) ⭐️ 7.0/10
-5. [中国拟加快制定 AI 数据使用规则](#item-tech-news-5) ⭐️ 7.0/10
-6. [agent-wechat 开源：用 Rust 实现独立微信客户端](#item-tech-news-6) ⭐️ 7.0/10
-7. [逾 50 家支付机构涉银企直连入侵，个别企业被盗划数百万元](#item-tech-news-7) ⭐️ 7.0/10
-
-**财经新闻**
-1. [中国芯片制造设备进口额创纪录](#item-finance-news-1) ⭐️ 7.0/10
+1. [黑客借 AI 入侵 50 余家支付机构结算账户，有企业被盗划数百万元](#item-tech-news-1) ⭐️ 8.0/10
+2. [reverse-api-engineer：把网站逆向为类型化 API 客户端](#item-tech-news-2) ⭐️ 7.0/10
+3. [阿里巴巴开源 open-code-review：规则流水线与 LLM 混合代码审查](#item-tech-news-3) ⭐️ 7.0/10
+4. [Freenet 1.0 发布：去中心化匿名 P2P 网络](#item-tech-news-4) ⭐️ 7.0/10
+5. [朝鲜黑客借美国 AI 工具窃取逾 1,400 名受害者文件](#item-tech-news-5) ⭐️ 7.0/10
+6. [蚂蚁百灵开源 Ling-3.3-flash：1M 上下文，AA 开源第二](#item-tech-news-6) ⭐️ 7.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [阿里巴巴 Open Code Review 登上 GitHub 日榜](https://github.com/alibaba/open-code-review) ⭐️ 7.0/10
+### [黑客借 AI 入侵 50 余家支付机构结算账户，有企业被盗划数百万元](https://finance.caixin.com/2026-12-26/102519369.html) ⭐️ 8.0/10
 
-阿里巴巴的 Open Code Review 登上 GitHub 趋势日榜，当日新增 437 颗星，累计 61,705 颗星。这个用 Go 编写的代码审查工具将确定性检查与大语言模型代理结合，为开发者生成定位到具体代码行的审查评论，并兼容 OpenAI 和 Anthropic。项目内置覆盖多种编程语言的规则，可检查空指针异常、线程安全、跨站脚本（XSS）和 SQL 注入等问题；项目简介未提供验证其速度、准确性或大规模使用表现的实测数据。
+财新 12 月 26 日报道称，多位支付行业人士透露，50 多家第三方支付机构银企直连业务端口的结算账户被黑客借助 AI 工具入侵，个别企业账户被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。攻击路径指向企业内部系统：黑客利用漏洞进入企业侧 ERP、OA 系统，修改系统代码后向银行下发划款指令。两位人士证实，一家出现资金损失的企业所用的银企直连接口服务，由上海某第三方支付机构的代理商提供。财新称，这是自 2026 年 9 月末以来，黑客借 AI 密集攻击全球金融系统的浪潮中首个中国内地案例。受害机构具体名单、被盗资金总额及攻击者身份在报道中均未披露。
 
-github · alibaba · 12月26日 16:51
+telegram · zaihuapd · 12月26日 15:08
 
-**「来源与工作方式」** 据项目文档介绍，Open Code Review 源自阿里巴巴内部的代码审查助手，以命令行工具的形式提供。它读取 Git 差异，并通过代理将变更文件发送给配置的大语言模型，因此团队在接入时需要留意源码会被发送到哪个端点。
+**「背景」** 银企直连是指企业系统与银行系统直接对接，由企业侧系统自动发起账户查询、划款等指令，支付机构常为中小企业提供这类接口服务，其中部分业务由代理商转手提供，也就是支付行业所说的“第四方机构”。由于划款指令源自企业自身系统，该通道的安全边界不只取决于银行或支付机构一侧。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/alibaba/open-code-review/tree/main">GitHub - alibaba/open-code-review: Secure, fast, efficient ...</a></li>
-<li><a href="https://github.com/alibaba/open-code-review/blob/main/README.md">open-code-review/README.md at main · alibaba/open ... - GitHub</a></li>
+**「影响」** 按报道描述的攻击路径，使用银企直连结算账户的企业，其资金风险直接落在自身 ERP、OA 系统的漏洞与代码完整性上，因此风险不限于支付机构的端口安全；相关企业有必要核查这类系统的访问控制与补丁状况，并确认支付机构及其代理商一侧是否对划款指令设置了独立的复核或校验。
 
-</ul>
-</details>
-
-**标签**: `#automated code review`, `#LLM agents`, `#static analysis`, `#application security`, `#Go`
+**标签**: `#cybersecurity`, `#AI-enabled attacks`, `#fintech`, `#payment systems`, `#enterprise security`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Freenet 发布 1.0 版](https://freenet.org/about/news/freenet-1-0/) ⭐️ 7.0/10
+### [reverse-api-engineer：把网站逆向为类型化 API 客户端](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 7.0/10
 
-去中心化网络项目 Freenet 发布了 1.0 版。现有材料没有列出相较此前版本的功能变化，也未说明该版本提供何种匿名保障。
+kalil0321 的 Python 项目 reverse-api-engineer 在 GitHub 每日趋势榜上显示已有 12,542 颗星，当日新增 1,377 颗；其项目描述称可将任意网站逆向为类型化 API 客户端，并可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。当前可见材料仅包含项目简介和趋势数据，未披露所支持网站或 API 的范围、代码生成流程及独立验证结果。
 
-hackernews · theanonymousone · 12月25日 18:01 · [社区讨论](https://news.ycombinator.com/item?id=51052051)
+github · kalil0321 · 12月26日 17:56
 
-**「项目定位」** Freenet 将自己定位为万维网的去中心化替代方案。据项目方介绍，开发者可以构建无需服务器的实时应用，应用创建者也不会因其身份而天然拥有对用户的控制权。
+**「背景」** 类型化 API 客户端是把接口请求和响应表示为带类型定义、可供程序直接调用的代码。把网站逆向为这类客户端，通常需要从网页或网络请求中还原接口结构，再生成对应的客户端代码。
 
-**「卸载方式」** 需要卸载 Freenet 并清除数据的用户，可以按操作系统和原安装方式查阅官方指南；官方卸载脚本注明会停止并移除当前用户的 systemd 服务或 launchd 代理。
-
-**「社区讨论」** 有评论者认为，强匿名性是 Freenet 区别于现有互联网的关键；另一位则指出，应区分内容发布者和读者的匿名需求，也不应把匿名等同于隐私。另有一名 macOS 用户报告，运行服务卸载命令并退出应用后，Freenet 仍在运行；这只是单个用户的报告。
+**「影响」** 对计划接入这些编码代理的开发者而言，项目文档列出了 Claude、OpenCode、Codex、Copilot 或 Cursor 作为可驱动代码生成的选项；其中 Claude 是默认方式，直接调用 Anthropic API 并需要使用 Anthropic API 密钥，而 OpenCode 要求本地服务正在运行。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://freenet.org/about/news/freenet-1-0/">Freenet 1 . 0 | Freenet</a></li>
-<li><a href="https://freenet.org/uninstall/">Uninstalling Freenet | Freenet</a></li>
-<li><a href="https://freenet.org/uninstall.sh">freenet.org</a></li>
+<li><a href="https://reverseapi.dev/docs/configuration/sdks/">SDK selection · Reverse API Engineer</a></li>
+<li><a href="https://pypi.org/project/reverse-api-engineer/0.2.4/">A tool to capture browser traffic for API reverse engineering</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Freenet`, `#decentralized networking`, `#network anonymity`, `#service lifecycle`
+**标签**: `#API automation`, `#web scraping`, `#AI coding agents`, `#Python`, `#open source`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [调查称朝鲜黑客借助美国 AI，窃取逾 1400 名受害者的文件](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH) ⭐️ 7.0/10
+### [阿里巴巴开源 open-code-review：规则流水线与 LLM 混合代码审查](https://github.com/alibaba/open-code-review) ⭐️ 7.0/10
 
-据这则援引《华尔街日报》调查的帖文，朝鲜黑客利用美国 AI 工具开发恶意软件，相关服务器存有从逾 1400 名受害者处窃取的文件。调查称，在 2026 年 10 月币安约 60 亿美元的失窃案发生前，该团伙已入侵至少 5 名币安员工的电脑，其中包括 2 名高管，但帖文未证实这些入侵与失窃案存在因果关系。黑客的 Claude 聊天标题显示，他们曾试图窃取密码和键盘输入，但仅凭标题无法判断这些尝试是否成功。
+阿里巴巴的 open-code-review 项目登上 GitHub 每日趋势榜，页面显示其今日新增 437 颗星、总星数 61,748。该项目以 Go 编写，仓库描述称其采用“确定性流水线 + LLM Agent”的混合架构，可生成精确到行级的审查评论，并内置覆盖 NPE、线程安全、XSS 和 SQL 注入的多语言规则集。项目还宣称兼容 OpenAI 与 Anthropic 接口；当前来源未提供版本号、许可证、基准测试或独立验证数据，上述能力均为仓库自述。
 
-telegram · zaihuapd · 12月26日 05:56
+github · alibaba · 12月26日 17:56
 
-**「币安失窃案背景」** 《华尔街日报》10 月 30 日曾报道，网络安全研究人员和调查人员根据链上活动，将币安失窃案指向名为 TraderTraitor 的朝鲜黑客组织。这是对资金失窃案的归因线索，并不能说明员工电脑在案中扮演了什么角色。
+**「背景」** 常规自动化代码审查通常依赖确定性的规则检查，而 LLM Agent 可承担更依赖上下文的审查任务。open-code-review 将这两类能力结合在同一工具中，项目官网将其定位为把阿里巴巴经过大规模验证的代码审查 Agent 引入开发者的工作流。项目资料称，用户可连接任意 LLM 并保持数据私密，只需配置模型端点即可开始使用。
 
-**「用户防范」** 调查所述骗局会用偷录的视频冒充熟人，因此视频里出现熟悉的面孔，也不足以验证身份。若对方在通话中要求安装更新，应通过已知联系方式另行核实，并从官方渠道获取更新。
+**「影响」** 对开发者而言，兼容 OpenAI 与 Anthropic 接口意味着可以接入现有模型端点，而不是被绑定到单一模型供应商。但在现有信息下，许可证、规则集支持的具体语言清单以及性能基准均未披露，团队在评估引入前需要另行确认这些条件。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.wsj.com/finance/clues-point-to-familiar-culprit-in-massive-binance-crypto-heist-north-korea-d1fd887d">Clues Point to North Korea in $6.3 Billion Binance Crypto ...</a></li>
+<li><a href="https://open-codereview.ai/">Open Code Review</a></li>
+<li><a href="https://github.com/richardsonjf/alibaba-open-code-review">GitHub - richardsonjf/alibaba-open-code-review: Battle-tested ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI滥用`, `#恶意软件`, `#社会工程`, `#加密货币盗窃`, `#朝鲜黑客`
+**标签**: `#AI code review`, `#LLM agents`, `#open source`, `#Go`, `#security`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [蚂蚁百灵开放 Ling-3.3-flash 权重，支持百万 Token 上下文](https://www.bjnews.com.cn/detail/1798260168129048.html) ⭐️ 7.0/10
+### [Freenet 1.0 发布：去中心化匿名 P2P 网络](https://freenet.org/about/news/freenet-1-0/) ⭐️ 7.0/10
 
-蚂蚁百灵于 12 月 26 日发布 Ling-3.3-flash 并开放模型权重，支持 100 万 Token 的上下文窗口。API 按每百万 Token 计费，输入 2.2 元、输出 8.8 元，缓存命中的输入为 0.22 元。据报道，该模型的 Artificial Analysis 智能指数从上一代的 30 分升至 41 分，在全球开放权重模型中排名第二，在开放权重的 Flash 模型中排名第一。
+对 Freenet 用户和开发者而言，项目现已发布 1.0 版本，这是其去中心化、注重匿名性的点对点网络的一次重要版本更新。所提供的材料没有列出具体功能、兼容性条件或独立性能结果，因此目前只能确认这一版本发布。
 
-telegram · zaihuapd · 12月26日 07:55
+hackernews · theanonymousone · 12月25日 18:01 · [社区讨论](https://news.ycombinator.com/item?id=51052051)
 
-**「榜单口径」** Artificial Analysis 的榜单可以按权重是否开放、是否为推理模型等条件筛选，因此报道中的第二名不是所有模型的总榜名次。其模型页面列出的 Ling-3.3-flash 得分为 41，而参数量超过 1500 亿的开放权重模型得分中位数为 30。
+**「背景」** 据 Freenet 官网，1.0 于 2026 年 12 月 25 日发布，定位为可替代万维网的去中心化网络，使开发者无需服务器即可构建实时应用，用户可通过浏览器访问。这一版本并非早期 Java 版 Freenet 的直接延续：新系统以 Rust 另行开发，最初名为 Locutus，后来非营利组织 Freenet Project, Inc. 的董事会决定让它承接 Freenet 这一名称，原项目社区则改名为 Hyphanet。
+
+**「社区讨论」** 评论中的核心争论在于匿名性是否为 Freenet 的独特价值：有评论者认为，若不能提供强匿名性，它就相对于现有互联网缺乏卖点，而匿名既会带来有害内容也会带来自由言论；另一位评论者则强调，消费者匿名、创作者匿名和持久化假名身份是不同需求，不应混为一谈。也有用户报告，停止向对等节点提供服务时，运行 \`freenet service uninstall\` 并关闭 Mac 应用后相关服务仍在运行，最终发现安装留下了 root 属主的符号链接，需要手动删除，并据此认为当前版本对系统的侵入性过强。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://artificialanalysis.ai/models/ling-3-3-flash">Ling 3 . 3 Flash - Intelligence , Performance... | Artificial Analysis</a></li>
-<li><a href="https://artificialanalysis.ai/leaderboards/models">LLM Leaderboard - Comparison of AI models... | Artificial Analysis</a></li>
+<li><a href="https://freenet.org/about/news/freenet-1-0/">Freenet 1.0 | Freenet</a></li>
+<li><a href="https://geeky.com.ng/2026/12/26/freenet-1-0-is-out-but-it-is-not-the-old-anonymous-network/">Freenet 1.0 Is Out, but It Is Not the Old Anonymous Network</a></li>
+<li><a href="https://codesource.io/blog/freenet-1-0-architecture-rust-wasm-contracts-p2p-state">Freenet 1.0 Architecture: Rust, Wasm Contracts, and P2p State</a></li>
 
 </ul>
 </details>
 
-**标签**: `#开源大语言模型`, `#长上下文`, `#模型基准评测`, `#API 定价`
+**标签**: `#Freenet`, `#peer-to-peer`, `#anonymity`, `#Rust`, `#open source`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [中国拟加快制定 AI 数据使用规则](https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports) ⭐️ 7.0/10
+### [朝鲜黑客借美国 AI 工具窃取逾 1,400 名受害者文件](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH) ⭐️ 7.0/10
 
-据央视 12 月 26 日报道，中国计划加快出台规则，支持 AI 开发者和运营方将合法获取的数据用于模型训练和推理。国家数据局表示，将制定涵盖数据权属、收益分配和安全治理的细化指引。报道未披露具体条款或出台时间表。
+据《华尔街日报》调查的 Telegram 转述，一个朝鲜黑客团伙使用美国 AI 工具开发恶意软件，相关服务器上存有从超过 1,400 名受害者处窃取的文件；报道还称，在 10 月币安 60 亿美元失窃案之前，该团伙已入侵至少 5 名币安员工的电脑，其中 2 人为高管。黑客的 Claude 聊天标题显示，他们试图窃取密码和键盘输入；其常见手法是用虚假视频通话偷录受害者，再诱导对方“更新”应用以植入恶意软件、盗取加密货币，并用录像诱骗下一人。该转述未提供工具名称、入侵时间线或独立核实结果，相关规模和币安案关联仍需以完整调查报道及后续材料为准。
 
-telegram · zaihuapd · 12月26日 11:05
+telegram · zaihuapd · 12月26日 05:56
 
-**「数据使用背景」** 训练是用数据调整模型，推理则是用已训练的模型处理输入。合法获取数据与获准将其用于特定用途是两个不同的问题，后者还取决于使用方获得了哪些权利。
+**「背景」** 这类攻击把社会工程学与恶意软件结合：攻击者先通过虚假视频通话建立信任，再以“应用更新”为名诱导安装窃密程序。具备代码生成能力的 AI 助手可能降低编写和迭代恶意代码的门槛，但本次转述并未说明具体使用了哪些模型或功能。
 
-**标签**: `#中国数据政策`, `#AI训练与推理`, `#数据权属`, `#数据安全治理`
+**「影响」** FBI 在 10 月 31 日的公告中指认朝鲜对币安逾 60 亿美元虚拟资产被盗负责，CNN 报道币安在攻击后暂停提现，这意味着事件对普通用户表现为提现一度中断，对交易平台则意味着员工终端和社交工程防线可能直接关联到平台资金安全。报道称该团伙在币安案前已入侵员工电脑，但所给摘要未证明这些入侵与后续失窃之间的直接因果关系。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack">North Korea Responsible for $6 Billion+ Binance Attack — FBI</a></li>
+<li><a href="https://www.cnn.com/2026/10/30/tech/binance-crypto-heist-hnk-intl">Binance crypto hack: North Korea suspected to be behind ... - CNN</a></li>
+
+</ul>
+</details>
+
+**标签**: `#cybersecurity`, `#AI misuse`, `#North Korea`, `#cryptocurrency theft`, `#nation-state actors`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [agent-wechat 开源：用 Rust 实现独立微信客户端](https://github.com/thisnick/agent-wechat) ⭐️ 7.0/10
+### [蚂蚁百灵开源 Ling-3.3-flash：1M 上下文，AA 开源第二](https://www.bjnews.com.cn/detail/1798260168129048.html) ⭐️ 7.0/10
 
-GitHub 上的开源项目 agent-wechat 据投稿介绍，用纯 Rust 实现微信客户端协议，无需运行官方客户端，也不依赖 DLL Hook 或 RPA。项目以同一套 Rust 实现提供桌面端、命令行、HTTP/SSE/WebSocket 接口和 AI 智能体插件。投稿称其覆盖单聊和群组音视频通话、朋友圈、转账红包及小程序等功能，但未提供可复现的测试结果，尚不能确认这些功能与官方客户端的兼容程度。
+12 月 26 日，蚂蚁百灵发布并开源 Ling-3.3-flash，支持 1M Token 上下文；每百万 Token 输入价 2.2 元、输出价 8.8 元，缓存命中价为 0.22 元。据新京报报道，第三方机构 Artificial Analysis 的智能指数显示，该模型得分从上一代的 30 分升至 41 分，在全球开源模型中排第二，在开源 Flash 模型中居首。上述分数为 Artificial Analysis 口径，这篇简报未给出架构、参数量或独立复现评测详情。
 
-telegram · zaihuapd · 12月26日 14:33
+telegram · zaihuapd · 12月26日 07:55
 
-**「平台与兼容性」** 项目以官方 Linux 版微信的实现为参考，GitHub Releases 已发布原生构建产物和桌面安装包。原生客户端文档列出的开发和发布基线为 Linux x64 或 ARM64、glibc 2.36 及以上、Rust 1.93.1；兼容性研究仅覆盖一类官方 Linux 用户配置，其他数据布局仍需单独验证。
+**「背景」** Hugging Face 的 inclusionAI 页面显示，Ling-3.3-flash 是原生多模态混合专家模型，总参数 560B、每 token 激活 25B，可处理文本、图像和视频输入。该页面同时标注其与 Ling-3.2-flash 处于同一参数量级。
+
+**「影响」** 对需要长上下文处理的开发者，1M Token 窗口和 0.22 元的缓存命中价提供了新的成本参照，选型时应按具体任务验证 AA 指数之外的实际表现和缓存命中率。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/thisnick/agent-wechat">GitHub - thisnick/agent-wechat: Open source WeChat client ...</a></li>
-<li><a href="https://github.com/thisnick/agent-wechat/releases">Releases · thisnick/agent-wechat · GitHub</a></li>
-<li><a href="https://github.com/thisnick/agent-wechat/blob/main/packages/native-client-rust/README.md">agent-wechat/packages/native-client-rust/README.md ... - GitHub</a></li>
+<li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">inclusionAI/ Ling - 3 . 3 - flash · Hugging Face</a></li>
+<li><a href="https://deepinfra.com/inclusionAI/Ling-3.3-flash">Ling 3 . 3 Flash API | DeepInfra</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Rust`, `#微信协议`, `#开源客户端`, `#跨平台开发`, `#AI 智能体集成`
-
----
-
-<a id="item-tech-news-7"></a>
-### [逾 50 家支付机构涉银企直连入侵，个别企业被盗划数百万元](https://finance.caixin.com/2026-12-26/102519369.html) ⭐️ 7.0/10
-
-据财新 12 月 26 日援引支付行业人士报道，涉及 50 多家第三方支付机构银企直连业务的结算账户遭入侵，个别企业被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。行业人士称，攻击者侵入企业侧的 ERP 或 OA 系统，篡改代码后通过银企直连接口向银行发送划款指令。报道称攻击者借助了 AI 工具，但未说明 AI 用于哪个环节，也未披露实际发生资金损失的企业总数。
-
-telegram · zaihuapd · 12月26日 15:08
-
-**「银企直连如何运作」** 银企直连让企业内部系统通过接口向银行发送划款指令。据报道，至少一家遭受资金损失的企业使用的接口服务由一家第三方支付机构的代理商提供。
-
-**「企业排查重点」** 财新称，受害企业多数使用金蝶、用友等 ERP 系统并开通了银企直连，但这并不表明漏洞出在这些产品本身。已开通银企直连的企业可将银行流水与内部付款审批记录逐笔核对，排查未经授权的划款。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.caixin.com/finance/">金融_财新网_财新网</a></li>
-
-</ul>
-</details>
-
-**标签**: `#支付安全`, `#银企直连`, `#企业系统安全`, `#AI辅助攻击`
-
----
-
-## 财经新闻
-
-<a id="item-finance-news-1"></a>
-### [中国芯片制造设备进口额创纪录](https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys) ⭐️ 7.0/10
-
-据 SemiAnalysis 汇编的海关数据，中国 2026 年前 11 个月芯片制造设备进口额达 315 亿美元，创下纪录。
-
-telegram · zaihuapd · 12月26日 12:13
-
-**「背景」** 2025 年同期进口额为 305 亿美元；今年光刻设备采购放缓，采购重心转向用于去除材料的刻蚀设备和用于形成薄膜的沉积设备。
-
-**「影响」** 随着美国设备供应商扩大在东南亚的生产，新加坡和马来西亚已成为中国芯片工厂的重要设备来源。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys">China &#x27;s chipmaking equipment imports hit... | Tom &#x27; s Hardware</a></li>
-
-</ul>
-</details>
-
-**标签**: `#中国半导体设备进口`, `#光刻设备`, `#刻蚀与沉积设备`, `#东南亚设备供应链`
+**标签**: `#open-source LLM`, `#model release`, `#context window`, `#benchmarks`, `#inference pricing`
 
 ---
 {% endraw %}
