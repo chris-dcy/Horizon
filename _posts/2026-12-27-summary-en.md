@@ -6,690 +6,831 @@ lang: en
 ---
 
 {% raw %}
-> From 29 items, 29 important content pieces were selected
+> From 37 items, 37 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [kalil0321/reverse-api-engineer: Typed API Clients for AI Coding Agents](#item-tech-news-1) ⭐️ 7.0/10
-2. [Future AGI's open-source LLM agent evaluation platform trends on GitHub](#item-tech-news-2) ⭐️ 7.0/10
-3. [Essay Argues Biology Resists the Compute-Centric 'Bitter Lesson'](#item-tech-news-3) ⭐️ 7.0/10
-4. [Proxmox VE spiceterm flaw lets container console users gain host root](#item-tech-news-4) ⭐️ 7.0/10
-5. [Agent Sprite Forge Extends 2D Art Skills to Browser-Playable Games](#item-tech-news-5) ⭐️ 6.0/10
-6. [anthropics/claude-code-action trending on GitHub at 11,052 stars](#item-tech-news-6) ⭐️ 6.0/10
-7. [OpenUI generative UI standard trends on GitHub with 938 daily stars](#item-tech-news-7) ⭐️ 6.0/10
-8. [agegr/pi-web: Web UI for the pi coding agent](#item-tech-news-8) ⭐️ 6.0/10
-9. [Epoch AI: laptop-sized open models trail frontier by about 11 months](#item-tech-news-9) ⭐️ 6.0/10
-10. [nami: A Simpler, Faster Declarative Alternative to Nix](#item-tech-news-10) ⭐️ 6.0/10
-11. [Thysrael/Horizon bilingual AI news radar trends on GitHub](#item-tech-news-11) ⭐️ 5.0/10
-12. [Alibaba's open-code-review trends on GitHub as hybrid LLM review CLI](#item-tech-news-12) ⭐️ 5.0/10
-13. [google-gemini/demolab Trends as Gemini Demo Skills Repository](#item-tech-news-13) ⭐️ 5.0/10
-14. [Meta's Astryx TypeScript design system is trending on GitHub](#item-tech-news-14) ⭐️ 5.0/10
-15. [MinerU Gains GitHub Trending Visibility for LLM-Ready Document Parsing](#item-tech-news-15) ⭐️ 5.0/10
-16. [Tell HN: AI coding agents have created a glut of unused software](#item-tech-news-16) ⭐️ 5.0/10
-17. [Show HN: Tessera offers ESPHome/LVGL touch screens for Home Assistant](#item-tech-news-17) ⭐️ 5.0/10
-18. [ui-ux-pro-max-skill packages UI/UX guidance for AI coding assistants](#item-tech-news-18) ⭐️ 4.0/10
-19. [google/or-tools Reaches GitHub Trending With 207 New Stars](#item-tech-news-19) ⭐️ 4.0/10
-20. [LeCun retweet flags claimed US fines for downloading Chinese AI models](#item-tech-news-20) ⭐️ 4.0/10
-21. [LeCun Retweets Truncated Thread on Chinese JEPA Robotics Work](#item-tech-news-21) ⭐️ 4.0/10
-22. [LeCun retweet calls AI doom movement a 'genuine cult'](#item-tech-news-22) ⭐️ 4.0/10
-23. [sergebulaev/linkedin-skills: Claude Code and Codex Skills for LinkedIn Content](#item-tech-news-23) ⭐️ 3.0/10
-24. [LeCun tweet alleges Altman, Hassabis and Amodei lead AI lobbying](#item-tech-news-24) ⭐️ 3.0/10
-25. [LeCun Retweet Asks Why Anthropic Draws Criticism](#item-tech-news-25) ⭐️ 2.0/10
-26. [LeCun reposts truncated Pinker quote on intelligence as goal tradeoffs](#item-tech-news-26) ⭐️ 2.0/10
-27. [Odd-video collection repo tops GitHub trending with no technical detail](#item-tech-news-27) ⭐️ 1.0/10
-28. [Pebble mosaic unearthed at Mieza, site tied to Aristotle and Alexander the Great](#item-tech-news-28) ⭐️ 1.0/10
-29. [Truncated LeCun Tweet Reply Offers No Technical Detail](#item-tech-news-29) ⭐️ 1.0/10
+1. [Asahi Linux 7.4 report details Taptic Engine and audio work](#item-tech-news-1) ⭐️ 8.0/10
+2. [JSON Huang: GPU JSON parsing via parallel prefix sums](#item-tech-news-2) ⭐️ 7.0/10
+3. [Epoch AI: Nvidia AI chips use 6–9% of global EUV capacity](#item-tech-news-3) ⭐️ 7.0/10
+4. [Dav1d 1.6.0 'Concorde' brings AV1 decoder scheduler changes](#item-tech-news-4) ⭐️ 7.0/10
+5. [Collision Attacks Reach 38-Step SHA-512; Full Standard Remains Unbroken](#item-tech-news-5) ⭐️ 7.0/10
+6. [Thysrael/Horizon Trends on GitHub With Bilingual AI News Briefings](#item-tech-news-6) ⭐️ 6.0/10
+7. [0x0funky/agent-sprite-forge: agent skills for 2D game art and browser games](#item-tech-news-7) ⭐️ 6.0/10
+8. [Agent-Reach: Python CLI for Fee-Free AI Agent Platform Search](#item-tech-news-8) ⭐️ 6.0/10
+9. [google-gemini/demolab collects skills and scripts for Gemini demos](#item-tech-news-9) ⭐️ 6.0/10
+10. [Josh Strange argues AI access is narrowing under safety framing](#item-tech-news-10) ⭐️ 6.0/10
+11. [MinerU document-parsing repo trends on GitHub with 87,125 stars](#item-tech-news-11) ⭐️ 5.0/10
+12. [Moltskin-Browser: Patched Chromium for Anti-Detect Profiles and AI Agents](#item-tech-news-12) ⭐️ 5.0/10
+13. [agegr/pi-web: TypeScript web UI for the pi coding agent](#item-tech-news-13) ⭐️ 5.0/10
+14. [Lusor trends for cloud iPhones and Android devices for AI agents](#item-tech-news-14) ⭐️ 5.0/10
+15. [NVIDIA's Warp Python simulation framework trends on GitHub](#item-tech-news-15) ⭐️ 5.0/10
+16. [tinyapps.org: a catalog of sub-1.44MB Windows and Mac software](#item-tech-news-16) ⭐️ 5.0/10
+17. [Chaos Communication Congress 40C3 hub draws talk and livestream pointers](#item-tech-news-17) ⭐️ 5.0/10
+18. [sergebulaev/linkedin-skills: 12 LinkedIn Skills for Claude Code and Codex](#item-tech-news-18) ⭐️ 4.0/10
+19. [google/or-tools Trends on GitHub With 645 Stars Today](#item-tech-news-19) ⭐️ 4.0/10
+20. [HeyPuter/everything Gains 1,465 GitHub Stars in One Day](#item-tech-news-20) ⭐️ 4.0/10
+21. [Ask HN: Favorite Deep, Elegant, or Beautiful Explanations](#item-tech-news-21) ⭐️ 4.0/10
+22. [openai/whisper Appears on GitHub Trending Without New Development](#item-tech-news-22) ⭐️ 3.0/10
+23. [Japan’s Sanseido picks ‘gyurareru’ as word of the year](#item-tech-news-23) ⭐️ 3.0/10
+24. [Truncated LeCun Retweet of Malik on Defining Intelligence](#item-tech-news-24) ⭐️ 3.0/10
+25. [LeCun retweet claims proposed US bills would fine Chinese AI model downloads](#item-tech-news-25) ⭐️ 3.0/10
+26. [LeCun Reposts Claim That Altman, Hassabis and Amodei Lobby Heavily](#item-tech-news-26) ⭐️ 3.0/10
+27. [University of Maryland meta-review assesses crime and violence interventions](#item-tech-news-27) ⭐️ 2.0/10
+28. [Dutch Fugitive Jos Leijdekkers Allegedly Bought Influence in Sierra Leone](#item-tech-news-28) ⭐️ 2.0/10
+29. [LeCun Retweet Echoes Praise for 2015 Memory Networks Advocacy](#item-tech-news-29) ⭐️ 2.0/10
+30. [Truncated retweet credits LeCun as internal advocate for Meta LLM work](#item-tech-news-30) ⭐️ 2.0/10
+31. [Truncated LeCun reply says he is "not losing anything"](#item-tech-news-31) ⭐️ 2.0/10
+32. [Yann LeCun Retweets 'Stochastic Parrots' Quote on AI Fears](#item-tech-news-32) ⭐️ 2.0/10
+33. [Yann LeCun Denies 'Stochastic Parrot' Camp, Says He Backed LLMs](#item-tech-news-33) ⭐️ 2.0/10
+34. [Yann LeCun retweets a truncated defense of his JEPA work](#item-tech-news-34) ⭐️ 2.0/10
+35. [Stool test reports 90% colorectal cancer detection; specificity questioned](#item-tech-news-35) ⭐️ 1.0/10
+36. [Yann LeCun post on insults is truncated and carries no technical content](#item-tech-news-36) ⭐️ 1.0/10
+37. [LeCun Retweet Shares Vague Warning About Anthropic, With No Details](#item-tech-news-37) ⭐️ 1.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [kalil0321/reverse-api-engineer: Typed API Clients for AI Coding Agents](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 7.0/10
+### [Asahi Linux 7.4 report details Taptic Engine and audio work](https://asahilinux.org/2026/12/progress-report-7-4/) ⭐️ 8.0/10
 
-The kalil0321/reverse-api-engineer repository appeared on GitHub's daily trending list as a Python tool that reverse-engineers websites into typed API clients for developers using AI coding agents. Its description says it works with Claude Code, Codex, Cursor, and OpenCode, and the listing reported 13,084 total stars with 1,380 added that day. The source provides no version, usage details, or independent verification beyond the repository description and star counts.
+Asahi Linux has published its Linux 7.4 progress report, focusing on reverse-engineering Apple hardware, including trackpad and Taptic Engine behavior and audio sample-rate work. The update is a technical progress report rather than a major product announcement, and it provides detailed explanations of the low-level work. For Apple Silicon Linux users and developers, it documents current hardware-support efforts.
 
-github · kalil0321 · Dec 27, 03:55
+hackernews · hjun1052 · Dec 27, 10:13 · [Discussion](https://news.ycombinator.com/item?id=51072336)
 
-**「Background」** The project is distributed as an agent skill installed with \`npx skills add kalil0321/reverse-api-engineer\`, which the repository says lets Claude Code, Codex, Cursor, OpenCode, and other agents drive the CLI \(tool-2-1\). In a December 31, 2025 post, the author described starting from a manual workflow of opening DevTools, inspecting network requests, and pasting them into Claude to turn them into a usable API client \(tool-2-2\).
+**「Background」** Asahi Linux's progress reports document its reverse-engineering of Apple Silicon for Linux, and the 7.4 edition covers components such as the Taptic Engine and audio stack. The report describes a HID driver that initializes and configures the Taptic Engine similarly to macOS, trackpad palm-rejection work that wires up HID contact states, and higher audio sample rates including a TAS2770 clock-edge bug that crashed speakersafetyd at 96 kHz. It also covers an MSR driver for video scaling and color conversion and DeviceTrees for M5 devices.
+
+**「Community discussion」** Commenters praised the report's technical depth, with one saying the trackpad breakdown goes further than anything they had seen and another highlighting the sample-rate section. A user running NixOS on an M1 Pro said they prefer Asahi Linux to Aurora Silicon, while another prospective user said they are holding off until Touch ID is supported.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/kalil0321/reverse-api-engineer">GitHub - kalil 0321 / reverse - api - engineer : Reverse engineer any...</a></li>
-<li><a href="https://dev.to/kalil0321/reverse-engineering-undocumented-apis-with-claude-1l33">Reverse-engineering undocumented APIs with Claude</a></li>
+<li><a href="https://asahilinux.org/2026/12/progress-report-7-4/">Progress Report: Linux 7.4 - Asahi Linux</a></li>
+<li><a href="https://bytesprint.io/blog/asahi-linux-progress-report">Asahi Linux Progress Report: Audio and Trackpad Fixes</a></li>
+<li><a href="https://zeli.app/story/51072336">Asahi Linux unlocks 96 kHz audio · Hacker News | Zeli</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#developer tools`, `#AI coding agents`, `#API clients`, `#web scraping`, `#Python`
+**Tags**: `#Linux`, `#Asahi Linux`, `#reverse engineering`, `#Apple hardware`, `#open source`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Future AGI's open-source LLM agent evaluation platform trends on GitHub](https://github.com/future-agi/future-agi) ⭐️ 7.0/10
+### [JSON Huang: GPU JSON parsing via parallel prefix sums](http://chunkofcoal.com/posts/gpu-json/) ⭐️ 7.0/10
 
-Future AGI's open-source platform for evaluating, observing, and improving LLM and AI agent applications was trending on GitHub's daily list, with 906 stars added today and 6,544 total stars. The Python project is self-hostable under Apache 2.0 and covers tracing, evaluations, simulations, datasets, a gateway, and guardrails. The listing provides only repository metadata, not a release version, performance benchmarks, or deployment requirements, so it establishes visibility rather than verified production readiness.
+The JSON Huang post lays out a GPU-based JSON parsing algorithm built on parallel prefix sums and state-machine-style composition, presented as a way to share the underlying method and showcase the \`pleasant\` project. The author says he is working locally to make the parser outperform simdjson in both raw throughput and energy efficiency, using \`graph.profile\(\)\` to inspect GPU time per stage. No completed benchmark comparison against simdjson is included in the supplied discussion, and commenters emphasize that any comparison must account for data-transfer overhead.
 
-github · future-agi · Dec 27, 03:55
+hackernews · matthewmatthew · Dec 27, 16:51 · [Discussion](https://news.ycombinator.com/item?id=51075712)
 
-**「Background」** LLM and agent evaluation platforms typically collect execution traces and test results so teams can compare prompts, tools, and model changes before shipping. Future AGI describes its project as turning an agent's traces, evaluations, and simulations into improvements to the agent, with the code open source and self-hostable \[tool-2-1\]. The vendor also offers an open-source agent-building framework called Omega alongside the platform \[tool-2-2\].
+**「Background」** simdjson is an established CPU JSON parser built around SIMD instructions and microparallel algorithms, and it is the baseline the author says the GPU parser is being optimized against. GPU JSON parsing also has prior implementations, including cuJSON, which describes a parallel JSON parser running entirely on the GPU.
 
-**「Impact」** Because the platform is self-hostable under Apache 2.0, teams can run its tracing and evaluation stack on their own infrastructure instead of relying on a hosted vendor. The source listing does not provide a release version, deployment prerequisites, supported integrations, or benchmark results, so organizations would need to verify those details before adopting it.
+**「Community Discussion」** Commenters focus on the missing simdjson benchmarks and the data-transfer tradeoff: resarytrew argues that small documents are unlikely to benefit because overhead can consume the gains, so the useful question is where the threshold lies for large files and batches, especially if results remain on the GPU. The author says he has received benchmark requests and is still optimizing locally, while ashvardanian reports that StringZilla's main branch has SIMD CPU and GPU backends and describes using GPU-resident JSON staging for OLAP analytics.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/future-agi/future-agi">GitHub - future - agi / future - agi : Open - source , end-to-end platform for...</a></li>
-<li><a href="https://futureagi.com/">Future AGI | Infrastructure to own your intelligence.</a></li>
+<li><a href="https://github.com/simdjson/simdjson">GitHub - simdjson / simdjson : Parsing gigabytes of JSON per second...</a></li>
+<li><a href="https://github.com/AutomataLab/cuJSON">cuJSON: A Highly Parallel JSON Parser for GPUs - GitHub</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#LLM evaluation`, `#AI observability`, `#AI agents`, `#open source`, `#guardrails`
+**Tags**: `#GPU computing`, `#JSON parsing`, `#parallel prefix sum`, `#simdjson`, `#technical deep dive`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Essay Argues Biology Resists the Compute-Centric 'Bitter Lesson'](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) ⭐️ 7.0/10
+### [Epoch AI: Nvidia AI chips use 6–9% of global EUV capacity](https://epoch.ai/data-insights/nvidia-euv-capacity-share) ⭐️ 7.0/10
 
-A new essay argues that biology is a domain where the compute-first 'bitter lesson' is insufficient: biological data are often noisy and sparsely sampled, and biological components lack clean, API-like boundaries. The author contends that these physical and measurement constraints mean scale alone cannot substitute for domain structure, and the piece is a critical argument rather than a report of new experimental results. A Hacker News discussion supports the thesis with practitioner accounts from synthetic biology and chronobiology, while another commenter points to neurosymbolic agent harnesses as practical counterexamples.
+Epoch AI estimates that Nvidia's AI chips used 6–9% of the world's extreme-ultraviolet \(EUV\) lithography capacity in 2026, up from about 1% in 2023. The figure is an estimate, not a foundry-reported allocation, and it highlights how large a share of advanced semiconductor manufacturing is now tied to AI accelerator demand. That shift makes Nvidia's chip output an increasingly visible factor in global leading-edge capacity planning.
 
-hackernews · JohnHammersley · Dec 26, 14:51 · [Discussion](https://news.ycombinator.com/item?id=51061657)
+hackernews · acossta · Dec 27, 13:29 · [Discussion](https://news.ycombinator.com/item?id=51073598)
 
-**「Background」** Rich Sutton's 'bitter lesson' holds that general methods leveraging compute—search and learning—eventually outperform approaches built around hand-engineered domain knowledge. The debate has a recent reference point in a paper by Michael J. Tarr on inductive biases in natural systems, which examines how biological organization, sensory encoding, and connectivity structure computation and what that implies for artificial systems.
+**「Background」** EUV lithography is used to print the finest features of advanced chips at scale, and the machines are made only by the Dutch company ASML. Epoch AI's estimate attributes much of the increase to high-bandwidth memory, which accounted for about 60% of the rise in EUV exposures.
 
-**「Impact」** Teams building biological foundation models face a measurable ceiling from data quality: a recent 'noise scaling law' links model performance to noise in training data, and related work on cellular representations shows performance limits driven by measurement noise across single-cell transcriptomic, imaging, and protein-sequence data. In practice, assay design and temporal sampling become first-order constraints alongside model size and compute.
+**「Impact」** As Nvidia's share grows, AI chip production depends more heavily on how fast global EUV capacity can expand; ASML has projected 30% more EUV capacity in each of the next two years, a vendor forecast rather than capacity already delivered.
 
-**「Community Discussion」** A synthetic-biology practitioner agrees, arguing that biology has no clean API boundaries because molecules such as DNA and RNA have physical and context-dependent roles; a chronobiologist adds that most studies sample a single time point or irregular times, smearing daily phase structure that an AI cannot reconstruct. Another commenter disputes the pure scaling framing, citing neurosymbolic agent harnesses with deterministic guardrails as practical counterexamples.
+**「Community discussion」** Commenters questioned what uses the remaining roughly 91% of EUV capacity, with one assuming leading-edge CPUs, GPUs, and bitcoin miners were the main users. Another described ASML's position as the sole maker of EUV machines as a vulnerable single point of failure.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2612.36167">[2612.36167] Inductive Biases in Natural Systems - arXiv.org</a></li>
-<li><a href="https://arxiv.org/pdf/2612.36167">Inductive Biases in Natural Systems - arXiv.org</a></li>
-<li><a href="https://www.nature.com/articles/s42256-026-01332-7">A measurement noise scaling law for cellular representation ...</a></li>
-<li><a href="https://www.nature.com/articles/s42256-026-01351-4">A new scaling law for biological foundation models - Nature</a></li>
-<li><a href="https://arxiv.org/abs/2510.09757">A path towards AI-scale, interoperable biological data Biological Representation Learning Follows Predictable ... AI was going to revolutionize biology. Researchers are ... - STAT [2410.12360] Towards Neural Scaling Laws for Time Series ...</a></li>
+<li><a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% ...</a></li>
+<li><a href="https://news.lavx.hu/article/nvidia-s-ai-chips-use-6-9-of-world-euv-capacity-up-from-1-in-2023">Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% ...</a></li>
+<li><a href="https://liveinthefuture.org/stories/asml-capacity-math-ai-chip-gap">ASML Just Announced 30% More EUV Capacity. Here&#x27;s How Many AI ...</a></li>
+<li><a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#biology`, `#scientific computing`, `#data quality`, `#bitter lesson`
+**Tags**: `#AI hardware`, `#semiconductors`, `#EUV lithography`, `#Nvidia`, `#supply chain`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Proxmox VE spiceterm flaw lets container console users gain host root](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) ⭐️ 7.0/10
+### [Dav1d 1.6.0 'Concorde' brings AV1 decoder scheduler changes](https://jbkempf.com/blog/2026/dav1d-1.6.0/) ⭐️ 7.0/10
 
-A Proxmox VE vulnerability allows users who already have permission to access a container's console to execute commands as root on the host. Commenters stressed that the flaw is not a container escape: it requires existing console permissions delegated on a container, making it narrower than the headline suggests.
+Dav1d 1.6.0 "Concorde" is a new release of the AV1 decoder with changes to worker-thread scheduling. A commenter described the older 1.5.5 behavior as waking another thread whenever one took a task, so the woken thread often acquired the lock, found an empty queue, and went back to sleep; the 1.6.0 discussion centers on that scheduling overhead. This is an incremental decoder update for software AV1 decoding, not a change to the bitstream format.
 
-hackernews · acossta · Dec 26, 17:35 · [Discussion](https://news.ycombinator.com/item?id=51063954)
+hackernews · ksec · Dec 27, 06:48 · [Discussion](https://news.ycombinator.com/item?id=51071146)
 
-**「Background」** The flaw is tracked as CVE-2026-157312 and centers on spiceterm, the Proxmox host-side terminal emulator used for SPICE console sessions; StepSecurity traces the privilege escalation through spiceterm running as root on the Proxmox host and rates the issue CVSS 9.9 Critical \(tool-1-1\). An advisory summary says CVE-2026-157312 affects spiceterm before 3.4.3 \(tool-1-2\), while Proxmox also uses vncterm for noVNC consoles, with both components installed through pve-manager \(tool-1-3\).
+**「Background」** dav1d is the VideoLAN community's AV1 decoder, and AV1 is an open, royalty-free video coding format. The release post describes 1.6.0 as the first release in the Concorde series, following the 1.5.5 line. A Hacker News note reports that 1.5.5 was mostly assembly and that 1.6.0 gained about 40% at 64 threads on 1080p from the scheduler rewrite.
 
-**「Impact」** Deployments that delegate container console access should update affected nodes and verify the installed fix: the CNA marks spiceterm before 3.4.3 as affected \(tool-3-1\). Proxmox fixed the issue in spiceterm 3.4.3, released on 2026/12/22 under advisory PSA-2026-00144-1 \(tool-3-3\), which StepSecurity says addresses five vulnerabilities in total \(tool-3-2\).
+**「Impact」** Firefox uses libdav1d as its default AV1 decoder, so the release's worker-thread scheduler changes affect a mainstream browser's software AV1 decode path; hardware-offloaded AV1 decoding is less directly affected.
 
-**「Community discussion」** Normal\_gaussian summarized the practical risk as a logged-in Proxmox host user with read-console \(VNC or SPICE\) permission on a container being able to escalate to host root, arguing this is not a container escape and is a non-event for most systems they have worked on. Other commenters debated container isolation: cromka argued microVMs should replace LXC/LXD containers, while lousken said LXC remains best suited to homelabs and labs rather than production.
+**「Community discussion」** Commenters focused on the scheduler's avoidable wakeups: JoelJacobson compared the 1.5.5 behavior to PostgreSQL's pre-19 LISTEN/NOTIFY overhead. Others asked whether the decoding work could extend to AV2 and whether more streaming platforms would adopt AV1, while one commenter argued for moving almost entirely to assembly.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE CVE - 2026 - 157312 : Console Flaw Lets Container Users...</a></li>
-<li><a href="https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-157312/">CVE - 2026 - 157312 : Proxmox Console RCE, Fix Status</a></li>
-<li><a href="https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/">CVE - 2026 - 157312 | Proxmox VE &lt;= 9.3: hypervisor... | John Jean</a></li>
-<li><a href="https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-157312/">CVE - 2026 - 157312 : Proxmox Console RCE, Fix Status</a></li>
-<li><a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE CVE - 2026 - 157312 : Console Flaw Lets... - StepSecurity</a></li>
-<li><a href="https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/">CVE - 2026 - 157312 | Proxmox VE &lt;= 9.3: hypervisor... | John Jean</a></li>
+<li><a href="https://en.wikipedia.org/wiki/AV1">AV 1 - Wikipedia</a></li>
+<li><a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/">dav 1 d 1 . 6 . 0 Concorde | Jean-Baptiste Kempf</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51071146">Dav 1 d 1 . 6 . 0 Concorde | Hacker News</a></li>
+<li><a href="https://imajes.info/chrome-and-firefox-adopt-unified-api-for-hardware-accelerated-av1-and-avif-decoding/">WebCodecs Standardizes AV 1 /AVIF Handling Between Chrome and...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#security vulnerability`, `#Proxmox VE`, `#privilege escalation`, `#Linux containers`, `#virtualization`
+**Tags**: `#dav1d`, `#AV1`, `#video decoding`, `#performance`, `#open source`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Agent Sprite Forge Extends 2D Art Skills to Browser-Playable Games](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 6.0/10
+### [Collision Attacks Reach 38-Step SHA-512; Full Standard Remains Unbroken](https://eprint.iacr.org/2026/3595) ⭐️ 7.0/10
 
-0x0funky/agent-sprite-forge is a Python repository of agent skills aimed at developers using AI coding agents to generate 2D game art: characters, moves, maps, and, according to its description, whole games playable in the browser. The supplied metadata does not include a README, installation instructions, or release details, so browser requirements, supported agents, and licensing are not documented in this snapshot. It was trending on GitHub with 8,145 total stars and 512 added that day.
+A new research paper reports improved collision attacks on SHA-512 reduced to 38 steps, reaching that depth at substantially lower cost than earlier work. The full SHA-512 standard remains unbroken.
 
-github · 0x0funky · Dec 27, 03:55
+hackernews · quantumauditlab · Dec 27, 11:10 · [Discussion](https://news.ycombinator.com/item?id=51072633)
 
-**「Background」** Agent Sprite Forge is a collection of skills for coding agents that generate 2D game assets from prompts, including sprite sheets, maps, transparent PNG frames, and animated GIFs. Third-party skill directories list support for Claude Code, Codex, and Grok, and the project's GitHub description says its showcase games were assembled with Codex and skills from earlier releases.
+**「Background」** SHA-512 applies 80 steps in its compression function, and cryptanalysts study reduced-step versions to track the remaining security margin. Previous practical standard-IV collisions reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical, with reported costs around 2^75.2 and 2^99.0 for the deeper variants.
+
+**「Community Discussion」** Commenters stressed that 38 steps target a heavily weakened version of the 80-step function, with one noting that known attacks on 57 rounds are still far from a practical break. One commenter reported that the cost of a 38-step collision fell from 2^99 to 2^53.58 in a year and argued for larger security margins, while another asked whether “steps” and “rounds” are being used as synonyms.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/0x0funky/agent-sprite-forge">GitHub - 0 x 0 funky / agent - sprite - forge : Agent Skill for generating...</a></li>
-<li><a href="https://github.day/resources/agent-sprite-forge">agent - sprite - forge : Agent Skill for generating… | github .day</a></li>
-<li><a href="https://skillsmp.com/creators/0x0funky/agent-sprite-forge">0 x 0 funky / agent - sprite - forge Agent Skills on Gi... | SkillsMP</a></li>
+<li><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA - 512 | IACR Cryptology ePrint Archive</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI agents`, `#game development`, `#2D game art`, `#open source`
+**Tags**: `#cryptanalysis`, `#SHA-512`, `#hash functions`, `#reduced-round attacks`, `#security margins`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [anthropics/claude-code-action trending on GitHub at 11,052 stars](https://github.com/anthropics/claude-code-action) ⭐️ 6.0/10
+### [Thysrael/Horizon Trends on GitHub With Bilingual AI News Briefings](https://github.com/Thysrael/Horizon) ⭐️ 6.0/10
 
-Anthropic's anthropics/claude-code-action repository appeared on GitHub's daily trending list for December 27, 2026, listed as a TypeScript project with 11,052 total stars and 253 stars added that day. The entry is trending-page metadata only: no release, version, changelog, or new feature accompanied the gain, so the movement reflects visibility and accumulated interest in the repository rather than a documented capability change. Star counts measure interest, not usage or production adoption.
+The Python repository Thysrael/Horizon appeared on GitHub's daily trending list on December 27, 2026, drawing 1,578 stars in a day and reaching 20,973 total stars. Its GitHub description bills it as an AI-powered personal news radar that generates daily briefings in English and Chinese. The supplied metadata does not detail its implementation, deployment requirements, or whether those briefing capabilities have been independently evaluated.
 
-github · anthropics · Dec 27, 03:55
+github · Thysrael · Dec 27, 23:24
 
-**「Background」** Claude Code is Anthropic's agentic coding tool that can be invoked directly in GitHub: per Anthropic's Claude Code documentation, the GitHub Action runs Claude Code inside a repository's workflows so that a @claude mention in a pull request or issue comment has it analyze code, implement changes, and push commits. The action is the packaged form of that integration, which is why it sits in CI pipelines rather than only on a developer's terminal.
+**「Background」** AI-powered news radars typically combine multiple feeds with automated ranking to produce a digest. Horizon is presented in its repository description as a Python project for generating English and Chinese daily briefings; the listing provides no version number, architecture, or release notes.
 
-**「Security caveat for CI users」** Teams adopting the action are connecting an agent that can read and write to their CI environment, and that surface has a documented precedent: Microsoft Threat Intelligence reported in June 2026 a prompt injection pathway in the Claude Code GitHub Action that allowed access to workflow secrets under specific conditions, alongside Anthropic's mitigation and published guidance on securing AI-powered CI/CD workflows. Because the action activates automatically from workflow context such as @claude mentions, issue assignments, or scheduled automation tasks, reviewers should scope secrets and permissions before enabling it.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://code.claude.com/docs/en/github-actions">Claude Code GitHub Actions - Claude Code Docs</a></li>
-<li><a href="https://github.com/anthropics/claude-code-action">GitHub - anthropics/claude-code-action</a></li>
-<li><a href="https://www.microsoft.com/en-us/security/blog/2026/06/05/securing-ci-cd-in-agentic-world-claude-code-github-action-case/">Securing CI/CD in an agentic world: Claude Code Github action ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#GitHub Actions`, `#AI coding agents`, `#developer tooling`, `#Anthropic`, `#TypeScript`
-
----
-
-<a id="item-tech-news-7"></a>
-### [OpenUI generative UI standard trends on GitHub with 938 daily stars](https://github.com/thesysdev/openui) ⭐️ 6.0/10
-
-The thesysdev/openui TypeScript repository, described as "The Open Standard for Generative UI," appeared on GitHub's 2026-12-27 daily trending list with 26,900 total stars and 938 stars gained that day. For developers assessing generative UI tooling, the listing offers no release version, documentation, or independent adoption evidence beyond the star counts.
-
-github · thesysdev · Dec 27, 03:55
-
-**「Background」** OpenUI centers on OpenUI Lang, which the project describes as a compact, streaming-first language for model-generated UI: developers define a component library, generate prompt instructions, and render structured UI as the model streams. OpenUI's website also claims that across 46 benchmark interfaces OpenUI Lang averaged 1,362 output tokens per screen, 58% fewer than json-render and 52% fewer than A2UI, both JSON formats.
-
-**「Impact」** For teams building React-based AI applications, OpenUI offers a React runtime and prebuilt charts, forms, tables, and layouts that let them stream model output as live UI, so they can start from an existing rendering layer instead of building one from scratch. The project materials also list integrations with AG-UI, assistant-ui, A2UI, React Email, and Python servers.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/thesysdev/openui">GitHub - thesysdev / openui : The Open Standard for Generative UI</a></li>
-<li><a href="https://www.openui.com/">OpenUI - The Open Standard for Generative UI</a></li>
-<li><a href="https://github.com/thesysdev/openui">GitHub - thesysdev/ openui : The Open Standard for Generative UI</a></li>
-<li><a href="https://ai-tldr.dev/tools/openui-thesys/">OpenUI ( Thesys ) - Generative UI for React | AI/TLDR</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#generative-ui`, `#typescript`, `#open-source`, `#github-trending`, `#ai`
-
----
-
-<a id="item-tech-news-8"></a>
-### [agegr/pi-web: Web UI for the pi coding agent](https://github.com/agegr/pi-web) ⭐️ 6.0/10
-
-GitHub's daily trending list features agegr/pi-web, a TypeScript repository described as a web UI for the pi coding agent, with 9,342 total stars and 157 stars added that day. The listing provides only a one-line description, so the project's feature set, maturity, and maintenance status are not established.
-
-github · agegr · Dec 27, 03:55
-
-**「Background」** Pi is a minimal, open-source terminal coding agent built around a unified multi-provider LLM API, an agent loop with tool calling, and a terminal UI; it supports 40+ model providers and can be extended.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://pi.dev/">Pi : the agent harness that&#x27;s yours</a></li>
-<li><a href="https://faun.dev/toolbox/pi-coding-agent/">Pi - Pi is a minimal, self-extensible coding agent for</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#coding agents`, `#web UI`, `#TypeScript`, `#developer tools`, `#GitHub trending`
-
----
-
-<a id="item-tech-news-9"></a>
-### [Epoch AI: laptop-sized open models trail frontier by about 11 months](https://epoch.ai/data-insights/laptop-open-models-eci-gap) ⭐️ 6.0/10
-
-Epoch AI has published an analysis arguing that frontier AI capabilities reach laptop-sized open models about 11 months later, using its Epoch Capabilities Index \(ECI\) to compare them. The finding is a benchmark-based estimate rather than a new model release, and commenters dispute whether ECI equivalence means a small local model performs like a frontier system on real tasks.
-
-hackernews · ksec · Dec 26, 16:19 · [Discussion](https://news.ycombinator.com/item?id=51062875)
-
-**「Background」** Epoch AI's comparison uses its Epoch Capabilities Index \(ECI\), defines laptop-sized open models as open-weight models under 40 billion parameters, and estimates the lag by matching their scores to frontier models based on trends since January 2024. Epoch AI reports an average lag of 11.2 months and says the gap has widened from 6.3 to 16.2 months since 2024.
-
-**「Impact」** For developers evaluating local deployments, the 11-month figure is an aggregate capability estimate and not a task-level compatibility guarantee; reported differences in context handling and tool use can matter more than an ECI score match.
-
-**「Community discussion」** Critics argued that the chart's ECI-based equivalence between GPT-5 and Qwen 3.8 27B is misleading, pointing to smaller context windows, context collapse, unreliable function calling, and looping, and noted that ECI appears to aggregate other benchmarks. Other commenters reported local deployment experience: one said Mistral 5 Nano on a 128GB M3 Max via omlx was competitive with a frontier model for their work, with prompt processing on pre-M5 Macs as the main limitation, while another disputed whether roughly 35B models can approach frontier performance on harder tasks.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Laptop - sized open models match frontier 11 months later | Epoch AI</a></li>
-<li><a href="https://www.gigazine.net/gsc_news/en/20261224-frontier-ai-laptop-open-models/">Open-model laptops will catch up to cutting-edge AI 11 months ...</a></li>
-<li><a href="https://casrai.org/news/epoch-ai-laptop-open-weight-models-frontier-gap-2026">Laptop AI Models Trail Frontier by 11 Months — CASRAI</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#open-source AI`, `#model benchmarks`, `#local LLMs`, `#AI hardware`, `#Epoch AI`
-
----
-
-<a id="item-tech-news-10"></a>
-### [nami: A Simpler, Faster Declarative Alternative to Nix](https://namios.dev/#) ⭐️ 6.0/10
-
-A project at namios.dev is drawing Hacker News attention as a declarative package and OS manager pitched as a simpler, faster alternative to Nix. Discussion centers on nami and namiOS, but available information does not establish support for conditional configuration or a NixOS-style module system. Commenters with NixOS experience also question whether it is ready for full workstation management, making this an early-stage option rather than a demonstrated replacement.
-
-hackernews · kunnbb · Dec 26, 13:08 · [Discussion](https://news.ycombinator.com/item?id=51060641)
-
-**「Background」** nami is a Rust-written declarative package manager for Linux and macOS with its own configuration language; it installs ready-built packages from nixpkgs alongside sources such as Flathub, Homebrew, and the AUR without depending on Nix or the Nix language. Its documentation also describes namiOS, an immutable declarative Linux distribution whose system, users, and desktop are configured in one file.
-
-**「Impact」** For users considering a move away from NixOS, the comparison extends beyond package installation: NixOS declaratively manages packages, services, user accounts, and hardware settings, and retains atomic system generations for rollback. Until nami or namiOS demonstrates comparable service and module integration, prospective users would need to verify those capabilities before relying on it for a full system.
-
-**「Community discussion」** Some commenters said nami's readable DSL, reduced evaluation overhead, and Bubblewrap-based sandbox are worthwhile, while others argued that frontier AI has made Nix flakes easy enough that the project may be reinventing the wheel. One commenter reported finding no conditional logic, which they said matters when managing multiple devices, and another asked how namiOS's operating-system integration compares with the NixOS module system.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://namios.dev/">nami: the declarative package manager for Linux and macOS</a></li>
-<li><a href="https://namios.dev/docs">nami docs - namios.dev</a></li>
-<li><a href="https://en.wikipedia.org/wiki/NixOS">NixOS - Wikipedia</a></li>
-<li><a href="https://wiki.nixos.org/wiki/NixOS_system_configuration">NixOS system configuration - Official NixOS Wiki</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Nix`, `#declarative package management`, `#NixOS`, `#package managers`, `#OS configuration`
-
----
-
-<a id="item-tech-news-11"></a>
-### [Thysrael/Horizon bilingual AI news radar trends on GitHub](https://github.com/Thysrael/Horizon) ⭐️ 5.0/10
-
-Thysrael/Horizon, a Python repository described as an AI-powered news radar that generates daily briefings in English and Chinese, appeared on GitHub's daily trending list with 19,784 total stars and 1,276 stars added that day. The supplied listing contains only repository metadata and a short description, with no release notes, benchmarks, or independent technical evaluation.
-
-github · Thysrael · Dec 27, 03:55
-
-**「Background」** Directory descriptions describe Horizon as a personal news-aggregation pipeline that collects items from Hacker News, Reddit, RSS, Telegram, and GitHub, then deduplicates, scores, and summarizes them into bilingual briefs. Its Processing Profiles are described as assigning different scoring rubrics and output structures to different content types.
-
-**「Impact」** Directory listings describe delivery to Markdown, GitHub Pages, email, WeChat, and webhooks, along with AI-assisted configuration, scheduling, and extension. Users considering a scheduled briefing would need to verify those integrations and the configuration workflow in the current repository before adopting the tool.
+**「Impact」** According to the project page, Horizon can follow RSS, Hacker News, Reddit, Telegram, X, and GitHub, and its processing profiles give different content types their own scoring rubrics and output structures \(tool-2-1, tool-2-3\). That would let users consolidate those sources into one briefing with different ranking rules, but the available metadata does not establish filtering accuracy, model costs, or production readiness.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://github.com/Thysrael/Horizon">GitHub - Thysrael / Horizon : Your own AI - powered news radar .</a></li>
-<li><a href="https://hellogithub.com/en/repository/Thysrael/Horizon">Thysrael/Horizon: Your Personal AI News Radar Tool</a></li>
-<li><a href="https://github.com/Thysrael/Horizon">GitHub - Thysrael / Horizon : Your own AI-powered news radar.</a></li>
-<li><a href="https://github.locker/Thysrael/Horizon">Horizon on GitHub ( Thysrael / Horizon ) — FAQ &amp; Similar Projects ...</a></li>
+<li><a href="https://github.locker/Thysrael/Horizon">Horizon on GitHub ( Thysrael / Horizon ) — FAQ &amp; Similar Projects...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#news aggregation`, `#Python`, `#open source`, `#GitHub trending`
+**Tags**: `#AI`, `#news aggregation`, `#open source`, `#Python`, `#GitHub trending`
 
 ---
 
-<a id="item-tech-news-12"></a>
-### [Alibaba's open-code-review trends on GitHub as hybrid LLM review CLI](https://github.com/alibaba/open-code-review) ⭐️ 5.0/10
+<a id="item-tech-news-7"></a>
+### [0x0funky/agent-sprite-forge: agent skills for 2D game art and browser games](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 6.0/10
 
-Alibaba's open-code-review repository is trending on GitHub as a Go-based CLI that the company describes as combining deterministic review pipelines with LLM agents. The listing claims precise line-level comments, a built-in multi-language ruleset for issues including null-pointer exceptions, thread safety, XSS, and SQL injection, and compatibility with OpenAI- and Anthropic-compatible model endpoints. It reports 61,956 total stars and 433 stars added today. The supplied material is GitHub metadata and promotional copy only, with no architecture details, benchmarks, or independent evaluation of those claims.
+0x0funky/agent-sprite-forge, a Python repository of agent skills, is trending on GitHub with 8,918 total stars and 770 stars today. Its listed description says the skills turn a request into 2D game art—characters, moves, and maps—and now whole games playable in the browser. The listing supplies no implementation details or benchmark results.
 
-github · alibaba · Dec 27, 03:55
+github · 0x0funky · Dec 27, 23:24
 
-**「Background」** Open Code Review began as Alibaba Group's internal AI code-review assistant and was later incubated as an open-source project; Alibaba says the internal system served tens of thousands of developers and identified millions of defects over two years. A third-party overview lists the project as Apache-2.0 licensed, which is relevant to teams assessing adoption terms.
+**「Background」** A third-party skill profile lists five skills in the repository, each described at the top of its SKILL.md, and describes codeart2d as an explicit-only last resort. A separate repository listing summarizes the core capability as generating 2D sprite sheets and maps, transparent PNG frames, and animated GIFs from prompts.
 
-**「Impact」** Teams considering it will need an OpenAI- or Anthropic-compatible model endpoint, and the project's site claims users can connect an LLM while keeping data private—a vendor claim that should be verified before relying on it for data-residency requirements.
+**「Impact」** Repository showcase text says games have been assembled with Codex from generated assets, structured scene data, and playable prototype wiring, while a Claude plugin listing identifies v0.5.0 under MIT and says it turns one approved master still into game-ready sprite sets, tilemaps, and code-drawn pixel art exported for Godot, Aseprite, or web games. For adopters, the immediate compatibility concern is fitting that output into one of those target formats or pipelines.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/alibaba/open-code-review">GitHub - alibaba / open - code - review : Secure, fast, efficient...</a></li>
-<li><a href="https://zentor.ai/blog/alibaba-open-code-review">Alibaba &#x27;s open - code - review , Explained | Zentor Blog</a></li>
-<li><a href="https://open-codereview.ai/">Open Code Review</a></li>
+<li><a href="https://stackscape.org/en/skills/r/0x0funky/agent-sprite-forge/">agent - sprite - forge : skills inside and install commands... | Stackscape</a></li>
+<li><a href="https://gitdiscover.org/repositories/0x0funky/agent-sprite-forge">agent - sprite - forge by 0 x 0 funky - GitHub Repository ... | GitDiscover</a></li>
+<li><a href="https://github.com/0x0funky/agent-sprite-forge">GitHub - 0 x 0 funky / agent - sprite - forge : Agent skills that turn a request...</a></li>
+<li><a href="https://www.claudepluginhub.com/plugins/0x0funky-agent-sprite-forge">Agent Sprite Forge - Claude Code Plugin | ClaudePluginHub</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#code-review`, `#static-analysis`, `#llm-agents`, `#go`, `#developer-tools`
+**Tags**: `#AI agents`, `#2D game art`, `#generative AI`, `#browser games`, `#open source`
 
 ---
 
-<a id="item-tech-news-13"></a>
-### [google-gemini/demolab Trends as Gemini Demo Skills Repository](https://github.com/google-gemini/demolab) ⭐️ 5.0/10
+<a id="item-tech-news-8"></a>
+### [Agent-Reach: Python CLI for Fee-Free AI Agent Platform Search](https://github.com/Panniantong/Agent-Reach) ⭐️ 6.0/10
 
-google-gemini/demolab is trending on GitHub's daily list with 10,846 total stars and 740 added that day. The repository is described as a JavaScript collection of skills, prompts, and scripts used to build and reproduce Gemini model demos. The supplied listing is only a trending stub with no README or technical detail, so its specific capabilities and practical value cannot be verified from it.
+Agent-Reach, a Python command-line tool from developer Panniantong, is trending on GitHub for letting AI agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu through one interface with “zero API fees.” The repository lists 126,600 total stars and 1,925 stars added today. The supplied GitHub page contains only repository metadata and a promotional description, however, so it does not document an architecture, release version, installation procedure, or maintenance status.
 
-github · google-gemini · Dec 27, 03:55
+github · Panniantong · Dec 27, 23:24
 
-**「Background」** Search-indexed repository pages describe it as hosting skills built and tested by the Gemini team for designing apps, web interfaces, and interactive demos. They also say individual skills or the full DemoLab plugin can be installed across supported AI coding assistants and package managers.
+**「Background」** Agent integrations with social and content platforms commonly depend on platform APIs that require credentials or paid access; Agent-Reach instead advertises a single CLI for read-and-search access across those services. External repository listings classify it as a Python MCP and tooling project under the MIT license, and project tags also reference Claude Code and Cursor.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/Panniantong/agent-reach">GitHub - Panniantong / Agent - Reach : Give your AI agent eyes to see...</a></li>
+<li><a href="https://mcp-skills-hub.vercel.app/repos/panniantong-agent-reach">Panniantong / Agent - Reach (Python) — MCP &amp; Tooling GitHub repo</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI agents`, `#CLI tools`, `#social media integration`, `#Python`, `#GitHub trending`
+
+---
+
+<a id="item-tech-news-9"></a>
+### [google-gemini/demolab collects skills and scripts for Gemini demos](https://github.com/google-gemini/demolab) ⭐️ 6.0/10
+
+The google-gemini/demolab repository is drawing attention on GitHub, with 11,278 total stars and 505 stars added today. The JavaScript repository collects skills, prompts, and scripts used to build and reproduce Gemini model demos. The available source provides trending metadata and a one-line description, but no indication of a new release or specific technical change.
+
+github · google-gemini · Dec 27, 23:24
+
+**「Background」** The repository's GitHub page says it hosts skills built and tested by the Gemini team for designing and building apps, web interfaces, and interactive demos. It also says users can install individual skills or the full DemoLab plugin across their preferred AI coding assistants and package managers.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://github.com/google-gemini/demolab">GitHub - google - gemini / demolab : Skills , prompts , and scripts used...</a></li>
-<li><a href="https://github.com/google-gemini/demolab/blob/main/README.md">demolab / README .md at main · google - gemini / demolab · GitHub</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Google Gemini`, `#LLM tooling`, `#prompts`, `#open source`, `#GitHub trending`
+**Tags**: `#Gemini`, `#LLM demos`, `#prompts`, `#open source`, `#JavaScript`
 
 ---
 
-<a id="item-tech-news-14"></a>
-### [Meta's Astryx TypeScript design system is trending on GitHub](https://github.com/meta/astryx) ⭐️ 5.0/10
+<a id="item-tech-news-10"></a>
+### [Josh Strange argues AI access is narrowing under safety framing](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) ⭐️ 6.0/10
 
-Meta's open source TypeScript design system Astryx is on GitHub's daily trending list with 37,881 total stars and 183 added today. Meta describes it only as a fully customizable design system that is "agent ready"; the listing supplies no architecture, documentation, release notes, or compatibility details. As presented, the entry signals attention from frontend and agent-tooling developers rather than a documented new release.
+In an opinion essay, Josh Strange argues that access to capable AI is being narrowed and concentrated, with frontier labs invoking safety to restrict others from using their models to build competitors. He frames this as incumbents pulling up the ladder behind them. The piece is commentary rather than a report of a specific new policy or technical release, and the available excerpt offers no new data or company commitments.
 
-github · meta · Dec 27, 03:55
+hackernews · joshstrange · Dec 27, 15:02 · [Discussion](https://news.ycombinator.com/item?id=51074546)
 
-**「Background」** Astryx is not new: the repository says it grew inside Meta over the past eight years and became the company's most-used and largest design system, powering more than 13,000 apps. A Frontier Now write-up further describes it as an MIT-licensed React design system with 180+ components and seven customizable themes, built on React 19 and Meta's StyleX and allowing Tailwind, CSS Modules, or plain CSS.
+**「Background」** The essay addresses the debate over limits on using frontier AI models to train competing systems; one aggregator summarizes its argument as saying Anthropic and OpenAI are "pulling up the ladder" under a safety rationale. Strange contends that such restrictions would make it harder for outsiders to build on research and code that earlier labs could use openly.
+
+**「Community Discussion」** Commenters disputed the essay's framing: one argued that the first large language models from leading labs were built on openly available research and code, so restricting access is less "pulling up a ladder" than taking back a tool, while another said equality is an unrealistic goal and independence from dominant providers is more achievable. Others echoed concern that useful AI could become restricted to employees of a few corporations and argued that law is not the same as justice.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/meta/astryx">GitHub - meta/astryx: An open source design system that&#x27;s ...</a></li>
-<li><a href="https://frontiernow.dev/en/github/astryx/">Meta&#x27;s agent-ready design system — Frontier Now</a></li>
-<li><a href="https://github.com/facebook/astryx">GitHub - facebook/astryx: An open source design system that&#x27;s ...</a></li>
+<li><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling Up the Ladder , Locking Down the Future · Josh Strange</a></li>
+<li><a href="https://daily.dev/posts/pulling-up-the-ladder-locking-down-the-future-9uzidymsv">Pulling Up the Ladder, Locking Down the Future - daily.dev</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#design-systems`, `#TypeScript`, `#open-source`, `#frontend`, `#AI-agents`
+**Tags**: `#AI policy`, `#open-source AI`, `#AI access`, `#industry concentration`, `#community debate`
 
 ---
 
-<a id="item-tech-news-15"></a>
-### [MinerU Gains GitHub Trending Visibility for LLM-Ready Document Parsing](https://github.com/opendatalab/MinerU) ⭐️ 5.0/10
+<a id="item-tech-news-11"></a>
+### [MinerU document-parsing repo trends on GitHub with 87,125 stars](https://github.com/opendatalab/MinerU) ⭐️ 5.0/10
 
-MinerU was listed in GitHub's daily trending repositories for December 27, 2026, with 86,446 total stars and 71 stars added that day. The Python project converts complex PDFs and Office documents into LLM-ready Markdown or JSON for agentic workflows, but this trending entry includes no release notes, version change, or new-capability details.
+opendatalab/MinerU appeared on GitHub's daily trending list on December 27 with 87,125 total stars and 962 stars added that day. The repository is a Python tool that the listing describes as transforming complex PDFs and Office documents into LLM-ready Markdown or JSON for agentic workflows. The item carries only listing metadata — description, language, and star counts — and no release, version, or benchmark information, so the trending position reflects attention rather than a new capability.
 
-github · opendatalab · Dec 27, 03:55
+github · opendatalab · Dec 27, 23:24
 
-**「Background」** According to its official documentation, MinerU 4.x is an open-source document parsing engine that supports a WebUI, local batch conversion, a Python SDK, and an HTTP API. The project also covers OCR for scanned documents and document images, along with extraction of tables, formulas, and figures.
+**「Background」** MinerU is an open-source document-parsing engine that handles PDFs and Office files, runs OCR on scans and document images, and extracts text, tables, formulas, and figures into Markdown or structured JSON, including reading long documents in sections and citing the original page or block. Its project site and Hugging Face page also describe a MinerU 2.5 Pro parsing model for PDF-to-Markdown conversion.
 
-**「Impact」** For teams evaluating document-conversion pipelines, the listing is a discovery signal rather than evidence of a new release; because the entry provides no version, changelog, or benchmark data, adopters should verify output quality and compatibility against the project's documentation and a local test.
+**「Why it matters」** Because the output is structured Markdown or JSON rather than raw extracted text, developers use MinerU as a data-preparation step for RAG pipelines, knowledge bases, and information-extraction or agent workflows, including on DOCX, PPTX, and XLSX inputs alongside PDFs and images.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://github.com/opendatalab/MinerU">GitHub - opendatalab / MinerU : Transforms complex documents like...</a></li>
-<li><a href="https://opendatalab.github.io/MinerU/">MinerU - MinerU - opendatalab.github.io</a></li>
+<li><a href="https://opendatalab.github.io/MinerU/">MinerU - MinerU</a></li>
+<li><a href="https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B">opendatalab / MinerU 2.5-Pro-2605-1.2B · Hugging Face</a></li>
+<li><a href="https://knightli.com/en/2026/06/07/mineru-document-parsing-rag-markdown-json/">MinerU PDF Parser Tutorial: Convert Documents to Markdown and...</a></li>
+<li><a href="https://www.timewait.cc/detail/mineru-document-parsing-rag-markdown-json/">MinerU Guide: Parse PDFs, Office Files, and Images into RAG -Ready...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#document-parsing`, `#LLM-workflows`, `#PDF-to-Markdown`, `#open-source`, `#Python`
+**Tags**: `#open source`, `#document parsing`, `#LLM workflows`, `#Python`, `#GitHub trending`
+
+---
+
+<a id="item-tech-news-12"></a>
+### [Moltskin-Browser: Patched Chromium for Anti-Detect Profiles and AI Agents](https://github.com/yushui2022/Moltskin-Browser) ⭐️ 5.0/10
+
+The repository yushui2022/Moltskin-Browser became a GitHub daily trending project, listed with 1,123 total stars and 227 stars added that day, written primarily in Python. Its description presents it as an open-source anti-detect fingerprint browser built on patched Chromium, with isolated profiles, proxy support and a local runtime for AI agents including Claude, GPT/Codex, Antigravity and MCP clients. The supplied source is only a trending listing with a description and star counts, so the fingerprinting and isolation behavior described is a vendor claim rather than an independently verified result, and no release notes or benchmarks are included.
+
+github · yushui2022 · Dec 27, 23:24
+
+**「Context」** Anti-detect browsers aim to give each browsing session a distinct, internally consistent set of fingerprints, cookies and network identity so that sites cannot readily link multiple accounts to one machine — a setup typically assembled for multi-account social-media or e-commerce operations. Third-party listings describe Moltskin as providing per-profile isolation of fingerprints, cookies and proxies, local-first control through an MCP server, and a multi-window AI automation studio \(tool-1-2\). The same listing states the project is built on a custom-patched Chromium 158.0.8127.88 engine with 42 auditable C++ patches, which is the level of engine detail the trending listing itself omits \(tool-1-3\); the project description as indexed matches the trending entry \(tool-1-1\).
+
+**「Practical implications」** Automation developers get a conventional entry point: a PyPI package named \`moltskin\` is listed with profile isolation, a proxy bridge, a CDP/Playwright SDK and an MCP server, so agent frameworks can drive isolated browser profiles through standard interfaces instead of bespoke fingerprinting code \(tool-2-3\). Because the project is an early-stage trending repository and a separate account hosts a repository with the identical description, users should confirm they are pulling from the official repository and package before relying on its profile or proxy behavior, a relevant concern for anything handling account credentials \(tool-2-2\). Engine specifics also need checking, since a search entry describes 10 orthogonal C++ patches on Chromium 159 rather than the 42-patch Chromium 158 build cited elsewhere \(tool-2-1\).
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/yushui2022/Moltskin-Browser">GitHub - yushui 2022 / Moltskin - Browser : Open-source anti - detect ...</a></li>
+<li><a href="https://lobehub.com/mcp/yushui2022-moltskin-browser">Moltskin Browser | MCP Servers · LobeHub</a></li>
+<li><a href="https://github.com/yushui2022/Moltskin-Browser/tree/main/">GitHub - yushui2022/Moltskin-Browser: 专注于社媒运营与 AI ...</a></li>
+<li><a href="https://github.com/yushui2022/Moltskin-Browser">yushui2022/ Moltskin - Browser : Open-source anti - detect fingerprint ...</a></li>
+<li><a href="https://github.com/shanks2003/moltskin-browser">GitHub - shanks2003/moltskin-browser: Open-source anti-detect ...</a></li>
+<li><a href="https://pypi.org/project/moltskin/">moltskin · PyPI</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#browser automation`, `#AI agents`, `#MCP`, `#Chromium`, `#open source`
+
+---
+
+<a id="item-tech-news-13"></a>
+### [agegr/pi-web: TypeScript web UI for the pi coding agent](https://github.com/agegr/pi-web) ⭐️ 5.0/10
+
+agegr/pi-web is trending on GitHub as a TypeScript web UI for the pi coding agent, with 9,506 total stars and 196 stars added today. For developers interested in browser-based access to the pi agent, the listing signals visibility rather than a documented release. The trending entry includes no version, architecture, installation, or capability details, so the project's actual feature set cannot be verified from the listing alone.
+
+github · agegr · Dec 27, 23:24
+
+**「Background」** Project documentation returned by search results describes Pi Web as a local browser UI that uses the same local configuration and session files as the pi coding agent, letting users browse and resume conversations, run agent turns, configure models and resources, and inspect project files. It shares pi's ~/.pi/agent directory, or the PI\_CODING\_AGENT\_DIR override, so sessions, models, settings, and sign-ins are shared; to share sessions, Pi Web should run where pi runs, such as the same machine, container, or WSL instance.
+
+**「Impact」** Because Pi Web reads the same session and configuration files as pi, users can open existing conversations in a browser and resume them without a separate migration, provided Pi Web runs in the same environment as pi. For remote access, the package documentation recommends keeping the service bound to 127.0.0.1 and exposing it only through a private Tailscale HTTPS setup, because pi-web does not include built-in authentication.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/agegr/pi-web">GitHub - agegr / pi - web : Web UI for the pi coding agent · GitHub</a></li>
+<li><a href="https://github.com/xupeng/agegr-pi-web">GitHub - xupeng/agegr-pi-web: Web UI for the pi coding agent</a></li>
+<li><a href="https://agegr.github.io/pi-web/demo/">pi-web - Pi Web - agegr.github.io</a></li>
+<li><a href="https://github.com/agegr/pi-web">GitHub - agegr/pi-web: Web UI for the pi coding agent · GitHub</a></li>
+<li><a href="https://github.com/xupeng/agegr-pi-web">GitHub - xupeng/agegr-pi-web: Web UI for the pi coding agent</a></li>
+<li><a href="https://pi.dev/packages/pi-web">pi-web · Packages · Pi</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#developer-tools`, `#coding-agents`, `#TypeScript`, `#web-ui`, `#open-source`
+
+---
+
+<a id="item-tech-news-14"></a>
+### [Lusor trends for cloud iPhones and Android devices for AI agents](https://github.com/lusor-ai/lusor) ⭐️ 5.0/10
+
+The lusor-ai/lusor repository is trending on GitHub as a TypeScript project described as a way to deploy real iPhones and Android devices in the cloud at scale for AI agents. The listing reports 1,689 total stars and 46 added today, but provides no architecture, pricing, device inventory, compatibility details, or benchmarks. The page therefore establishes the project's positioning rather than a verified production capability.
+
+github · lusor-ai · Dec 27, 23:24
+
+**「Background」** Lusor's public product description goes beyond the one-line GitHub summary, listing cloud phones, an API for running phone agents from code, and access to a user's own iPhone or Android device through Lusor for Mac, Lusor Launcher, or the Lusor iPhone app. That gives the repository a concrete product footprint combining managed cloud devices with connections to physical phones.
+
+**「Impact」** For developers comparing mobile-agent infrastructure, relevant checks include real-device access, supported frameworks, on-premise options, and pricing; Lusor's trending listing does not disclose these details, so teams should treat it as a candidate to evaluate rather than a validated replacement for established device clouds.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/lusor-ai/lusor">GitHub - lusor - ai / lusor : Put AI agents to work on your phone.</a></li>
+<li><a href="https://lusor.ai/">Lusor</a></li>
+<li><a href="https://www.pcloudy.com/blogs/top-device-farms/">Top Device Farms for iOS &amp; Android Testing 2026: [Compare ...</a></li>
+<li><a href="https://www.testmuai.com/blog/real-device-cloud-platforms/">11 Best Real Device Cloud Platforms for Mobile Apps in 2027</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#ai-agents`, `#mobile-devices`, `#device-cloud`, `#typescript`, `#github-trending`
+
+---
+
+<a id="item-tech-news-15"></a>
+### [NVIDIA's Warp Python simulation framework trends on GitHub](https://github.com/NVIDIA/warp) ⭐️ 5.0/10
+
+NVIDIA's Warp repository appeared on GitHub's daily trending list with 8,058 total stars and 208 stars added that day. The project is described as a Python framework for GPU-accelerated simulation, robotics, and machine learning. The listing includes no release, benchmark, or other technical change, so the surge reflects attention to an existing repository rather than a new capability.
+
+github · NVIDIA · Dec 27, 23:24
+
+**「Background」** Warp takes regular Python functions and JIT compiles them into kernel code that runs on either CPU or GPU, and it ships with primitives for physics simulation, robotics, and geometry processing. Its kernels are differentiable and can be used within machine-learning pipelines alongside frameworks such as PyTorch, JAX, and Paddle.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/NVIDIA/warp">GitHub - NVIDIA/warp: A Python framework for GPU-accelerated ...</a></li>
+<li><a href="https://nvidia.github.io/warp/latest/index.html">NVIDIA Warp Documentation — Warp 1.21.0.dev0</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#GPU computing`, `#simulation`, `#robotics`, `#Python`, `#open source`
 
 ---
 
 <a id="item-tech-news-16"></a>
-### [Tell HN: AI coding agents have created a glut of unused software](https://news.ycombinator.com/item?id=51061881) ⭐️ 5.0/10
+### [tinyapps.org: a catalog of sub-1.44MB Windows and Mac software](https://tinyapps.org/) ⭐️ 5.0/10
 
-A Tell HN post argues that software now has a supply-and-demand problem: thousands of non-trivial projects are released daily, but nobody installs or uses them because the former audience for niche tools is busy building its own. The author offers no data or named examples, so the oversupply claim is an assertion rather than a measurement. The proposed fix is for AI agents to present builders with a multiple-choice list of tasks, with larger organizations defining the work so that agents' tokens produce something with users on the other end.
+A Hacker News post points to tinyapps.org, a catalog of Windows and Mac applications sized at 1.44MB or less. The submission introduces no new release; commenters largely revisited 1990s shareware, and one questioned whether the catalog's size comparisons account for shared libraries.
 
-hackernews · thelamer · Dec 26, 15:10
+hackernews · \_mpn\_ · Dec 27, 13:45 · [Discussion](https://news.ycombinator.com/item?id=51073734)
 
-**「Why this is being debated now」** Coding agents have sharply lowered the cost of starting and iterating on a software project, making it feasible for one person to produce many working applications in a short period. The post's argument is that this production capacity has outrun the number of people willing to adopt what is produced, especially in niche communities where the potential users are now builders themselves.
+**「Background」** tinyapps.org defines a tiny app as software weighing 1.44MB or less and catalogs such tools primarily for Windows, with separate macOS, DOS, Palm OS, and miscellaneous categories. The site describes itself as an aging catalog that now serves mainly as an irregular tech blog and document vault.
 
-**「What commenters argued」** Several commenters frame the current output as an early-stage novelty phase, with one comparing it to the first years of phonograph recordings, which were mostly people testing a microphone rather than listening to music. Others describe personal payoff instead of adoption: one reports building an Android launcher to their own specification in a day while playing a game, and another says a vibe-coded orchid-journaling app produced real results in keeping the plants alive. A more pessimistic commenter claims to have applied for roughly 1,000 roles with 20 years of experience and gotten about two interviews while shipping tens of products a year, arguing that demand for custom code is displacing demand for software jobs — an anecdote, not evidence of a sector-wide trend.
+**「Community discussion」** Commenters traded memories of floppy-era software, including a Windows 95 shareware newsletter run in 1996–97, a 1.19MB Anim8or build for Windows 98, and Blender fitting on a 1.44MB floppy. One commenter argued that the catalog should distinguish dynamically linked binaries from statically compiled ones, since raw size comparisons otherwise become "apples and pears."
 
-**Tags**: `#AI agents`, `#software industry`, `#developer productivity`, `#open source adoption`, `#Hacker News discussion`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://tinyapps.org/">tinyapps.org</a></li>
+<li><a href="https://tinyapps.org/macos.html">tinyapps.org / macOS tinyapps.org / misc tinyapps.org / FAQ tinyapps.org / links tinyapps.org / system Tinyapps.org keeps a catalog · Hacker News | Zeli</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#tiny software`, `#software catalog`, `#retro computing`, `#Windows`, `#macOS`
 
 ---
 
 <a id="item-tech-news-17"></a>
-### [Show HN: Tessera offers ESPHome/LVGL touch screens for Home Assistant](https://github.com/MaxGramser/homeassistant_espscreen) ⭐️ 5.0/10
+### [Chaos Communication Congress 40C3 hub draws talk and livestream pointers](https://events.ccc.de/congress/2026/infos/startpage.html) ⭐️ 5.0/10
 
-A Show HN submission presents a touch-screen configuration project for Home Assistant built on ESPHome and LVGL, described by its poster as "easy and beautiful" and "the best solution so far." The submission provides little technical detail or independent performance evidence and asks readers for alternative recommendations.
+This Hacker News submission points to the event and stream hub for the 40th Chaos Communication Congress \(40C3\), which is held in Hamburg on 27–30 December 2026 by the Chaos Computer Club and volunteers. The submitted page carries no article text, so the substance is a community thread: commenters share the direct livestream address \(streaming.media.ccc.de/40c3/\) and flag talks they plan to watch, including "Routing ohne CPU", "Fuzzing is not dead", and "Formal verification in Lean", plus a Pizlo talk listed at 19:55. One commenter complains that the selection of interesting talks has thinned year over year.
 
-hackernews · tuct · Dec 26, 10:26 · [Discussion](https://news.ycombinator.com/item?id=51059526)
+hackernews · sebastian\_z · Dec 27, 15:05 · [Discussion](https://news.ycombinator.com/item?id=51074580)
 
-**「Background」** The GitHub repository identifies the project as Tessera and lists support for ESP32 display panels from 2.8 to 10.1 inches, including CYD, Guition and Waveshare hardware, with a drag-and-drop editor and no YAML or MQTT \[tool-2-1\]. Its release notes also record a build-server hotfix for ESPHome Device Builder 1.30 and newer, which could send parts of a build twice and refuse builds that became too large for larger or plugin-equipped screens \[tool-2-2\].
+**「Context」** The Chaos Communication Congress is an annual four-day conference on technology, society and utopia organized by the CCC, and the 2026 edition is its 40th, taking place on 27–30 December in Hamburg. It runs five large talk stages with talks streamed at streaming.media.ccc.de and recordings posted to media.ccc.de, and on 28 December it hosts the Junghacker:innentag from roughly 10:00 to 17:00.
 
-**「Community discussion」** Commenters largely discussed alternatives: one reported resurrecting an old Samsung tablet with LineageOS and a custom LVGL Home Assistant UI in kiosk mode, including front-camera motion detection for dimming, while another reported using an old iPhone in Single App Mode via Apple Configurator 2. A Guition 4-inch panel user called the result usable but said it has UX rough edges and requires local tweaks to be reapplied after frequent updates, and another commenter noted that the name Tessera collides with an existing "tesserae" GitHub project.
+**「For remote viewers」** People not attending in person can follow the congress through the streaming portal linked in the thread, but discovery is uneven: one commenter asks the NewPipie development team to improve its CCC video browsing, saying the app currently lists events in an arbitrary order.
+
+**「Community reaction」** Commenters contrasted talk picks they were looking forward to — routing without a CPU, fuzzing, and Lean formal verification — with one user's sense that the selection of interesting talks gets slimmer each year. Another, unable to attend, described the streams as their only consolation.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/MaxGramser/homeassistant_espscreen">GitHub - MaxGramser / homeassistant _ espscreen : Tessera: beautiful...</a></li>
-<li><a href="https://github.com/MaxGramser/homeassistant_espscreen/releases">Releases · MaxGramser/homeassistant_espscreen · GitHub</a></li>
+<li><a href="https://events.ccc.de/congress/2026/infos/">40th Chaos Communication Congress Infos</a></li>
+<li><a href="https://eventcompletion.com/chaos-communication-congress-40c3-2026">40th Chaos Communication Congress ( 40 C 3 ) 2026 : dates 27–30...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Home Assistant`, `#ESPHome`, `#LVGL`, `#embedded UI`, `#open source`
+**Tags**: `#Chaos Communication Congress`, `#conference`, `#security`, `#formal verification`, `#livestreams`
 
 ---
 
 <a id="item-tech-news-18"></a>
-### [ui-ux-pro-max-skill packages UI/UX guidance for AI coding assistants](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐️ 4.0/10
+### [sergebulaev/linkedin-skills: 12 LinkedIn Skills for Claude Code and Codex](https://github.com/sergebulaev/linkedin-skills) ⭐️ 4.0/10
 
-The nextlevelbuilder/ui-ux-pro-max-skill repository is on GitHub's daily trending list, described as a Python-packaged AI skill that provides design intelligence for building professional UI/UX across multiple platforms. The listing reports 173,143 total stars and 1,299 stars added that day, but provides no README, implementation details, benchmarks, or usage evidence. Search-indexed repository content shows a CLI installation path for Claude skills, while the trend listing itself does not corroborate the star count or the skill's effectiveness.
+Developers using Claude Code or Codex can use sergebulaev/linkedin-skills, an MIT-licensed collection of 12 skills for writing LinkedIn posts and comments, analyzing feeds, and building publishing cadences from the terminal. The project is written in Python and appeared on GitHub's daily trending list with 8,008 total stars and 679 stars added that day. The supplied listing does not detail how the skills are implemented or report any performance evaluation.
 
-github · nextlevelbuilder · Dec 27, 03:55
+github · sergebulaev · Dec 27, 23:24
 
-**「Background」** AI coding assistants can load reusable skills—folders of instructions and supporting files—to add task-specific behavior. Search results for the repository's README show the installation command \`gh skill install nextlevelbuilder/ui-ux-pro-max-skill\`, which places the package under \`.claude/skills/ui-ux-pro-max\`.
+**「Background」** Skills for Claude Code and Codex are reusable instruction packages that extend the agents for particular workflows. This repository applies that packaging model to LinkedIn content creation and feed analysis rather than software-development tasks.
 
-**「Impact」** For front-end developers using compatible assistants, the repository's indexed usage example is to install the skill and ask it to retheme an existing React app after inspecting framework versions, routes, components, styles, and theme tokens. Third-party skill directories describe packaged resources including 79 styles, 192 product palettes, 74 font pairings, and 119 UX guidelines, but those counts come from directory descriptions rather than a verified benchmark, and the listing provides no evidence of output quality.
+**「Impact」** For developers and content teams already using those agents, the collection groups LinkedIn writing and analysis tasks into reusable, inspectable skills that can be adapted under the MIT license. Because the listing provides no benchmarks or independent evaluation, users should test the outputs before relying on them for public-facing posts.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">GitHub - nextlevelbuilder / ui - ux - pro - max - skill : An AI skill that...</a></li>
-<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill?ref=matveev.tech">GitHub - nextlevelbuilder / ui - ux - pro - max - skill at matveev.tech</a></li>
-<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md">ui - ux - pro - max - skill / README .md at main...</a></li>
-<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">GitHub - nextlevelbuilder / ui - ux - pro - max - skill : An AI skill that...</a></li>
-<li><a href="https://skillhub.build/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max/">ui - ux - pro - max · nextlevelbuilder / ui - ux - pro - max - skill · SkillHub</a></li>
-<li><a href="https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max">ui - ux - pro - max — nextlevelbuilder / ui - ux - pro - max - skill</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI coding assistants`, `#UI/UX design`, `#agent skills`, `#GitHub trending`, `#Python`
+**Tags**: `#Claude Code`, `#AI agents`, `#prompt engineering`, `#LinkedIn automation`, `#open source`
 
 ---
 
 <a id="item-tech-news-19"></a>
-### [google/or-tools Reaches GitHub Trending With 207 New Stars](https://github.com/google/or-tools) ⭐️ 4.0/10
+### [google/or-tools Trends on GitHub With 645 Stars Today](https://github.com/google/or-tools) ⭐️ 4.0/10
 
-google/or-tools appeared on GitHub's daily trending list with 15,400 total stars and 207 new stars that day. The listing identifies it as a C++ repository described as "Google's Operations Research tools." It includes no release, version, technical change, or community discussion, so the entry reflects routine visibility rather than a substantive update.
+Google's OR-Tools repository appeared on GitHub's daily trending list on December 27, 2026, adding 645 stars in a day and reaching 15,934 total. The listing identifies it as a C++ project described as "Google's Operations Research tools." The source shows no new release, version, or technical change behind the surge — only the daily star count.
 
-github · google · Dec 27, 03:55
+github · google · Dec 27, 23:24
 
-**「Background」** OR-Tools is Google's open-source suite of operations research libraries and APIs for constraint optimization, linear optimization, and flow and graph algorithms. It is used for problems such as vehicle routing, scheduling, and assignment.
+**「Background」** OR-Tools is Google's open-source toolkit for operations research and combinatorial optimization, written primarily in C++ and tagged here for optimization and operations research. Trending placement reflects GitHub's daily measure of star growth rather than a product announcement.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://developers.google.com/optimization">OR - Tools | Google for Developers</a></li>
-<li><a href="https://optiway.ai/en/glossary/or-tools">What Is OR - Tools ? — Google Optimization Library | Optiway</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#open-source`, `#operations-research`, `#optimization`, `#c-plus-plus`, `#github-trending`
+**Tags**: `#operations research`, `#C++`, `#optimization`, `#open source`, `#Google`
 
 ---
 
 <a id="item-tech-news-20"></a>
-### [LeCun retweet flags claimed US fines for downloading Chinese AI models](https://twitter.com/ylecun/status/tweet-2137026110822953096) ⭐️ 4.0/10
+### [HeyPuter/everything Gains 1,465 GitHub Stars in One Day](https://github.com/HeyPuter/everything) ⭐️ 4.0/10
 
-Yann LeCun retweeted a truncated post from @rohanpaul\_ai claiming that proposed US bills would impose huge fines for downloading Chinese AI models. The post gives no bill names, sponsors, legislative text, dates, or fine amounts, and its text cuts off mid-sentence, so it does not establish that such bills exist or how they would apply. It is best treated as an unverified pointer to a policy claim rather than a confirmed change in law or enforcement.
+HeyPuter/everything appeared on GitHub's daily trending list with 14,362 total stars and 1,465 stars added in one day. The repository is written in JavaScript and describes its goal only as "rebuilding and open-sourcing the world's software from scratch." The listing provides no technical documentation, implementation details, or release information, so it does not establish what has actually been built or shipped.
 
-twitter · Yann LeCun · Dec 27, 03:21
+github · HeyPuter · Dec 27, 23:24
 
-**「Background」** The claim follows the rapid spread of Chinese AI models such as DeepSeek, whose January 2025 release Business Insider reported sent US tech stocks plunging and raised questions about whether the US lead in AI had slipped. Separate reporting says US companies could face fines of up to $100 million for transferring AI technology to China as Congress pushes to block AI collaborations. Neither source identifies the specific bill referenced in LeCun's truncated retweet or confirms that downloading Chinese models would trigger such penalties.
+**「Background」** A third-party GitHub ecosystem listing identifies the project as the Puter team's MIT-licensed effort to rebuild applications from scratch and refers to 51 open-source app rewrites. That context comes from outside the trending entry, which supplies only the tagline and programming language.
+
+**「Impact」** Because the trending entry lacks implementation details, developers cannot assess the project's code quality, architecture, or compatibility from the listing alone and would need to inspect the repository directly.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.businessinsider.com/chinese-ai-models-manus-deepseek-alibaba-tencent-2025-3">Five Chinese AI Models to Watch As China &#x27;s AI ... - Business Insider</a></li>
-<li><a href="https://www.anybodycanprompt.com/p/feel-the-agi-moment-is-here-openai">&quot;Feel the AGI&quot; Moment is here -OpenAI Drops Its Most POWERFUL AI</a></li>
+<li><a href="https://frontiernow.dev/en/github/everything/">Everything : 51 open -source app rewrites — Frontier Now</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI policy`, `#AI regulation`, `#open source`, `#Chinese AI models`, `#social media`
+**Tags**: `#github`, `#open-source`, `#javascript`, `#trending`, `#software-engineering`
 
 ---
 
 <a id="item-tech-news-21"></a>
-### [LeCun Retweets Truncated Thread on Chinese JEPA Robotics Work](https://twitter.com/ylecun/status/tweet-2136869055516512726) ⭐️ 4.0/10
+### [Ask HN: Favorite Deep, Elegant, or Beautiful Explanations](https://news.ycombinator.com/item?id=51073273) ⭐️ 4.0/10
 
-Yann LeCun retweeted a Chinese-language thread claiming that Chinese universities are competing in JEPA \(Joint Embedding Predictive Architecture\) research. The visible excerpt highlights INTACT-zero from Zhejiang University's Junhan Sun \(孙俊涵\) team, describing an approximately 18-million-parameter compact policy that is said to run directly on physical robot hardware and support zero-shot sim-to-real transfer. The post is cut off mid-claim and provides no paper, benchmark, or evaluation details, so the performance assertions cannot be checked from the excerpt alone.
+Hacker News user joddystreet has opened an Ask HN thread asking readers to share a deep, elegant, or beautiful explanation from any discipline, explain why it appeals to them, and describe how it changed their thinking. The post is part of a daily Edge.org-style question series on HN, with 14 earlier prompts listed from Dec. 13–26, 2026 and five more scheduled through Jan. 1, 2027. It is an open-ended discussion prompt rather than a report of a new technical development; its substance is in the reader-submitted explanations.
 
-twitter · Yann LeCun · Dec 26, 16:57
+hackernews · joddystreet · Dec 27, 12:48
 
-**「Background」** JEPA is a world-model approach that predicts in representation space rather than reconstructing raw pixels, and robot control is one application highlighted in this thread. A project page for INTACT-zero describes zero-shot sim-to-real hardware demonstrations with an ~18M-parameter policy trained on 500–1,000 simulated trajectories per task, while a secondary write-up says no public arXiv preprint, reproducible repository, failure-rate disclosure, or independent benchmark replication was available when it was published.
+**「Background」** The prompt borrows Edge.org's annual-question format, in which John Brockman poses broad questions to scientists and creative thinkers; an Edge summary says the favorite-explanation question drew responses from more than 150 scientists and creative thinkers. The HN poster says the thread continues a Brockman/Edge.org-style series, having already asked questions such as “What are you optimistic about?” and “What scientific concept would improve everybody's cognitive toolkit?”
 
-**「Impact」** The INTACT-JEPA GitHub repository frames the method as end-to-end JEPA world modeling for goal-conditioned robot control without broad action search, and WorldModelStats lists an arXiv ID and an open research license. Developers assessing it should check the reported 60% real-robot success without fine-tuning and verify reproduction details against the public repository before treating the social-media result as a validated baseline.
+**「Community discussion」** Commenters offered explanations across physics, economics, biology, and computing, including magnetism as a relativistic consequence of electric fields, Coase's transaction-cost account of why firms exist, the selfish-gene view of evolution, and Kolmogorov complexity as the length of the shortest program that reproduces a text. Others highlighted a 1983 Steve Jobs talk explaining how simple but extremely fast instructions make computers seem magical; the selections are personal favorites rather than a consensus ranking.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://roboparty.github.io/INTACT-Zero/">INTACT - zero · Zero - Shot Sim - to - Real Robot Demonstrations</a></li>
-<li><a href="https://wan27.org/blog/zju-jepa-breakthrough-junhan-sun-yann-lecun">ZJU &quot;Solved JEPA &quot; Explained: Junhan Sun , LeCun &amp; Code</a></li>
-<li><a href="https://github.com/zju3dv/INTACT-JEPA">GitHub - zju3dv/INTACT-JEPA: INTACT: Isomorphic Intent-to ...</a></li>
-<li><a href="https://worldmodelstats.com/models/intact">INTACT Benchmarks, Specs &amp; Verification | WorldModelStats</a></li>
-<li><a href="https://www.aimodeling.com/en/news/slug/sun-junhan-jepa-solved-claim-fact-check">JEPA Solved? The Claim, and What Is Still Missing</a></li>
+<li><a href="https://www.edge.org/annual-question/what-is-your-favorite-deep-elegant-or-beautiful-explanation">WHAT IS YOUR FAVORITE DEEP, ELEGANT, OR BEAUTIFUL ... - edge</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#JEPA`, `#robotics`, `#world models`, `#AI research`, `#social media`
+**Tags**: `#Ask HN`, `#community discussion`, `#science communication`, `#interdisciplinary`, `#Hacker News`
 
 ---
 
 <a id="item-tech-news-22"></a>
-### [LeCun retweet calls AI doom movement a 'genuine cult'](https://twitter.com/ylecun/status/tweet-2136867010155835682) ⭐️ 4.0/10
+### [openai/whisper Appears on GitHub Trending Without New Development](https://github.com/openai/whisper) ⭐️ 3.0/10
 
-Yann LeCun retweeted a French-language post quoting him as saying the AI doomsayers' movement is "a genuine cult" \("Le mouvement des prophètes de malheur de l'IA est une véritable secte"\). The excerpt as supplied is cut off after a few words, so the argument the post attributes to him is not visible in the source; the fuller snippet of the same post describes the line as two blunt sentences published on X on 24 December by the French deep-learning pioneer. No supporting evidence, technical detail, or response from the researchers he targets is included in the item.
+The item is a daily GitHub trending listing for openai/whisper, a Python repository described as "Robust Speech Recognition via Large-Scale Weak Supervision." The listing reports 116,264 total stars and 249 stars added that day. It includes no accompanying release, paper, commit, or other technical change, so the entry records attention to the repository rather than a new development.
 
-twitter · Yann LeCun · Dec 26, 16:49
+github · openai · Dec 27, 23:24
 
-**「Context」** LeCun, a Turing Award laureate and former chief AI scientist at Meta, has for years publicly rejected warnings that advanced AI poses an existential risk, framing AI-doomerism as a distraction from concrete harms. The retweeted post places his latest remark in that same dispute, describing it as an attempt to push back against the "AI doom" current.
+**「How to read the entry」** GitHub's trending listings surface repositories by recent star activity and language metadata rather than by shipped changes, so a high position indicates current interest, not a new version or capability. Whisper is presented here only through that ranking and its short repository description, which identifies it as a speech recognition project.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://x.com/ylecun/status/2136867010155835682">Yann LeCun on X: &quot;RT @brain_stimulus: Yann LeCun ne prend ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI safety debate`, `#Yann LeCun`, `#AI industry commentary`, `#social media`
+**Tags**: `#speech-recognition`, `#open-source`, `#github-trending`, `#machine-learning`
 
 ---
 
 <a id="item-tech-news-23"></a>
-### [sergebulaev/linkedin-skills: Claude Code and Codex Skills for LinkedIn Content](https://github.com/sergebulaev/linkedin-skills) ⭐️ 3.0/10
+### [Japan’s Sanseido picks ‘gyurareru’ as word of the year](https://www.nippon.com/en/articles/-/58275) ⭐️ 3.0/10
 
-The GitHub-trending repository sergebulaev/linkedin-skills packages 12 Claude Code and Codex skills for writing LinkedIn posts, crafting comments, analyzing a user's feed, and building a publishing cadence from the terminal. It is MIT-licensed and primarily written in Python. At the time of the listing, it had 7,352 total stars and 71 stars added that day.
+Sanseido’s editors selected “gyurareru,” a coined Japanese term roughly meaning “to be singularitied,” as its word of the year. The term is described as referring to losing a job to AI, but the selection is an editors’ choice rather than evidence of broad usage or a widespread AI job-loss trend. The headline overstates its status as a general term.
 
-github · sergebulaev · Dec 27, 03:55
+hackernews · DeepLogin · Dec 27, 09:16 · [Discussion](https://news.ycombinator.com/item?id=51072023)
 
-**「Background」** Claude Code and Codex are terminal-based AI agents that can be extended with reusable, task-specific skills. This repository applies that pattern to content engineering, packaging workflows for LinkedIn writing, feed analysis, and publishing cadence rather than software-engineering tasks.
+**「Background」** Dictionary publisher Sanseido announced on December 1 that its editors had chosen gyurareru to top its annual list of 10 new words, saying the term had begun appearing on social media in early 2025 before spreading rapidly in 2026. The publisher’s entry says the word derives from shingyuraritī \(“singularity”\) plus the passive ending -rareru.
 
-**Tags**: `#Claude Code`, `#AI skills`, `#LinkedIn automation`, `#prompt templates`, `#open source`
+**「Community discussion」** Commenters challenged the headline framing: ericdykstra said gyurareru was a pet word the Sanseido editors liked rather than a trending term, and that he had never heard it used at work or socially; he pointed to Shogakukan’s Top New Words list as more indicative of actual usage. cmiles8 argued that Japan’s labor shortage and restrictive immigration make AI labor replacement more salient there than in countries with large low-wage workforces, such as India.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year">Japan has a term for losing your job to AI – and it’s the new word of ...</a></li>
+<li><a href="https://www.nippon.com/en/articles/-/58275">Outsmarted by AI? “ Gyurareru ” Selected as One of Japan ’s Words of ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI labor displacement`, `#Japan`, `#linguistics`, `#media framing`
 
 ---
 
 <a id="item-tech-news-24"></a>
-### [LeCun tweet alleges Altman, Hassabis and Amodei lead AI lobbying](https://twitter.com/ylecun/status/tweet-2136979562042921226) ⭐️ 3.0/10
+### [Truncated LeCun Retweet of Malik on Defining Intelligence](https://twitter.com/ylecun/status/tweet-2137258502322012541) ⭐️ 3.0/10
 
-Yann LeCun posted a reply, addressed to a thread tagging Tegmark, Rishi Sunak and Ursula von der Leyen, asserting that Sam Altman, Demis Hassabis and Dario Amodei "are the ones doing massive corporate lobbying at the moment." The post is cut off mid-sentence and includes no supporting evidence, links, named legislation, or specifics about the lobbying activity alleged.
+Yann LeCun retweeted a comment from Jitendra Malik arguing that disagreements about AI "hinge on what we mean by 'intelligence'" and invoking the term's "original meaning" in a biological context. The text is cut off mid-word \("in its bio…"\), so the actual definition and any argument built on it are not visible in the post. The item is a fragment of an opinion exchange on AI terminology rather than a substantive technical contribution.
 
-twitter · Yann LeCun · Dec 27, 00:16
+twitter · Yann LeCun · Dec 27, 18:45
 
-**「Background」** The three executives named have publicly converged on calling for regulation of frontier AI: Axios reported in July 2026 that Hassabis, Altman and Amodei were on the record agreeing the frontier needs to be regulated quickly, Amodei set out five principles for AI legislation in late November 2026, and the three were reported to have released a memorandum backing a US-led regulatory framework.
+**「Background」** Malik, a UC Berkeley professor of electrical engineering and computer sciences, has argued publicly that AI should be built up from sensorimotor grounding in the way biological intelligence develops, rather than approached purely through language or pattern-matching; his 2023 Berkeley faculty research lecture was titled "The sensorimotor road to artificial intelligence." That framing is the context for his remark here about the "original meaning" of intelligence.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.axios.com/2026/07/16/ai-regulations-openai-anthropic-google">Behind the Curtain: AI godfathers converge on regulations</a></li>
-<li><a href="https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/">Dario Amodei outlines five principles for regulating frontier ...</a></li>
-<li><a href="https://www.ababnews.com/en/news/24ac847f-dd77-40cf-8e95-fbe880716162">Hassabis , Altman , and Amodei Support US-Led AI Regulatory ...</a></li>
+<li><a href="https://news.berkeley.edu/2023/03/24/berkeley-talks-jitendra-malik/">Berkeley Talks: Jitendra Malik on the sensorimotor road to ...</a></li>
+<li><a href="https://podwise.ai/episodes/4843">Jitendra Malik: Building AI from the ground-up, sensorimotor ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI policy`, `#AI regulation`, `#industry lobbying`, `#social media commentary`
+**Tags**: `#AI terminology`, `#definition of intelligence`, `#social media commentary`, `#opinion`
 
 ---
 
 <a id="item-tech-news-25"></a>
-### [LeCun Retweet Asks Why Anthropic Draws Criticism](https://twitter.com/ylecun/status/tweet-2136868654033633348) ⭐️ 2.0/10
+### [LeCun retweet claims proposed US bills would fine Chinese AI model downloads](https://twitter.com/ylecun/status/tweet-2137026110822953096) ⭐️ 3.0/10
 
-Yann LeCun retweeted a post from @BasicProtein26 asking why people dislike Anthropic, speculating about pirated books and something called "Project Panama." The source text is cut off mid-sentence \("because Project Panama bought milli…"\), so the post offers no complete argument, evidence, or technical detail. It is a social-media exchange rather than a reported development, and no accompanying comments or follow-up context were available.
+Yann LeCun retweeted a post by Rohan Paul asserting that proposed U.S. bills would impose "huge fines" for downloading Chinese AI models. The item is truncated mid-sentence at the start of a quotation and provides no bill names, sponsors, legislative text, or supporting sources. It therefore functions as a pointer to unfinished social-media commentary rather than a substantive report on a specific measure.
 
-twitter · Yann LeCun · Dec 26, 16:56
+twitter · Yann LeCun · Dec 27, 03:21
 
-**「Background」** Project Panama, referenced by the truncated tweet, is the name of a book-scanning operation Anthropic began in early 2024 to assemble a book dataset for training its large language models, according to Wikipedia entries on the project. Reporting indexed by IBTimes describes the effort as involving destructive scanning of physical books and a mix of pirated and legally purchased titles, which is the basis for the copyright criticism the post alludes to.
+**「Background」** Reports from December 2026 describe the bipartisan TRACE Act \(H.R. 11301\), introduced on December 9 by Representatives Josh Gottheimer and John Moolenaar, which would require platforms such as Hugging Face and GitHub to verify the identities of people who upload or download certain powerful AI models and hacking tools. A second bipartisan measure, the SAFE AI Act, has been described alongside it as proposing developer liability and possible blocking of open-weight downloads.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Project_Panama">Project Panama - Wikipedia</a></li>
-<li><a href="https://fr.wikipedia.org/wiki/Projet_Panama">Projet Panama — Wikipédia</a></li>
-<li><a href="https://www.ibtimes.co.uk/anthropic-secret-book-scanning-operation-1811155">Inside Project Panama, Anthropic&#x27;s Secret Effort To Scan and ...</a></li>
+<li><a href="https://www.androidheadlines.com/2026/12/open-source-ai-models-real-name-id-checks-bill.html">US Bill Requires Real-Name ID Checks for AI Downloads</a></li>
+<li><a href="https://dealroom.co/news/181090-trace-act-would-require-id-checks-to-download-chinese-ai-models/">TRACE Act would require ID checks to download Chinese AI models</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface">Bipartisan SAFE and TRACE bills target AI with strict ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Anthropic`, `#AI industry`, `#copyright`, `#social media`
+**Tags**: `#AI policy`, `#AI regulation`, `#US legislation`, `#social media commentary`
 
 ---
 
 <a id="item-tech-news-26"></a>
-### [LeCun reposts truncated Pinker quote on intelligence as goal tradeoffs](https://twitter.com/ylecun/status/tweet-2136861305319354659) ⭐️ 2.0/10
+### [LeCun Reposts Claim That Altman, Hassabis and Amodei Lobby Heavily](https://twitter.com/ylecun/status/tweet-2136979562042921226) ⭐️ 3.0/10
 
-Yann LeCun reposted a fragment of a Steven Pinker post arguing that "intelligence always consists of trading off multiple goals against each other." The supplied text cuts off mid-word at "beginni…" and references no study, model, benchmark, or other supporting detail. It is a repost of a general remark rather than a report of a technical result, so nothing verifiable about AI systems follows from the fragment as captured.
+Yann LeCun reposted a one-line post asserting that OpenAI's Sam Altman, Google DeepMind's Demis Hassabis and Anthropic's Dario Amodei "are the ones doing massive corporate lobbying at the moment." The reposted text is truncated and contains no supporting detail — no specific legislation, government, meeting, spending figure or lobbying disclosure — so as presented it is an allegation rather than a documented finding. The post tags @tegmark, @RishiSunak and @vonderleyen, suggesting it belonged to an exchange about AI governance, but the rest of that thread is not included in the supplied material.
 
-twitter · Yann LeCun · Dec 26, 16:26
+twitter · Yann LeCun · Dec 27, 00:16
 
-**「Context」** Other copies of the same Pinker line continue past the truncation, stating that "preposterous" thought experiments beginning with a paperclip maximizer assume a human designed an AI with one goal, willing to sacrifice everything in pursuit of it and empowered to do so — conditions Pinker argues are not necessary, since intelligence involves trading off goals rather than maximizing a single one.
+**「Context of the Claim」** The three executives have recently been drawn into formal government-level AI policy discussions: reports from June 2026 say the CEOs of OpenAI, Anthropic and Google DeepMind were invited to the G7 summit in France for governance talks with heads of state, with Altman and Amodei reportedly sitting alongside world leaders, holding bilateral meetings and calling for a Western-led AI coalition. That access is the backdrop against which the lobbying allegation is made, though the tweet itself cites none of it.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.conspicuouscognition.com/p/steven-pinker-on-ai-doom-and-consciousness">Steven Pinker on AI Doom and Consciousness</a></li>
-<li><a href="https://x.com/sapinker/status/2136822410342961233">Steven Pinker on X: &quot;Intelligence always consists of trading ...</a></li>
-<li><a href="https://stevenpinker.com/">Steven Pinker</a></li>
+<li><a href="https://the-agent-report.com/2026/06/g7-summit-ai-leaders-altman-amodei-hassabis/">G7 Summit 2026: Sam Altman, Dario Amodei, and Demis Hassabis ...</a></li>
+<li><a href="https://en.sedaily.com/world/2026/06/22/big-tech-rivals-governments-as-altman-amodei-take-center">Big Tech Rivals Governments as Altman, Amodei Take Center ...</a></li>
+<li><a href="https://theaicronicle.com/en/news/policy/ai-gurus-g7-summit-france-altman-hassabis-amodei">AI Leaders at G7 Summit: Altman, Hassabis &amp; Amodei</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#social media`, `#opinion`, `#AI cognition`, `#truncated content`
+**Tags**: `#AI policy`, `#AI industry`, `#corporate lobbying`, `#social media commentary`
 
 ---
 
 <a id="item-tech-news-27"></a>
-### [Odd-video collection repo tops GitHub trending with no technical detail](https://github.com/RxinnotRstar/Rxinns-video-museum) ⭐️ 1.0/10
+### [University of Maryland meta-review assesses crime and violence interventions](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) ⭐️ 2.0/10
 
-The repository RxinnotRstar/Rxinns-video-museum appeared on GitHub's daily trending list on December 27, 2026, described in Chinese as "收录某些奇怪的视频" \(collecting certain strange videos\). It is labeled as JavaScript and reported 6,378 total stars with 930 added that day, but the listing contains no technical description, documentation, or explanation of what the code does beyond the video-collection label.
+A University of Maryland feature highlights the largest-ever meta-review of interventions intended to reduce crime and violence, framed around what the evidence says works and what does not. The available item does not provide the review's specific findings, effect sizes, or list of interventions.
 
-github · RxinnotRstar · Dec 27, 03:55
+hackernews · gmays · Dec 27, 03:47 · [Discussion](https://news.ycombinator.com/item?id=51070087)
 
-**「Background」** GitHub's trending page ranks repositories by star velocity over a recent window rather than by code quality or activity in a specific domain, so a repository can surface on a language-filtered list such as JavaScript while its content consists mainly of curated media. The repository's description states only that it collects videos, giving no indication of any software capability behind the star count.
+**「Background」** The meta-review, “Reducing Community Violence: A Meta-Review of What Works,” was published in Campbell Systematic Reviews. It was authored by David B. Wilson, Thomas Abt, Catherine S. Kimbrell, and William Johnson and funded by Arnold Ventures.
 
-**「Impact」** Developers using the JavaScript trending list to find projects will see a repository with no stated software purpose, and the 930 stars gained today reflect attention to the video collection rather than adoption of a library or tool; the listing provides no basis for evaluating the code or its license.
-
-**Tags**: `#GitHub trending`, `#video collection`, `#JavaScript`, `#off-topic`
-
----
-
-<a id="item-tech-news-28"></a>
-### [Pebble mosaic unearthed at Mieza, site tied to Aristotle and Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/) ⭐️ 1.0/10
-
-A pebble mosaic has been found at Mieza in northern Greece, the site identified as the school where Aristotle is said to have taught Alexander the Great. The item as supplied gives no further details of the mosaic's date, size or condition, and the discovery was noted in a forum thread rather than reported here directly. The find is of interest to archaeologists and ancient historians rather than a technology audience.
-
-hackernews · geox · Dec 26, 06:07 · [Discussion](https://news.ycombinator.com/item?id=51057952)
-
-**「Background」** Reporting cited alongside the find places the excavation at the Royal Gymnasium of Mieza near the village of Naousa, where Greece's culture ministry announced a floor made of thousands of tiny natural pebbles; the Guardian describes a roughly 150 sq metre surface in a fourth-century BC banquet hall, and the New York Times says the design shows a garden of paradise. The association of the site with Aristotle rests largely on written sources composed centuries after Alexander's time, and Mieza was where Philip II of Macedon is said to have installed Aristotle as his son's tutor, giving him the Temple of the Nymphs as a classroom.
-
-**「Community discussion」** One commenter argues there is no solid evidence that Aristotle taught Alexander, much less where, because the sources for the story were written long afterwards, while others treat the spot as evocative of the two figures and praise the mosaic's design. A commenter pointing to a Greek Ministry of Culture video of the excavation and another who lives about an hour away and plans to visit add practical detail rather than disagreement.
+**「Community discussion」** Commenters challenged the review's scope: one argued that focusing on individual recidivism overlooks peer contagion among adolescents, while another cited El Salvador's mass incarceration as a major recent experiment the study did not cover, acknowledging due-process concerns. Another commenter quoted the review's definition to note that it excludes bullying, family and intimate-partner violence, and organized, terrorist, religious, ethnic, or state violence.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.bbc.com/news/articles/c9j3356xl2rno">Mosaic found at school where Aristotle taught Alexander the Great</a></li>
-<li><a href="https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html">Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught</a></li>
-<li><a href="https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece">Huge mosaic found at ‘world’s first university’ where Aristotle taught...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Mieza_%28Macedonia%29">Mieza (Macedonia) - Wikipedia</a></li>
-<li><a href="https://www.biblicalarchaeology.org/daily/ancient-cultures/where-aristotle-taught-alexander/">Biblical Archaeology Society - Where Aristotle Taught Alexander</a></li>
-<li><a href="https://www.historyandmyths.com/2026/09/mieza-alexander-the-great.html">Mieza : Was This Where Aristotle Taught Alexander the Great ?</a></li>
+<li><a href="https://phys.org/news/2026-12-largest-meta-doesnt-crime-violence.html">Largest - ever meta - review identifies what works and what doesn&#x27;t to...</a></li>
+<li><a href="https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and">Largest Ever Meta-Review Identifies What Works and What Doesn ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#archaeology`, `#ancient Greece`, `#history`, `#Aristotle`, `#pebble mosaic`
+**Tags**: `#criminology`, `#meta-analysis`, `#criminal justice`, `#social science`, `#off-topic`
+
+---
+
+<a id="item-tech-news-28"></a>
+### [Dutch Fugitive Jos Leijdekkers Allegedly Bought Influence in Sierra Leone](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country) ⭐️ 2.0/10
+
+A Pulitzer Center/Economist 1843 investigation reports that Jos Leijdekkers, a Dutch drug trafficker described as one of the world's most-wanted men, allegedly used his wealth to buy influence in Sierra Leone. The feature was published in September and is circulating on Hacker News in December.
+
+hackernews · bryanrasmussen · Dec 27, 10:48 · [Discussion](https://news.ycombinator.com/item?id=51072509)
+
+**「Background」** Jos Leijdekkers, a Dutch cocaine trafficker known as "Bolle Jos," is one of Europe's most-wanted drug fugitives, and authorities believe he is hiding in Sierra Leone under the alias Omar Sheriff. Dutch authorities now offer a record €2 million reward for information leading to his arrest, up from €200,000.
+
+**「Community Discussion」** Commenters noted that the article dates from September and that Sierra Leone's president has since appeared to acknowledge Leijdekkers's presence. One commenter argued the piece suggests his money brought economic and social stability, while another cited Dutch and EU sentencing examples as shockingly lenient and a third noted that members of his family were convicted of money laundering but avoided jail.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.cbsnews.com/news/reward-fugitive-cocaine-kingpin-jos-leijdekkers/">Record reward offered for capture of fugitive cocaine... - CBS News</a></li>
+<li><a href="https://www.brusselstimes.com/2388136/netherlands-promises-e2-million-reward-for-leads-on-drug-criminal-wanted-in-belgium">Netherlands promises € 2 million reward for leads on drug criminal...</a></li>
+<li><a href="https://aseannow.com/worldnews/dutch-offer-record-2m-euro-reward-in-hunt-for-cocaine-kingpin-r2531/">Dutch offer record 2 m euro reward in hunt for cocaine... - ASEAN NOW</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#investigative journalism`, `#organized crime`, `#Sierra Leone`, `#geopolitics`, `#off-topic`
 
 ---
 
 <a id="item-tech-news-29"></a>
-### [Truncated LeCun Tweet Reply Offers No Technical Detail](https://twitter.com/ylecun/status/tweet-2136871537168842841) ⭐️ 1.0/10
+### [LeCun Retweet Echoes Praise for 2015 Memory Networks Advocacy](https://twitter.com/ylecun/status/tweet-2137323886970650801) ⭐️ 2.0/10
 
-The item is a truncated reply tweet from Yann LeCun's account addressed to @AlexMasmej, posted on December 26, 2026. In the available text, LeCun says he is not sure why he would spend time responding to what he calls a "ridiculous post," then notes it is Saturday and he has a weekend hobby before the sentence cuts off. The excerpt contains no technical claims, product news, research findings, or other substantive development.
+Yann LeCun retweeted a message from Armand Joulin that endorsed someone's "incredible support" and added that, back in 2015, that person was also advocating for Memory Networks from @jaseweston. The post is truncated mid-sentence, so the person being praised is not identified and no further detail is given. It announces no product, paper, or organizational change and carries no technical specifics.
 
-twitter · Yann LeCun · Dec 26, 17:07
+twitter · Yann LeCun · Dec 27, 23:04
 
-**「Background」** The post is a reply rather than a standalone announcement, so the original message it responds to is not included in the source. Because the available text ends mid-sentence, whatever argument LeCun was making is also unavailable.
+**「Memory Networks context」** Memory Networks are a class of neural architectures that pair a learned memory store with a component that reads from it, and the 2015 work referenced in the retweet is associated with Jason Weston \(@jaseweston\). The exchange is framed as a retrospective about advocacy for that line of work during 2015 rather than a report of new research.
 
-**Tags**: `#social media`, `#AI commentary`, `#low-signal content`, `#Twitter`
+**Tags**: `#twitter`, `#social-media`, `#memory-networks`, `#AI-research-community`, `#low-information`
+
+---
+
+<a id="item-tech-news-30"></a>
+### [Truncated retweet credits LeCun as internal advocate for Meta LLM work](https://twitter.com/ylecun/status/tweet-2137254582250041514) ⭐️ 2.0/10
+
+A truncated retweet posted by Yann LeCun quotes Thomas Scialom saying LeCun was "one of the strongest advocates internally" for Meta's large language model work, listing Galactica, LLaMA, and Llama 2. The quoted text cuts off mid-sentence after "I saw firs…", so the anecdote is incomplete. The post contains no version numbers, technical details, or new product information, and no comments were available for this item.
+
+twitter · Yann LeCun · Dec 27, 18:29
+
+**「Background」** The post names three Meta language model efforts — Galactica, LLaMA, and Llama 2 — and frames LeCun's role as internal advocacy rather than a technical contribution. Because the retweet is cut off, the specific claim Scialom was making cannot be fully read.
+
+**Tags**: `#Llama 2`, `#Meta AI`, `#LLM`, `#social media`, `#community commentary`
+
+---
+
+<a id="item-tech-news-31"></a>
+### [Truncated LeCun reply says he is "not losing anything"](https://twitter.com/ylecun/status/tweet-2137222779317449128) ⭐️ 2.0/10
+
+The item is a truncated retweet of a reply by Yann LeCun addressed to five accounts, in which he writes, "I'm not losing anything," and begins, "I've never been in competitio…" before the text cuts off. No product, version, benchmark, date of the original exchange, or subject of the claimed competition is included in the source. No community comments were supplied, so the thread offers no technical detail or verifiable development for AI or software readers.
+
+twitter · Yann LeCun · Dec 27, 16:23
+
+**「Background」** The only context available is the post itself: a retweet fragment of a reply, with the remainder of the sentence and the preceding thread missing. Because the truncated text does not identify what is being discussed, the statement cannot be tied to any specific model, result, or dispute.
+
+**Tags**: `#social media`, `#AI commentary`, `#truncated content`, `#low information`
+
+---
+
+<a id="item-tech-news-32"></a>
+### [Yann LeCun Retweets 'Stochastic Parrots' Quote on AI Fears](https://twitter.com/ylecun/status/tweet-2137215681741382037) ⭐️ 2.0/10
+
+Yann LeCun retweeted a short post from Dan Jeffries that labels the line "They're not afraid of AI. They're afraid of you having it." under the heading "Stochastic parrots," accompanied by a shortened link. The post offers no technical detail, no new research or product, and no explicit argument beyond the quoted line itself. LeCun added no commentary of his own, so the retweet signals his interest in the AI-policy framing rather than reporting any development.
+
+twitter · Yann LeCun · Dec 27, 15:55
+
+**「Background」** "Stochastic parrots" is a term introduced in the 2021 AI ethics paper "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?" coauthored by Timnit Gebru, Emily M. Bender, Angelina McMillan-Major, and Margaret Mitchell. In June 2026, Bender published a blog post for the paper's five-year anniversary aimed at correcting common misconceptions about what it argued.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Stochastic_parrot">Stochastic parrot - Wikipedia</a></li>
+<li><a href="https://spectrum.ieee.org/stochastic-parrot">What Emily Bender Really Meant by &quot;Stochastic Parrots&quot;</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI discourse`, `#stochastic parrots`, `#social media`, `#LLM debate`
+
+---
+
+<a id="item-tech-news-33"></a>
+### [Yann LeCun Denies 'Stochastic Parrot' Camp, Says He Backed LLMs](https://twitter.com/ylecun/status/tweet-2137206837283897811) ⭐️ 2.0/10
+
+In a post published on December 27, 2026, Yann LeCun stated that he was "never" part of the "stochastic parrot" camp and that he "was always cheering for LLMs." The post appears as a retweet of LeCun's own reply to two other users, and its text is cut off mid-sentence after a fragment beginning "There were awesome LLM pr…", so the remainder of his argument is not visible in the captured content. The item contains no benchmarks, technical claims, or links beyond the exchange itself.
+
+twitter · Yann LeCun · Dec 27, 15:19
+
+**「The 'stochastic parrot' debate」** The phrase comes from the paper "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?" by Emily M. Bender, Timnit Gebru and colleagues, which argued that fluent language-model output should not be mistaken for understanding and raised risks around training data, bias, and scale. The paper and its internal review at Google became entangled with Gebru's departure from the company in December 2020, and it has since served as a reference point in arguments over whether scaling language models is a sound research direction.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Stochastic_parrot">Stochastic parrot - Wikipedia</a></li>
+<li><a href="https://s10251.pcdn.co/pdf/2021-bender-parrots.pdf">On the Dangers of Stochastic Parrots: Can Language Models Be ... On the Dangers of Stochastic Parrots | Proceedings of the ... [PDF] On the Dangers of Stochastic Parrots: Can Language ... On the Dangers of Stochastic Parrots - The AI Library ... On the Dangers of Stochastic Parrots: Can Language Models Be ... What Emily Bender Really Meant by &quot;Stochastic Parrots&quot;</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#social media`, `#LLM debate`, `#Yann LeCun`, `#AI discourse`
+
+---
+
+<a id="item-tech-news-34"></a>
+### [Yann LeCun retweets a truncated defense of his JEPA work](https://twitter.com/ylecun/status/tweet-2137197304272556252) ⭐️ 2.0/10
+
+Yann LeCun retweeted a post from Hugo Turlet asking whether others find it "wild" that people openly mock LeCun over his work on JEPA and his views on large language models. The visible text cuts off mid-sentence at "The guy pion…", so neither the specific criticisms nor the substance of the defense is actually shown. The post contains no technical claims, evidence, links, or reported results; it is meta-commentary about online criticism rather than a report on the research itself.
+
+twitter · Yann LeCun · Dec 27, 14:41
+
+**「Background」** JEPA, the Joint Embedding Predictive Architecture, is the self-supervised learning approach LeCun has promoted as a contrast to generative large language models, predicting in representation space rather than reconstructing raw inputs. His public argument that LLMs alone are not a sufficient path to human-level intelligence has made both the architecture and that stance recurring targets of debate within AI research commentary.
+
+**Tags**: `#AI research`, `#JEPA`, `#LLM debate`, `#social media`
+
+---
+
+<a id="item-tech-news-35"></a>
+### [Stool test reports 90% colorectal cancer detection; specificity questioned](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) ⭐️ 1.0/10
+
+A ScienceDaily article reports that a new stool test detects 90% of colorectal cancer cases, but the available item gives no test name, study size, or specificity. The 90% figure is a sensitivity claim—the share of cancer cases detected—not a measure of how often the test correctly clears people without cancer, so the false-positive burden cannot be assessed from the item.
+
+hackernews · brandonb · Dec 27, 18:46 · [Discussion](https://news.ycombinator.com/item?id=51076855)
+
+**「Background」** At-home stool tests are used for colorectal cancer screening as an alternative or precursor to colonoscopy, and their usefulness depends on both sensitivity and specificity. A 2023 report on Geneoscopy's stool RNA test cited 94% sensitivity in the CRC-PREVENT trial, showing the newly reported 90% figure is in the range of previously reported stool-test sensitivity.
+
+**「Impact」** People considering at-home screening cannot infer from a 90% sensitivity figure that a positive result is likely to be cancer; the omitted specificity or positive predictive value is needed to estimate how many healthy people would be sent for follow-up colonoscopy.
+
+**「Community discussion」** HN commenters argued that the 90% detection claim is incomplete without specificity; one said a recalculation from the linked GitHub repository yielded 33% specificity, meaning about two in three disease-free people would test positive, while another compared the test unfavorably with Cologuard's roughly 94% sensitivity and said they would still choose colonoscopy. Other commenters said government-mailed stool kits make screening low-friction and worth adopting.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.pharmacytimes.com/view/clinical-trial-confirms-highest-reported-sensitivity-results-for-at-home-noninvasive-colorectal-cancer-screening-test">Clinical Trial Confirms Highest Reported Sensitivity Results ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#colorectal cancer`, `#medical diagnostics`, `#stool test`, `#health news`, `#off-topic`
+
+---
+
+<a id="item-tech-news-36"></a>
+### [Yann LeCun post on insults is truncated and carries no technical content](https://twitter.com/ylecun/status/tweet-2137225645138604169) ⭐️ 1.0/10
+
+A reposted reply from Yann LeCun on X states that he rarely insults people, and only in response to a prior insult. The post is addressed to users @klazizpro and @xleaps, and the supplied text cuts off mid-sentence. It contains no technical claims, product information, or other substantive technology news.
+
+twitter · Yann LeCun · Dec 27, 16:34
+
+**「Background」** The item is a short reply within an ongoing exchange on X rather than a standalone announcement or article. Because the source text is truncated and no additional context or tool results were supplied, the preceding messages that prompted the remark cannot be established from the available evidence.
+
+**Tags**: `#social media`, `#off-topic`, `#AI community`, `#truncated content`
+
+---
+
+<a id="item-tech-news-37"></a>
+### [LeCun Retweet Shares Vague Warning About Anthropic, With No Details](https://twitter.com/ylecun/status/tweet-2137219023490134485) ⭐️ 1.0/10
+
+Yann LeCun reposted a Dec. 27, 2026 message from Brian Roemmele that reads "They gave Anthropic the keys…" and adds, "A future you can change if you act now and speak up." The post offers no explanation of what "the keys" refers to, no specific policy, product, or deployment, and no evidence beyond a shortened link, so the supplied content contains no verifiable technical or policy claim. Anthropic is named as the subject but nothing in the item substantiates the implication.
+
+twitter · Yann LeCun · Dec 27, 16:08
+
+**「Context」** LeCun's account is that of a prominent AI researcher; the profile page describes him as Founder/Chair of AMI Labs, a professor at NYU, and a partner at 224. The repost reproduces the original text verbatim, and neither the quote nor the accompanying line identifies what action or decision is being referenced.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://x.com/ylecun/status/2137219023490134485">Yann LeCun on X: &quot;RT @BrianRoemmele: “They gave Anthropic the ...</a></li>
+<li><a href="https://twstalker.com/ylecun">Yann LeCun @ylecun - Twitter Profile | TwStalker</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Anthropic`, `#AI industry`, `#social media`, `#policy commentary`
 
 ---
 {% endraw %}
